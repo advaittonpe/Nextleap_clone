@@ -1,0 +1,463 @@
+
+.programmes-section {
+  width: 100%;
+  padding: 55px 30px 90px;
+  background: #ffffff;
+}
+
+.programmes-container {
+  max-width: 1290px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.programmes-heading {
+  text-align: center;
+  max-width: 1150px;
+  margin: 0 auto 32px;
+}
+
+.programmes-eyebrow {
+  display: inline-block;
+  padding: 10px 18px;
+  border: 1px solid #d8e4f0;
+  border-radius: 5px;
+  color: #65a3dc;
+  font-size: 20px;
+  font-weight: 650;
+}
+
+.programmes-heading h2 {
+  margin: 17px 0 5px;
+  color: #281923;
+  font-size: clamp(32px, 3vw, 49px);
+  line-height: 1.18;
+  font-weight: 550;
+  letter-spacing: -1px;
+}
+
+.programmes-heading p {
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #686b76;
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+/* PROGRAMME LIST */
+
+.programmes-list {
+  display: flex;
+  flex-direction: column;
+}
+
+/* EACH ROW */
+
+.programme-row {
+  display: grid;
+  grid-template-columns: 410px minmax(0, 1fr);
+  gap: 55px;
+  align-items: center;
+  padding: 0 0 35px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e9ebef;
+
+  opacity: 0;
+  transform: translateY(35px);
+
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.programme-row.programme-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* COURSE IMAGE */
+
+.programme-image {
+  position: relative;
+  width: 100%;
+  height: 257px;
+  overflow: hidden;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  padding: 22px;
+}
+
+.programme-image::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 70% 30%,
+      rgba(255,255,255,0.35),
+      transparent 35%
+    ),
+    repeating-linear-gradient(
+      125deg,
+      transparent 0,
+      transparent 13px,
+      rgba(255,255,255,0.08) 14px,
+      transparent 24px
+    );
+  transition: transform 0.5s ease;
+}
+
+.programme-row:hover .programme-image::before {
+  transform: scale(1.1);
+}
+
+.programme-image-content {
+  position: relative;
+  z-index: 1;
+  color: rgba(255,255,255,0.9);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* TEMPORARY IMAGE BACKGROUNDS */
+
+.programme-analytics {
+  background: linear-gradient(135deg, #102c4b, #087da9, #69b5d1);
+}
+
+.programme-datascience {
+  background: linear-gradient(135deg, #13214d, #1769a5, #55b8cf);
+}
+
+.programme-genai {
+  background: linear-gradient(135deg, #27205d, #5367c5, #9a9fe8);
+}
+
+.programme-agentic {
+  background: linear-gradient(135deg, #171c42, #514b99, #9279c8);
+}
+
+.programme-cyber {
+  background: linear-gradient(135deg, #101e37, #12617c, #27a7b4);
+}
+
+.programme-banking {
+  background: linear-gradient(135deg, #152e4d, #39739a, #83abc9);
+}
+
+.programme-supply {
+  background: linear-gradient(135deg, #164352, #338a8d, #85c4ad);
+}
+
+/* PROGRAMME DETAILS */
+
+.programme-details {
+  min-width: 0;
+}
+
+.programme-category {
+  color: #777b86;
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 17px;
+}
+
+.programme-details h3 {
+  max-width: 850px;
+  margin: 0;
+  color: #291a25;
+  font-size: clamp(25px, 2.2vw, 38px);
+  line-height: 1.2;
+  font-weight: 550;
+  letter-spacing: -0.5px;
+}
+
+.programme-divider {
+  width: 100%;
+  height: 1px;
+  margin: 16px 0 13px;
+  background: #eeeeef;
+}
+
+/* PRICING AND ENROL BUTTON */
+
+.programme-purchase {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.programme-pricing {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+}
+
+.programme-discount {
+  padding: 3px 11px;
+  border-radius: 20px;
+  color: #2869d9;
+  background: #edf4ff;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.programme-price-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.programme-original-price {
+  color: #a1a1a8;
+  font-size: 21px;
+  text-decoration: line-through;
+}
+
+.programme-current-price {
+  color: #2866e8;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.programme-enrol-button {
+  min-width: 145px;
+  min-height: 60px;
+  padding: 15px 25px;
+  border-radius: 35px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(110deg, #2463ed, #4c91f5);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 7px 18px rgba(49, 105, 235, 0.15);
+  transition: all 0.25s ease;
+}
+
+.programme-enrol-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(49, 105, 235, 0.25);
+}
+
+/* EXPLORE MORE */
+
+.programme-explore-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 16px;
+  color: #64666c;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.programme-explore-link:hover {
+  color: #2866e8;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .programme-row {
+    grid-template-columns: 34% minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .programme-image {
+    height: 220px;
+  }
+
+  .programme-details h3 {
+    font-size: 27px;
+  }
+
+  .programme-category {
+    font-size: 15px;
+  }
+
+  .programme-current-price {
+    font-size: 32px;
+  }
+
+  .programme-enrol-button {
+    min-width: 120px;
+    min-height: 50px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .programmes-section {
+    padding: 40px 18px 60px;
+  }
+
+  .programmes-eyebrow {
+    font-size: 14px;
+  }
+
+  .programmes-heading h2 {
+    font-size: 29px;
+  }
+
+  .programmes-heading p {
+    font-size: 14px;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+
+  .programme-row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-bottom: 25px;
+    margin-bottom: 22px;
+  }
+
+  .programme-image {
+    height: 220px;
+  }
+
+  .programme-category {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .programme-details h3 {
+    font-size: 24px;
+  }
+
+  .programme-purchase {
+    align-items: center;
+    gap: 10px;
+  }
+
+  .programme-current-price {
+    font-size: 30px;
+  }
+
+  .programme-original-price {
+    font-size: 16px;
+  }
+
+  .programme-enrol-button {
+    min-width: 110px;
+    min-height: 46px;
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .programme-row {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* IMAGE HOVER EFFECT */
+
+.programme-image {
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.programme-image:hover {
+  transform: scale(1.025);
+  box-shadow: 0 15px 30px rgba(30, 60, 100, 0.14);
+}
+
+/* CARD HOVER */
+
+.programme-row:hover {
+  border-bottom-color: #cbdcf5;
+}
+
+.programme-enrol-button {
+  transition: all 0.3s ease;
+}
+
+.programme-enrol-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(40, 100, 230, 0.25);
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .programme-row {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .programme-image,
+  .programme-enrol-button {
+    transition: none;
+  }
+}
+
+/* CLICKABLE PROGRAMME TITLE */
+
+.programme-title-link {
+  display: inline-block;
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  color: #291a25;
+  text-decoration: none;
+}
+
+.programme-title-link h3 {
+  margin: 0;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+/* Animated underline */
+.programme-title-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 100%;
+  height: 2px;
+  background: #438de5;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Hover effect */
+.programme-title-link:hover {
+  color: #438de5;
+}
+
+.programme-title-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* Keyboard accessibility */
+.programme-title-link:focus-visible {
+  outline: 2px solid #438de5;
+  outline-offset: 5px;
+}
+
+.programme-title-link:focus-visible::after {
+  transform: scaleX(1);
+}
