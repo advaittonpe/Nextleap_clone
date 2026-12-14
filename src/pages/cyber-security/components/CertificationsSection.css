@@ -1,0 +1,408 @@
+
+/* =========================================
+   CERTIFICATIONS SECTION
+========================================= */
+
+.cyber-certifications {
+  width: 100%;
+  padding: 65px 0 85px;
+  background: #ffffff;
+}
+
+.cyber-certifications-container {
+  width: calc(100% - 70px);
+  max-width: 1335px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   TOP SECTION
+========================================= */
+
+.cyber-certifications-top {
+  display: grid;
+  grid-template-columns: 1.65fr 0.85fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.cyber-certifications-intro {
+  padding-top: 0;
+}
+
+.cyber-certifications-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+
+  border: 1px solid #d9e2eb;
+  border-radius: 5px;
+
+  color: #5b9fdf;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: 0.3px;
+}
+
+.cyber-certifications-intro h2 {
+  margin: 16px 0 24px;
+
+  color: #28121e;
+  font-size: clamp(32px, 3vw, 43px);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -1.1px;
+}
+
+.cyber-certifications-intro p {
+  max-width: 780px;
+  margin: 0;
+
+  color: #686868;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   CERTIFICATE IMAGE
+========================================= */
+
+.cyber-certificate-image {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.cyber-certificate-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* =========================================
+   BOTTOM SECTION
+========================================= */
+
+.cyber-certifications-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr 1.05fr;
+  gap: 28px;
+  align-items: center;
+
+  margin-top: 38px;
+}
+
+/* =========================================
+   LEFT VISUAL
+========================================= */
+
+.cyber-certifications-visual {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #080b10;
+}
+
+.cyber-certifications-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 700ms ease;
+}
+
+.cyber-certifications-visual:hover img {
+  transform: scale(1.035);
+}
+
+/* =========================================
+   ACCORDION
+========================================= */
+
+.cyber-certifications-accordion {
+  width: 100%;
+  overflow: hidden;
+
+  border: 1px solid #dedede;
+  border-radius: 11px;
+  background: #ffffff;
+}
+
+.cyber-certification-item {
+  border-bottom: 1px solid #dedede;
+}
+
+.cyber-certification-item:last-child {
+  border-bottom: none;
+}
+
+.cyber-certification-trigger {
+  width: 100%;
+  min-height: 57px;
+  padding: 16px 19px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  border: none;
+  background: #ffffff;
+  color: #292929;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background 250ms ease,
+    color 250ms ease;
+}
+
+.cyber-certification-item.active .cyber-certification-trigger {
+  background: linear-gradient(105deg, #5c9fe0, #83c1f3);
+  color: #ffffff;
+}
+
+.cyber-certification-trigger:hover {
+  background-color: #f3f8fc;
+}
+
+.cyber-certification-item.active .cyber-certification-trigger:hover {
+  background: linear-gradient(105deg, #5598dc, #79b9ed);
+}
+
+.cyber-certification-chevron {
+  flex-shrink: 0;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.cyber-certification-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+
+  transition:
+    grid-template-rows 350ms ease,
+    opacity 250ms ease;
+}
+
+.cyber-certification-content.open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.cyber-certification-content > div {
+  overflow: hidden;
+}
+
+.cyber-certification-content p {
+  margin: 0;
+  padding: 24px 19px 25px;
+
+  color: #686868;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   RIGHT CONTENT
+========================================= */
+
+.cyber-certifications-right {
+  align-self: center;
+  padding-left: 3px;
+}
+
+.cyber-certifications-right h3 {
+  max-width: 390px;
+  margin: 0 0 28px;
+
+  color: #28121e;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.22;
+  letter-spacing: -0.3px;
+}
+
+/* =========================================
+   PLATFORM ICONS
+========================================= */
+
+.cyber-certifications-platforms {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cyber-platform-icon {
+  width: 110px;
+  height: 110px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+  background: #f0f0ff;
+
+  transition:
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.cyber-platform-icon:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 9px 22px rgba(35, 48, 90, 0.1);
+}
+
+.cyber-platform-icon img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .cyber-certifications-top {
+    grid-template-columns: 1.4fr 0.9fr;
+    gap: 40px;
+  }
+
+  .cyber-certifications-bottom {
+    grid-template-columns: 1fr 1.05fr;
+    gap: 25px;
+  }
+
+  .cyber-certifications-right {
+    grid-column: 1 / -1;
+    padding-top: 10px;
+  }
+
+  .cyber-certifications-right h3 {
+    max-width: 650px;
+  }
+
+  .cyber-platform-icon {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 800px) {
+  .cyber-certifications {
+    padding: 50px 0 65px;
+  }
+
+  .cyber-certifications-container {
+    width: calc(100% - 40px);
+  }
+
+  .cyber-certifications-top {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .cyber-certificate-image {
+    max-width: 500px;
+  }
+
+  .cyber-certifications-bottom {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    margin-top: 30px;
+  }
+
+  .cyber-certifications-visual {
+    height: 380px;
+  }
+
+  .cyber-certifications-right {
+    grid-column: 1 / -1;
+  }
+
+  .cyber-certifications-right h3 {
+    max-width: 600px;
+    font-size: 22px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .cyber-certifications {
+    padding: 38px 0 50px;
+  }
+
+  .cyber-certifications-container {
+    width: calc(100% - 30px);
+  }
+
+  .cyber-certifications-intro h2 {
+    font-size: 30px;
+    letter-spacing: -0.6px;
+  }
+
+  .cyber-certifications-intro h2 br {
+    display: none;
+  }
+
+  .cyber-certifications-intro p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .cyber-certifications-label {
+    font-size: 14px;
+  }
+
+  .cyber-certifications-bottom {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cyber-certifications-visual {
+    height: 340px;
+  }
+
+  .cyber-certifications-right {
+    grid-column: auto;
+    padding: 10px 0;
+  }
+
+  .cyber-certifications-right h3 {
+    font-size: 21px;
+  }
+
+  .cyber-certifications-platforms {
+    gap: 10px;
+  }
+
+  .cyber-platform-icon {
+    width: 85px;
+    height: 85px;
+  }
+
+  .cyber-platform-icon img {
+    width: 44px;
+    height: 44px;
+  }
+}

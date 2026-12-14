@@ -1,0 +1,396 @@
+
+/* =================================
+   CAREER SUPPORT SECTION
+================================= */
+
+.career-support {
+  width: 100%;
+  padding: 55px 0 85px;
+  background:
+    radial-gradient(
+      ellipse at 95% 100%,
+      rgba(218, 185, 244, 0.32),
+      transparent 35%
+    ),
+    #f1f2f4;
+  box-sizing: border-box;
+}
+
+.career-support-inner {
+  width: 84%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* =================================
+   SECTION HEADING
+================================= */
+
+.career-support-heading {
+  margin-bottom: 26px;
+  text-align: center;
+}
+
+.career-support-label {
+  display: inline-block;
+  padding: 10px 17px;
+  margin-bottom: 16px;
+
+  border: 1px solid #d0deed;
+  border-radius: 6px;
+
+  color: #65a2d8;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.career-support-heading h2 {
+  margin: 0;
+
+  color: #29131f;
+  font-size: clamp(35px, 3vw, 49px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+/* =================================
+   CARD GRID
+================================= */
+
+.career-support-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+/* =================================
+   COMMON CARD STYLES
+================================= */
+
+.career-opportunities-card,
+.career-salary-card {
+  position: relative;
+  min-width: 0;
+  min-height: 600px;
+  padding: 48px 36px;
+
+  display: flex;
+  flex-direction: column;
+
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 13px;
+
+  background: rgba(255, 255, 255, 0.3);
+  box-sizing: border-box;
+}
+
+/* =================================
+   MENTORSHIP CARD
+================================= */
+
+.career-mentorship-card {
+  position: relative;
+  min-width: 0;
+  min-height: 600px;
+  padding: 48px 50px;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+  border-radius: 12px;
+
+  color: #ffffff;
+  background:
+    radial-gradient(
+      ellipse at 15% 5%,
+      rgba(0, 208, 190, 0.4),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 85% 85%,
+      rgba(105, 70, 200, 0.4),
+      transparent 40%
+    ),
+    #050608;
+}
+
+/* Intro text */
+
+.career-mentorship-intro {
+  max-width: 440px;
+  margin: 45px 0 24px auto;
+
+  color: #ffffff;
+  font-size: clamp(23px, 1.8vw, 31px);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: right;
+}
+
+.career-mentorship-divider {
+  width: 100%;
+  height: 1px;
+  margin: 0 0 45px;
+
+  background: rgba(255, 255, 255, 0.45);
+}
+
+/* Mentorship items */
+
+.career-mentorship-item {
+  display: grid;
+  grid-template-columns: 68px 1fr;
+  gap: 25px;
+  align-items: start;
+
+  margin-bottom: 35px;
+}
+
+.career-round-icon {
+  width: 68px;
+  height: 68px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #ffffff;
+
+  color: #5149b9;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.career-mentorship-item h4 {
+  margin: 0 0 12px;
+
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.career-mentorship-item p {
+  margin: 0;
+
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+/* =================================
+   CARD ICONS
+================================= */
+
+.career-card-icon {
+  width: 105px;
+  height: 105px;
+  margin-bottom: 60px;
+}
+
+.career-card-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* =================================
+   CAREER OPPORTUNITIES
+================================= */
+
+.career-opportunities-card h3,
+.career-salary-card h3 {
+  margin: 0 0 25px;
+
+  color: #29131f;
+  font-size: clamp(22px, 1.7vw, 29px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.career-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.career-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  color: #29232a;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.career-star {
+  flex-shrink: 0;
+  color: #68a8e8;
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+.career-explore-link {
+  display: inline-block;
+  margin-top: auto;
+  padding-top: 35px;
+
+  color: #69666b;
+  font-size: 16px;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.career-explore-link span {
+  color: #777777;
+}
+
+/* =================================
+   SALARY CARD
+================================= */
+
+.career-salary-card h3 {
+  margin-bottom: 24px;
+}
+
+.salary-list {
+  gap: 16px;
+}
+
+.salary-note {
+  margin: 26px 0 0;
+
+  color: #707078;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.salary-highlight {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  margin-top: auto;
+  padding-top: 35px;
+}
+
+.salary-highlight strong {
+  color: #65a2e4;
+  font-size: clamp(48px, 4vw, 65px);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.salary-highlight span {
+  color: #29131f;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1100px) {
+  .career-support-inner {
+    width: 90%;
+  }
+
+  .career-support-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+
+  .career-mentorship-card {
+    grid-column: 1 / -1;
+    min-height: auto;
+  }
+
+  .career-opportunities-card,
+  .career-salary-card {
+    min-height: 550px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 650px) {
+  .career-support {
+    padding: 45px 0 60px;
+  }
+
+  .career-support-inner {
+    width: 90%;
+  }
+
+  .career-support-label {
+    font-size: 16px;
+  }
+
+  .career-support-heading h2 {
+    font-size: 31px;
+  }
+
+  .career-support-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .career-mentorship-card {
+    grid-column: auto;
+    padding: 30px 25px;
+  }
+
+  .career-mentorship-intro {
+    margin-top: 25px;
+    font-size: 24px;
+  }
+
+  .career-mentorship-item {
+    grid-template-columns: 55px 1fr;
+    gap: 16px;
+  }
+
+  .career-round-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 27px;
+  }
+
+  .career-mentorship-item h4 {
+    font-size: 18px;
+  }
+
+  .career-mentorship-item p {
+    font-size: 15px;
+  }
+
+  .career-opportunities-card,
+  .career-salary-card {
+    min-height: 520px;
+    padding: 30px 25px;
+  }
+
+  .career-card-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 35px;
+  }
+
+  .career-opportunities-card h3,
+  .career-salary-card h3 {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,245 @@
+
+/* =========================================
+   GENERATIVE AI - WHO IS THIS PROGRAMME FOR
+========================================= */
+
+.genai-audience-section {
+  position: relative;
+  width: 100%;
+  padding: 85px 0;
+  background: linear-gradient(
+    110deg,
+    #f0f3f7 0%,
+    #f4f5f8 55%,
+    #f0eaf7 100%
+  );
+  overflow: hidden;
+}
+
+.genai-audience-container {
+  width: 82%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* IMAGE */
+
+.genai-audience-image {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 11px;
+  background: #08090d;
+}
+
+.genai-audience-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.genai-audience-image:hover img {
+  transform: scale(1.035);
+}
+
+/* CONTENT */
+
+.genai-audience-content {
+  width: 100%;
+}
+
+.genai-audience-label {
+  display: inline-block;
+  padding: 8px 15px;
+  margin-bottom: 17px;
+  border: 1px solid #d4e0ec;
+  border-radius: 4px;
+  color: #68a5df;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.genai-audience-content h2 {
+  max-width: 650px;
+  margin: 0 0 25px;
+  color: #291923;
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.8px;
+}
+
+.genai-audience-description {
+  max-width: 720px;
+  margin: 0 0 28px;
+  color: #666773;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* AUDIENCE LIST */
+
+.genai-audience-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.genai-audience-item {
+  min-height: 53px;
+  padding: 13px 15px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #d9dce5;
+  border-radius: 0;
+  cursor: pointer;
+  color: #888b9b;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    border-radius 0.3s ease,
+    padding 0.3s ease;
+  outline: none;
+}
+
+.genai-audience-item:last-child {
+  border-bottom: none;
+}
+
+.genai-audience-number {
+  min-width: 31px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #999baa;
+  transition: color 0.3s ease;
+}
+
+.genai-audience-title {
+  font-size: 19px;
+  line-height: 1.4;
+  font-weight: 550;
+  color: #565361;
+  transition: color 0.3s ease;
+}
+
+/* ACTIVE ITEM */
+
+.genai-audience-item.active {
+  padding-left: 15px;
+  background: linear-gradient(
+    105deg,
+    #202c49 0%,
+    #559ce0 100%
+  );
+  border-bottom-color: transparent;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.genai-audience-item.active .genai-audience-number,
+.genai-audience-item.active .genai-audience-title {
+  color: #fff;
+}
+
+.genai-audience-item:hover:not(.active) {
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 5px;
+}
+
+.genai-audience-item:focus-visible {
+  outline: 2px solid #559ce0;
+  outline-offset: 3px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+  .genai-audience-container {
+    width: 88%;
+    gap: 50px;
+  }
+
+  .genai-audience-content h2 {
+    font-size: 36px;
+  }
+
+  .genai-audience-image {
+    height: 460px;
+  }
+
+  .genai-audience-title {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 850px) {
+  .genai-audience-section {
+    padding: 65px 0;
+  }
+
+  .genai-audience-container {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .genai-audience-image {
+    height: 480px;
+  }
+
+  .genai-audience-content h2 {
+    max-width: 650px;
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 600px) {
+  .genai-audience-section {
+    padding: 45px 0;
+  }
+
+  .genai-audience-container {
+    width: 90%;
+    gap: 30px;
+  }
+
+  .genai-audience-image {
+    height: 370px;
+  }
+
+  .genai-audience-label {
+    font-size: 13px;
+  }
+
+  .genai-audience-content h2 {
+    font-size: 30px;
+  }
+
+  .genai-audience-description {
+    font-size: 14px;
+  }
+
+  .genai-audience-item {
+    min-height: 50px;
+    gap: 12px;
+    padding: 11px 10px;
+  }
+
+  .genai-audience-number {
+    min-width: 27px;
+    font-size: 16px;
+  }
+
+  .genai-audience-title {
+    font-size: 14px;
+  }
+}

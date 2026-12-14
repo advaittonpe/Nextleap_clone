@@ -1,0 +1,358 @@
+
+/* =================================
+   CERTIFICATION SECTION
+================================= */
+
+.certification-section {
+  width: 100%;
+  padding: 55px 4.75% 70px;
+  background: #ffffff;
+  color: #29131f;
+  box-sizing: border-box;
+}
+
+/* =================================
+   TOP SECTION
+================================= */
+
+.certification-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 0.95fr);
+  gap: 38px;
+  align-items: start;
+  max-width: 1520px;
+  margin: 0 auto 42px;
+}
+
+.certification-intro {
+  width: 100%;
+}
+
+.certification-label {
+  display: inline-block;
+  padding: 9px 16px;
+  margin-bottom: 17px;
+  border: 1px solid #d5e3f0;
+  border-radius: 6px;
+  color: #65a2d8;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.certification-intro h2 {
+  max-width: 900px;
+  margin: 0 0 27px;
+  color: #29131f;
+  font-size: clamp(38px, 3vw, 49px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -1px;
+}
+
+.certification-intro p {
+  max-width: 930px;
+  margin: 0;
+  color: #707070;
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+.certification-preview {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.certification-preview img {
+  display: block;
+  width: 100%;
+  max-width: 485px;
+  aspect-ratio: 1.5 / 1;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 11px;
+}
+
+/* =================================
+   BOTTOM CONTENT
+================================= */
+
+.certification-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 32px;
+  align-items: start;
+  max-width: 1520px;
+  margin: 0 auto;
+}
+
+/* AI IMAGE */
+
+.certification-ai-image {
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 11px;
+  background: #101010;
+}
+
+.certification-ai-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* =================================
+   ACCORDION
+================================= */
+
+.certification-accordion {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #d8d8d8;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.certification-accordion-item {
+  border-bottom: 1px solid #dedede;
+}
+
+.certification-accordion-item:last-child {
+  border-bottom: none;
+}
+
+.certification-accordion-trigger {
+  width: 100%;
+  min-height: 66px;
+  padding: 17px 21px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: none;
+  background: #ffffff;
+  color: #292929;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.certification-accordion-item.open
+.certification-accordion-trigger {
+  color: #ffffff;
+  background: linear-gradient(105deg, #5899df, #80bdf0);
+}
+
+.certification-chevron {
+  flex-shrink: 0;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.certification-accordion-description {
+  padding: 21px 21px 24px;
+  color: #707070;
+  font-size: 16px;
+  line-height: 1.7;
+  background: #ffffff;
+}
+
+/* =================================
+   BENEFITS / RIGHT COLUMN
+================================= */
+
+.certification-benefits {
+  padding-left: 5px;
+}
+
+.certification-benefits h3 {
+  max-width: 500px;
+  margin: -10px 0 30px;
+  color: #29131f;
+  font-size: clamp(24px, 1.8vw, 30px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* =================================
+   TOOL ICON CARDS
+================================= */
+
+.certification-tools {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 420px;
+}
+
+.certification-tool {
+  aspect-ratio: 1 / 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #f0effb;
+}
+
+.teams-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 39px;
+  height: 35px;
+  border-radius: 7px;
+  color: #ffffff;
+  background: #5552b8;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.teams-shapes {
+  margin-left: -8px;
+  margin-top: -26px;
+  color: #7974e8;
+  font-size: 23px;
+}
+
+.messenger-logo {
+  width: 61px;
+  height: 61px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #ffffff;
+  background: linear-gradient(145deg, #d92de7, #087cf1);
+  font-size: 32px;
+  transform: rotate(-15deg);
+}
+
+.slack-logo {
+  color: #28b98a;
+  font-size: 67px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 1100px) {
+  .certification-section {
+    padding: 50px 3%;
+  }
+
+  .certification-top {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .certification-intro h2 {
+    font-size: 38px;
+  }
+
+  .certification-intro p {
+    font-size: 16px;
+  }
+
+  .certification-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+
+  .certification-benefits {
+    grid-column: 1 / -1;
+    padding: 15px 0 0;
+  }
+
+  .certification-benefits h3 {
+    max-width: 750px;
+    font-size: 27px;
+  }
+
+  .certification-ai-image {
+    height: 340px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 700px) {
+  .certification-section {
+    padding: 40px 18px 50px;
+  }
+
+  .certification-top {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-bottom: 30px;
+  }
+
+  .certification-label {
+    font-size: 16px;
+    padding: 7px 12px;
+  }
+
+  .certification-intro h2 {
+    font-size: 32px;
+    line-height: 1.15;
+    margin-bottom: 17px;
+  }
+
+  .certification-intro p {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .certification-preview {
+    justify-content: center;
+  }
+
+  .certification-preview img {
+    max-width: 100%;
+  }
+
+  .certification-content {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .certification-ai-image {
+    height: 300px;
+  }
+
+  .certification-accordion-trigger {
+    min-height: 60px;
+    padding: 15px;
+    font-size: 15px;
+  }
+
+  .certification-accordion-description {
+    padding: 18px 15px;
+    font-size: 14px;
+  }
+
+  .certification-benefits {
+    grid-column: auto;
+    padding: 5px 0 0;
+  }
+
+  .certification-benefits h3 {
+    margin: 0 0 22px;
+    font-size: 24px;
+  }
+
+  .certification-tools {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,550 @@
+
+/* ==========================================
+   CURRICULUM SECTION
+========================================== */
+
+.curriculum-section {
+  width: 100%;
+  padding: 50px 1.5% 70px;
+  background: #fff;
+  color: #14243e;
+  box-sizing: border-box;
+  position: relative;
+  overflow: visible;
+}
+
+.curriculum-header {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.curriculum-label {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid #dce3eb;
+  border-radius: 6px;
+  color: #5b9bd5;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.curriculum-header h2 {
+  margin: 15px 0 20px;
+  color: #24131b;
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.curriculum-header p {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #697386;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* ==========================================
+   MAIN TWO-COLUMN LAYOUT
+========================================== */
+
+.curriculum-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 30px;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  align-items: start;
+  position: relative;
+  overflow: visible;
+}
+
+/* ==========================================
+   LEFT STICKY SIDEBAR
+========================================== */
+
+.curriculum-sidebar {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+  width: 100%;
+  height: fit-content;
+  max-height: calc(100vh - 120px);
+  padding: 12px;
+  box-sizing: border-box;
+  border: 1px solid #e2e8ee;
+  border-radius: 14px;
+  background: #f2f6f9;
+  overflow-y: auto;
+  overflow-x: hidden;
+  z-index: 20;
+  scrollbar-width: thin;
+  scrollbar-color: #c5d0dc transparent;
+}
+
+.curriculum-sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.curriculum-sidebar::-webkit-scrollbar-thumb {
+  background: #c5d0dc;
+  border-radius: 10px;
+}
+
+/* ==========================================
+   SIDEBAR MODULE LIST
+========================================== */
+
+.curriculum-module-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.curriculum-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-left: 3px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: #17243a;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.curriculum-nav-item:hover {
+  background: #fff;
+}
+
+.curriculum-nav-item.active {
+  border-left-color: #2877cc;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(20, 40, 70, 0.07);
+}
+
+.curriculum-nav-number {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #e0e7ed;
+  border-radius: 50%;
+  background: #fff;
+  color: #14243e;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.curriculum-nav-item.active .curriculum-nav-number {
+  border-color: #142b50;
+  background: #142b50;
+  color: #fff;
+}
+
+.curriculum-nav-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.curriculum-nav-text strong {
+  color: #202b3b;
+  font-size: 14px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.curriculum-nav-text small {
+  color: #687386;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   DOWNLOAD BUTTON
+========================================== */
+
+.curriculum-download {
+  width: 100%;
+  margin-top: 12px;
+  padding: 13px 10px;
+  border: none;
+  border-radius: 9px;
+  background: #14294e;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.curriculum-download:hover {
+  background: #214475;
+}
+
+/* ==========================================
+   RIGHT MODULE CONTENT
+========================================== */
+
+.curriculum-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+  overflow: visible;
+}
+
+.curriculum-module-card {
+  width: 100%;
+  padding: 28px 30px;
+  box-sizing: border-box;
+  border: 1px solid #e4e6e9;
+  border-radius: 16px;
+  background: #fff;
+  scroll-margin-top: 110px;
+}
+
+/* ==========================================
+   MODULE HEADER
+========================================== */
+
+.curriculum-module-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 19px;
+  border-bottom: 1px solid #e3e6e9;
+}
+
+.curriculum-module-meta {
+  display: block;
+  margin-bottom: 8px;
+  color: #347dc4;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.curriculum-module-header h3 {
+  margin: 0;
+  color: #14243e;
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.curriculum-module-tag {
+  flex-shrink: 0;
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: #14294e;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ==========================================
+   WEEK CONTENT
+========================================== */
+
+.curriculum-lessons {
+  display: flex;
+  flex-direction: column;
+}
+
+.curriculum-week {
+  padding: 24px 0 9px;
+  border-bottom: 1px dashed #e3e7eb;
+}
+
+.curriculum-week:last-child {
+  border-bottom: none;
+}
+
+.curriculum-week-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+
+.curriculum-week-label {
+  flex-shrink: 0;
+  padding: 8px 13px;
+  border-radius: 8px;
+  background: #eaf2fc;
+  color: #2876c5;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.curriculum-week-heading h4 {
+  margin: 0;
+  color: #1c293c;
+  font-size: 19px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+/* ==========================================
+   TOPIC CARDS
+========================================== */
+
+.curriculum-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.curriculum-topic {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 13px 17px;
+  border-radius: 11px;
+  background: #f2f6f9;
+}
+
+.curriculum-topic-dot {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  margin-top: 5px;
+  border: 3px solid #3983ca;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.curriculum-topic h5 {
+  margin: 0 0 4px;
+  color: #202b3b;
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+.curriculum-topic p {
+  margin: 0;
+  color: #687386;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   WEEK OUTCOME
+========================================== */
+
+.curriculum-outcome {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 14px 17px;
+  border-radius: 10px;
+  background: #14294e;
+  color: #fff;
+}
+
+.curriculum-outcome-icon {
+  flex-shrink: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.curriculum-outcome p {
+  margin: 0;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.curriculum-outcome strong {
+  font-weight: 700;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+  .curriculum-section {
+    padding: 45px 3% 60px;
+  }
+
+  .curriculum-layout {
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .curriculum-sidebar {
+    top: 85px;
+    max-height: calc(100vh - 100px);
+  }
+
+  .curriculum-module-card {
+    padding: 24px 20px;
+  }
+
+  .curriculum-module-header h3 {
+    font-size: 23px;
+  }
+
+  .curriculum-week-heading h4 {
+    font-size: 17px;
+  }
+
+  .curriculum-topic p {
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+  .curriculum-section {
+    padding: 40px 5% 55px;
+  }
+
+  .curriculum-header {
+    margin-bottom: 30px;
+  }
+
+  .curriculum-label {
+    font-size: 15px;
+    padding: 7px 12px;
+  }
+
+  .curriculum-header h2 {
+    font-size: 30px;
+    margin: 14px 0;
+  }
+
+  .curriculum-header p {
+    font-size: 14px;
+  }
+
+  .curriculum-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .curriculum-sidebar {
+    position: relative;
+    top: auto;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .curriculum-module-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .curriculum-nav-item {
+    gap: 8px;
+    padding: 9px 7px;
+  }
+
+  .curriculum-nav-number {
+    width: 27px;
+    height: 27px;
+    font-size: 12px;
+  }
+
+  .curriculum-nav-text strong {
+    font-size: 11px;
+  }
+
+  .curriculum-nav-text small {
+    font-size: 10px;
+  }
+
+  .curriculum-download {
+    font-size: 13px;
+  }
+
+  .curriculum-module-card {
+    padding: 20px 15px;
+    border-radius: 13px;
+  }
+
+  .curriculum-module-header {
+    gap: 10px;
+    padding-bottom: 16px;
+  }
+
+  .curriculum-module-header h3 {
+    font-size: 20px;
+  }
+
+  .curriculum-module-meta {
+    font-size: 12px;
+  }
+
+  .curriculum-module-tag {
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+
+  .curriculum-week {
+    padding-top: 19px;
+  }
+
+  .curriculum-week-heading {
+    align-items: flex-start;
+    gap: 9px;
+  }
+
+  .curriculum-week-label {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+
+  .curriculum-week-heading h4 {
+    font-size: 15px;
+  }
+
+  .curriculum-topic {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .curriculum-topic-dot {
+    width: 12px;
+    height: 12px;
+  }
+
+  .curriculum-topic h5 {
+    font-size: 14px;
+  }
+
+  .curriculum-topic p {
+    font-size: 12px;
+  }
+
+  .curriculum-outcome {
+    gap: 9px;
+    padding: 12px;
+  }
+
+  .curriculum-outcome-icon {
+    font-size: 18px;
+  }
+
+  .curriculum-outcome p {
+    font-size: 12px;
+  }
+}

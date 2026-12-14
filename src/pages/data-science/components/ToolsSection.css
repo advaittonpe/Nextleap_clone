@@ -1,0 +1,235 @@
+
+/* =========================================
+   DATA SCIENCE - TOOLS SECTION
+========================================= */
+
+.ds-tools-section {
+  width: 100%;
+  padding: 58px 0 48px;
+  box-sizing: border-box;
+  background: #ffffff;
+}
+
+.ds-tools-container {
+  position: relative;
+  isolation: isolate;
+  width: calc(100% - 100px);
+  max-width: 1334px;
+  min-height: 472px;
+  margin: 0 auto;
+  padding: 76px 45px;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(0, 157, 145, 0.12),
+      transparent 45%,
+      rgba(255, 255, 255, 0.13)
+    ),
+    linear-gradient(
+      110deg,
+      #55bfae 0%,
+      #68d2ae 48%,
+      #72d8b8 100%
+    );
+}
+
+/* Decorative geometric background */
+
+.ds-tools-container::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 620px;
+  height: 620px;
+  left: -130px;
+  bottom: -430px;
+
+  background: rgba(0, 139, 151, 0.22);
+  transform: rotate(45deg);
+}
+
+.ds-tools-container::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 500px;
+  height: 500px;
+  right: -250px;
+  top: -350px;
+
+  background: rgba(174, 255, 219, 0.13);
+  transform: rotate(45deg);
+}
+
+/* =========================================
+   INDIVIDUAL COLUMNS
+========================================= */
+
+.ds-tools-item {
+  min-width: 0;
+  padding: 0 48px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  border-right: 1px solid rgba(255, 255, 255, 0.27);
+}
+
+.ds-tools-item:first-child {
+  padding-left: 66px;
+}
+
+.ds-tools-item:last-child {
+  border-right: none;
+}
+
+/* NUMBER */
+
+.ds-tools-number {
+  display: block;
+  margin-bottom: 47px;
+
+  color: #ffffff;
+  font-size: 58px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* HEADING */
+
+.ds-tools-item h3 {
+  max-width: 300px;
+  margin: 0 0 16px;
+
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.3px;
+}
+
+/* DESCRIPTION */
+
+.ds-tools-item p {
+  max-width: 310px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.96);
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ds-tools-container {
+    width: calc(100% - 70px);
+    min-height: 440px;
+    padding: 65px 25px;
+  }
+
+  .ds-tools-item {
+    padding: 0 30px;
+  }
+
+  .ds-tools-item:first-child {
+    padding-left: 35px;
+  }
+
+  .ds-tools-number {
+    font-size: 52px;
+    margin-bottom: 42px;
+  }
+
+  .ds-tools-item h3 {
+    font-size: 20px;
+  }
+
+  .ds-tools-item p {
+    font-size: 14.5px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 800px) {
+  .ds-tools-section {
+    padding: 40px 0;
+  }
+
+  .ds-tools-container {
+    width: calc(100% - 48px);
+    padding: 42px 30px;
+    gap: 32px;
+    grid-template-columns: 1fr;
+  }
+
+  .ds-tools-item,
+  .ds-tools-item:first-child {
+    padding: 0 0 28px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .ds-tools-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .ds-tools-number {
+    margin-bottom: 20px;
+    font-size: 46px;
+  }
+
+  .ds-tools-item h3 {
+    max-width: 100%;
+    margin-bottom: 10px;
+    font-size: 21px;
+  }
+
+  .ds-tools-item p {
+    max-width: 100%;
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .ds-tools-container {
+    width: calc(100% - 32px);
+    padding: 32px 24px;
+    border-radius: 9px;
+    gap: 26px;
+  }
+
+  .ds-tools-number {
+    font-size: 40px;
+  }
+
+  .ds-tools-item h3 {
+    font-size: 19px;
+  }
+
+  .ds-tools-item p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}

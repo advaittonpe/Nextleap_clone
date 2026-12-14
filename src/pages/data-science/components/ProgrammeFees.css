@@ -1,0 +1,369 @@
+
+/* =========================================
+   PROGRAMME FEES SECTION
+========================================= */
+
+.ds-fees-section {
+  width: 100%;
+  padding: 65px 0 80px;
+  background: #fff;
+}
+
+.ds-fees-container {
+  width: 73%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 65px;
+  align-items: start;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.ds-fees-left {
+  width: 100%;
+}
+
+.ds-fees-label {
+  display: inline-block;
+  padding: 8px 13px;
+  margin-bottom: 14px;
+  border: 1px solid #d7e4ee;
+  border-radius: 5px;
+  color: #65a6df;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.ds-fees-left h2 {
+  margin: 0 0 22px;
+  color: #291923;
+  font-size: 36px;
+  line-height: 1.22;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.ds-fees-description {
+  margin: 0 0 34px;
+  color: #666b73;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   PAYMENT OPTIONS
+========================================= */
+
+.ds-fees-options {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+.ds-fees-options::before {
+  content: "";
+  position: absolute;
+  top: 35px;
+  bottom: 35px;
+  left: 21px;
+  width: 1px;
+  background: #c8bdf0;
+}
+
+.ds-fees-option {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.ds-fees-icon {
+  width: 44px;
+  height: 44px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #63b0e9, #5196d5);
+  color: #fff;
+}
+
+.ds-fees-option:nth-child(2) .ds-fees-icon {
+  background: linear-gradient(135deg, #a49df2, #8883e7);
+}
+
+.ds-fees-option:nth-child(3) .ds-fees-icon {
+  background: linear-gradient(135deg, #c1b9ed, #9994df);
+}
+
+.ds-fees-option-content h3 {
+  margin: 0 0 12px;
+  color: #291923;
+  font-size: 21px;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.ds-fees-option-content p {
+  margin: 0;
+  color: #686c75;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   RIGHT DARK CARD
+========================================= */
+
+.ds-fees-card {
+  min-height: 430px;
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 35px;
+  padding: 42px 43px;
+  border-radius: 9px;
+  background: #111214;
+  color: #fff;
+}
+
+/* DECORATIVE BACKGROUND */
+
+.ds-fees-card-decoration {
+  position: absolute;
+  width: 300px;
+  height: 450px;
+  top: -120px;
+  right: -110px;
+  border: 1px solid rgba(0, 165, 220, 0.35);
+  border-radius: 48%;
+  transform: rotate(25deg);
+  pointer-events: none;
+}
+
+.ds-fees-card-decoration::before,
+.ds-fees-card-decoration::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(0, 165, 220, 0.3);
+  border-radius: 48%;
+}
+
+.ds-fees-card-decoration::after {
+  inset: 24px;
+}
+
+/* CARD LEFT */
+
+.ds-fees-card-left,
+.ds-fees-card-right {
+  position: relative;
+  z-index: 1;
+}
+
+.ds-fees-course-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.ds-fees-course-heading h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.15;
+  font-weight: 600;
+}
+
+.ds-fees-enrol-tag {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 7px;
+  border-radius: 4px;
+  background: #fff;
+  color: #211620;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ds-fees-divider {
+  width: 100%;
+  height: 1px;
+  margin: 27px 0 14px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.ds-fees-card-left > h2 {
+  margin: 0 0 2px;
+  color: #fff;
+  font-size: 39px;
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+.ds-fees-card-left > p {
+  margin: 0 0 28px;
+  color: #e0e0e0;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* CARD BUTTON */
+
+.ds-fees-button {
+  width: 100%;
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3px;
+  padding: 12px;
+  border-radius: 7px;
+  background: #579ee0;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.25s ease;
+}
+
+.ds-fees-button:hover {
+  background: #438bd0;
+}
+
+/* =========================================
+   CARD BENEFITS
+========================================= */
+
+.ds-fees-card-right {
+  padding-top: 49px;
+}
+
+.ds-fees-card-right ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ds-fees-card-right li {
+  display: grid;
+  grid-template-columns: 10px 1fr;
+  gap: 10px;
+  align-items: start;
+  color: #e2e5eb;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ds-fees-bullet {
+  padding-top: 2px;
+  color: #8581f4;
+  font-size: 11px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .ds-fees-container {
+    width: 88%;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 35px;
+  }
+
+  .ds-fees-card {
+    padding: 32px 25px;
+    gap: 22px;
+  }
+
+  .ds-fees-course-heading h3 {
+    font-size: 22px;
+  }
+
+  .ds-fees-card-left > h2 {
+    font-size: 33px;
+  }
+
+  .ds-fees-option-content h3 {
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+   MOBILE / SMALL TABLET
+========================================= */
+
+@media (max-width: 750px) {
+  .ds-fees-section {
+    padding: 45px 0 60px;
+  }
+
+  .ds-fees-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ds-fees-left h2 {
+    font-size: 30px;
+  }
+
+  .ds-fees-card {
+    min-height: 400px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .ds-fees-card {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 28px 24px;
+  }
+
+  .ds-fees-card-right {
+    padding-top: 5px;
+  }
+
+  .ds-fees-card-left > h2 {
+    font-size: 32px;
+  }
+
+  .ds-fees-course-heading h3 {
+    font-size: 23px;
+  }
+
+  .ds-fees-option {
+    gap: 13px;
+  }
+
+  .ds-fees-option-content h3 {
+    font-size: 18px;
+  }
+
+  .ds-fees-option-content p {
+    font-size: 14px;
+  }
+}

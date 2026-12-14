@@ -1,0 +1,320 @@
+
+/* =========================================
+   NEXTLEAP - AGENTIC AI
+   WHO IS THIS PROGRAMME FOR
+========================================= */
+
+.agentic-audience {
+  width: 100%;
+  padding: 65px 0 75px;
+  background: #f0f2f5;
+  box-sizing: border-box;
+}
+
+.agentic-audience-container {
+  width: 82%;
+  max-width: 1340px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.2fr;
+  column-gap: 82px;
+  align-items: center;
+}
+
+/* LEFT IMAGE */
+
+.agentic-audience-image {
+  width: 100%;
+  height: 575px;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #dce5ef;
+}
+
+.agentic-audience-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* RIGHT CONTENT */
+
+.agentic-audience-content {
+  min-width: 0;
+}
+
+/* SECTION LABEL */
+
+.agentic-audience-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 41px;
+  padding: 0 15px;
+  margin-bottom: 14px;
+
+  border: 1px solid #c5d9ee;
+  border-radius: 5px;
+
+  color: #5799df;
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: 0.1px;
+}
+
+/* HEADING */
+
+.agentic-audience-content h2 {
+  margin: 0 0 23px;
+  color: #261923;
+  font-size: clamp(32px, 2.7vw, 43px);
+  line-height: 1.2;
+  font-weight: 550;
+  letter-spacing: -1px;
+}
+
+/* INTRODUCTION */
+
+.agentic-audience-intro {
+  margin: 0 0 30px;
+  color: #686b73;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* AUDIENCE LIST */
+
+.agentic-audience-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.agentic-audience-item {
+  position: relative;
+  width: 100%;
+  min-height: 53px;
+  padding: 12px 15px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  border: none;
+  border-bottom: 1px solid #d8dce4;
+  border-radius: 0;
+
+  background: transparent;
+  color: #666774;
+
+  text-align: left;
+  cursor: pointer;
+
+  transition:
+    background 250ms ease,
+    color 250ms ease,
+    border-radius 250ms ease;
+}
+
+.agentic-audience-item:last-child {
+  border-bottom-color: transparent;
+}
+
+/* NUMBER */
+
+.agentic-audience-number {
+  flex-shrink: 0;
+  font-size: 19px;
+  font-weight: 600;
+  color: #858594;
+}
+
+/* TITLE */
+
+.agentic-audience-title {
+  font-size: 19px;
+  font-weight: 550;
+  line-height: 1.4;
+  color: #686876;
+}
+
+/* ACTIVE ROW */
+
+.agentic-audience-item.active {
+  background: linear-gradient(
+    105deg,
+    #202d4a 0%,
+    #579ce0 100%
+  );
+
+  border-bottom-color: transparent;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.agentic-audience-item.active .agentic-audience-number,
+.agentic-audience-item.active .agentic-audience-title {
+  color: #fff;
+}
+
+/* HOVER */
+
+.agentic-audience-item:not(.active):hover {
+  background: rgba(87, 156, 224, 0.07);
+}
+
+.agentic-audience-item:focus-visible {
+  outline: 2px solid #579ce0;
+  outline-offset: 2px;
+}
+
+/* PREREQUISITES */
+
+.agentic-audience-prerequisites {
+  margin-top: 27px;
+}
+
+.agentic-audience-prerequisites h3 {
+  margin: 0 0 16px;
+  color: #261923;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+/* PREREQUISITES LIST */
+
+.agentic-audience-prerequisites ul {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agentic-audience-prerequisites li {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  color: #29232d;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+.agentic-prerequisite-bullet {
+  flex-shrink: 0;
+  margin-top: 4px;
+  color: #8174ef;
+  font-size: 11px;
+}
+
+/* LAPTOP */
+
+@media (max-width: 1200px) {
+  .agentic-audience-container {
+    width: 88%;
+    column-gap: 50px;
+  }
+
+  .agentic-audience-image {
+    height: 520px;
+  }
+
+  .agentic-audience-content h2 {
+    font-size: 36px;
+  }
+
+  .agentic-audience-title {
+    font-size: 17px;
+  }
+
+  .agentic-audience-item {
+    gap: 15px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .agentic-audience {
+    padding: 55px 0 65px;
+  }
+
+  .agentic-audience-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .agentic-audience-image {
+    height: 480px;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .agentic-audience-content h2 {
+    font-size: 36px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+  .agentic-audience {
+    padding: 40px 0 50px;
+  }
+
+  .agentic-audience-container {
+    width: 90%;
+    gap: 30px;
+  }
+
+  .agentic-audience-image {
+    height: 390px;
+  }
+
+  .agentic-audience-label {
+    min-height: 35px;
+    padding: 0 10px;
+    font-size: 14px;
+  }
+
+  .agentic-audience-content h2 {
+    font-size: 30px;
+    letter-spacing: -0.6px;
+  }
+
+  .agentic-audience-intro {
+    font-size: 15px;
+    margin-bottom: 22px;
+  }
+
+  .agentic-audience-item {
+    min-height: 52px;
+    padding: 11px 10px;
+    gap: 12px;
+  }
+
+  .agentic-audience-number {
+    font-size: 16px;
+  }
+
+  .agentic-audience-title {
+    font-size: 14px;
+  }
+
+  .agentic-audience-prerequisites {
+    margin-top: 23px;
+  }
+
+  .agentic-audience-prerequisites li {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,444 @@
+
+/* =========================================
+   AGENTIC AI - PROGRAMME FEES
+========================================= */
+
+.agentic-fees {
+  position: relative;
+  width: 100%;
+  padding: 76px 0 90px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.agentic-fees-container {
+  width: calc(100% - 100px);
+  max-width: 1340px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.95fr 1.25fr;
+  gap: 75px;
+  align-items: start;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.agentic-fees-left {
+  min-width: 0;
+}
+
+.agentic-fees-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 15px;
+  border: 1px solid #d6e1ed;
+  border-radius: 5px;
+  color: #62a4df;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: 0.25px;
+}
+
+.agentic-fees-left > h2 {
+  margin: 17px 0 24px;
+  color: #29151f;
+  font-size: clamp(35px, 3.1vw, 44px);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -1px;
+}
+
+.agentic-fees-description {
+  max-width: 550px;
+  margin: 0 0 38px;
+  color: #68717d;
+  font-size: 16.5px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   PAYMENT TIMELINE
+========================================= */
+
+.agentic-fees-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.agentic-fees-timeline::before {
+  content: "";
+  position: absolute;
+  top: 43px;
+  bottom: 43px;
+  left: 24px;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    #c8d8ed,
+    #c8c5ec,
+    #d5d9e9
+  );
+}
+
+.agentic-fees-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 49px 1fr;
+  gap: 23px;
+  padding-bottom: 30px;
+}
+
+.agentic-fees-item:last-child {
+  padding-bottom: 0;
+}
+
+.agentic-fees-icon {
+  position: relative;
+  z-index: 1;
+  width: 49px;
+  height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: #fff;
+  transition:
+    transform 350ms ease,
+    box-shadow 350ms ease;
+}
+
+.agentic-fees-icon.blue {
+  background: linear-gradient(135deg, #65b6ec, #4e91d5);
+}
+
+.agentic-fees-icon.purple {
+  background: linear-gradient(135deg, #a4a0f3, #8583e9);
+}
+
+.agentic-fees-item:hover .agentic-fees-icon {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(91, 133, 211, 0.22);
+}
+
+.agentic-fees-item-content {
+  padding-top: 0;
+}
+
+.agentic-fees-item-content h3 {
+  margin: 0 0 13px;
+  color: #29151f;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.agentic-fees-item-content p {
+  max-width: 450px;
+  margin: 0;
+  color: #68717d;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   RIGHT CONTACT CARD
+========================================= */
+
+.agentic-fees-contact {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 450px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  padding: 48px;
+  border-radius: 11px;
+  color: #fff;
+  background:
+    radial-gradient(
+      circle at 90% 50%,
+      rgba(0, 97, 151, 0.12),
+      transparent 45%
+    ),
+    #101112;
+  box-shadow: 0 14px 38px rgba(20, 24, 38, 0.1);
+}
+
+/* Decorative flowing lines */
+
+.agentic-fees-decoration {
+  position: absolute;
+  z-index: -1;
+  top: -100px;
+  right: -85px;
+  width: 400px;
+  height: 650px;
+  border-radius: 50%;
+  transform: rotate(12deg);
+  opacity: 0.8;
+  pointer-events: none;
+  background: repeating-radial-gradient(
+    ellipse at center,
+    transparent 0,
+    transparent 7px,
+    rgba(0, 150, 220, 0.6) 8px,
+    transparent 9px
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    black,
+    transparent 95%
+  );
+}
+
+.agentic-fees-contact-content {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.agentic-fees-course-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.agentic-fees-course-heading h3 {
+  max-width: 210px;
+  margin: 0;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.22;
+  font-weight: 650;
+}
+
+.agentic-fees-course-heading span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+  padding: 4px 7px;
+  border-radius: 4px;
+  color: #211c22;
+  background: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.agentic-fees-contact-divider {
+  width: 100%;
+  height: 1px;
+  margin: 28px 0 17px;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.agentic-fees-contact-content > h2 {
+  margin: 0 0 4px;
+  color: #fff;
+  font-size: clamp(37px, 3.3vw, 48px);
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: -1px;
+}
+
+.agentic-fees-contact-description {
+  margin: 8px 0 28px;
+  color: #e1e5e9;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.agentic-fees-button {
+  min-height: 70px;
+  width: 100%;
+  max-width: 280px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 13px 18px;
+  border-radius: 7px;
+  color: #fff;
+  background: linear-gradient(110deg, #579bdc, #63a9e9);
+  text-align: center;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.35;
+  box-shadow: 0 7px 18px rgba(48, 131, 208, 0.2);
+  transition:
+    transform 300ms ease,
+    box-shadow 300ms ease,
+    background 300ms ease;
+}
+
+.agentic-fees-button:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(110deg, #428bd1, #58a6ee);
+  box-shadow: 0 12px 25px rgba(48, 131, 208, 0.3);
+}
+
+/* =========================================
+   BENEFITS LIST
+========================================= */
+
+.agentic-fees-benefits {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.agentic-fees-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  color: #e4e9ef;
+  font-size: 16px;
+  line-height: 1.45;
+  transition: transform 300ms ease, color 300ms ease;
+}
+
+.agentic-fees-benefits li:hover {
+  transform: translateX(5px);
+  color: #fff;
+}
+
+.agentic-fees-benefits li span {
+  flex-shrink: 0;
+  color: #8275ee;
+  font-size: 13px;
+  padding-top: 3px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .agentic-fees-container {
+    width: calc(100% - 70px);
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 40px;
+  }
+
+  .agentic-fees-contact {
+    padding: 35px;
+    gap: 22px;
+  }
+
+  .agentic-fees-course-heading {
+    flex-direction: column;
+  }
+
+  .agentic-fees-course-heading h3 {
+    font-size: 22px;
+  }
+
+  .agentic-fees-benefits li {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 850px) {
+  .agentic-fees {
+    padding: 65px 0 75px;
+  }
+
+  .agentic-fees-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .agentic-fees-left > h2 {
+    font-size: 40px;
+  }
+
+  .agentic-fees-contact {
+    min-height: 400px;
+    grid-template-columns: 1fr 1fr;
+    padding: 40px;
+  }
+
+  .agentic-fees-course-heading {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .agentic-fees {
+    padding: 48px 0 60px;
+  }
+
+  .agentic-fees-container {
+    width: calc(100% - 40px);
+    gap: 35px;
+  }
+
+  .agentic-fees-label {
+    font-size: 14px;
+  }
+
+  .agentic-fees-left > h2 {
+    font-size: 34px;
+  }
+
+  .agentic-fees-description,
+  .agentic-fees-item-content p {
+    font-size: 15px;
+  }
+
+  .agentic-fees-item-content h3 {
+    font-size: 19px;
+  }
+
+  .agentic-fees-item {
+    gap: 16px;
+    padding-bottom: 27px;
+  }
+
+  .agentic-fees-contact {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 32px 25px;
+  }
+
+  .agentic-fees-course-heading h3 {
+    font-size: 23px;
+  }
+
+  .agentic-fees-contact-content > h2 {
+    font-size: 40px;
+  }
+
+  .agentic-fees-benefits {
+    gap: 17px;
+  }
+
+  .agentic-fees-benefits li {
+    font-size: 15px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .agentic-fees *,
+  .agentic-fees *::before,
+  .agentic-fees *::after {
+    transition: none !important;
+  }
+}

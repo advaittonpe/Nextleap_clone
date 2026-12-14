@@ -1,0 +1,433 @@
+
+/* MAIN SECTION */
+
+.ds-career-section {
+  width: 100%;
+  padding: 65px 0 80px;
+  background:
+    radial-gradient(
+      ellipse at 85% 90%,
+      rgba(220, 191, 240, 0.25),
+      transparent 40%
+    ),
+    #f2f3f5;
+  overflow: hidden;
+}
+
+.ds-career-container {
+  width: 86%;
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.ds-career-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.ds-career-label {
+  display: inline-block;
+  padding: 8px 14px;
+  margin-bottom: 13px;
+  border: 1px solid #d1e0ed;
+  border-radius: 4px;
+  color: #65a6df;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.ds-career-heading h2 {
+  margin: 0;
+  color: #25141d;
+  font-size: 37px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.7px;
+}
+
+/* CARDS GRID */
+
+.ds-career-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.95fr 0.95fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* MENTORSHIP CARD */
+
+.ds-career-mentorship-card {
+  min-height: 620px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 11px;
+  background: #050608;
+  color: #fff;
+}
+
+.ds-career-mentorship-background {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      ellipse at 15% 12%,
+      rgba(17, 215, 194, 0.35),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 90% 85%,
+      rgba(106, 65, 230, 0.5),
+      transparent 40%
+    ),
+    linear-gradient(
+      130deg,
+      #071a1b,
+      #020304 48%,
+      #080615
+    );
+}
+
+.ds-career-mentorship-background::before {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 80%;
+  top: -5%;
+  left: -30%;
+  transform: rotate(-35deg);
+  background: radial-gradient(
+    ellipse,
+    rgba(35, 226, 205, 0.32) 0%,
+    rgba(35, 226, 205, 0.12) 22%,
+    transparent 65%
+  );
+  filter: blur(14px);
+}
+
+.ds-career-mentorship-background::after {
+  content: "";
+  position: absolute;
+  width: 130%;
+  height: 75%;
+  bottom: -30%;
+  right: -45%;
+  transform: rotate(-35deg);
+  background: radial-gradient(
+    ellipse,
+    rgba(116, 65, 255, 0.38),
+    transparent 65%
+  );
+  filter: blur(12px);
+}
+
+.ds-career-mentorship-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  min-height: 620px;
+  padding: 68px 48px 45px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-career-mentorship-content > h3 {
+  max-width: 390px;
+  margin: 0 0 18px auto;
+  color: #fff;
+  font-size: 25px;
+  line-height: 1.16;
+  font-weight: 650;
+  text-align: right;
+}
+
+.ds-career-divider {
+  width: 100%;
+  height: 1px;
+  margin: 0 0 58px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.ds-career-support-item {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.ds-career-support-icon {
+  width: 52px;
+  height: 52px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #303b3b;
+}
+
+.ds-career-icon-sparkle {
+  position: absolute;
+  top: 13px;
+  right: 9px;
+  color: #8275ef;
+}
+
+.ds-career-support-item h4 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.ds-career-support-item p {
+  margin: 0;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.72;
+}
+
+/* OPPORTUNITIES CARD */
+
+.ds-career-opportunities-card,
+.ds-career-salary-card {
+  min-height: 620px;
+  padding: 40px 28px 35px;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 11px;
+  background: rgba(255, 255, 255, 0.46);
+}
+
+.ds-career-planet {
+  width: 90px;
+  height: 110px;
+  margin-bottom: 22px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: #8078ee;
+}
+
+.ds-career-planet svg:first-child {
+  fill: rgba(112, 135, 246, 0.18);
+}
+
+.ds-career-planet-sparkle {
+  position: absolute;
+  top: 0;
+  right: 2px;
+  fill: #8276ed;
+  color: #8276ed;
+}
+
+.ds-career-opportunities-card h3,
+.ds-career-salary-card h3 {
+  margin: 0 0 23px;
+  color: #24141d;
+  font-size: 21px;
+  line-height: 1.2;
+  font-weight: 650;
+}
+
+/* CAREER PATH LIST */
+
+.ds-career-path-list,
+.ds-career-salary-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.ds-career-path-list li,
+.ds-career-salary-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: #30252c;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.ds-career-path-list li svg,
+.ds-career-salary-list li svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: #66a9df;
+  fill: #66a9df;
+}
+
+/* EXPLORE LINK */
+
+.ds-career-explore-link {
+  margin-top: auto;
+  padding-top: 35px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #626873;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.ds-career-explore-link:hover {
+  color: #5d9fe0;
+}
+
+/* SALARY CARD */
+
+.ds-career-salary-planet {
+  width: 90px;
+  height: 110px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+}
+
+.ds-career-sphere {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  background:
+    radial-gradient(
+      circle at 35% 30%,
+      #35c6f3,
+      #0872b5 38%,
+      #072b70 65%,
+      #ef7838 90%
+    );
+  box-shadow: inset -9px -7px 15px rgba(0, 0, 0, 0.2);
+}
+
+.ds-career-salary-card h3 {
+  margin-bottom: 20px;
+}
+
+.ds-career-salary-list li {
+  margin-bottom: 17px;
+}
+
+.ds-career-salary-note {
+  margin: 5px 0 0;
+  color: #646873;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.ds-career-salary-highlight {
+  margin-top: auto;
+  padding-top: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ds-career-salary-highlight strong {
+  color: #73b2e8;
+  font-size: 49px;
+  line-height: 1;
+  font-weight: 650;
+}
+
+.ds-career-salary-highlight span {
+  color: #24141d;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .ds-career-container {
+    width: 90%;
+  }
+
+  .ds-career-grid {
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 16px;
+  }
+
+  .ds-career-mentorship-content {
+    padding: 50px 28px 35px;
+  }
+
+  .ds-career-opportunities-card,
+  .ds-career-salary-card {
+    padding: 32px 20px;
+  }
+
+  .ds-career-mentorship-content > h3 {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 850px) {
+  .ds-career-heading h2 {
+    font-size: 31px;
+  }
+
+  .ds-career-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ds-career-mentorship-card {
+    grid-column: 1 / -1;
+  }
+
+  .ds-career-mentorship-card,
+  .ds-career-mentorship-content {
+    min-height: 540px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ds-career-section {
+    padding: 45px 0 60px;
+  }
+
+  .ds-career-heading h2 {
+    font-size: 27px;
+  }
+
+  .ds-career-heading h2 br {
+    display: none;
+  }
+
+  .ds-career-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ds-career-mentorship-card {
+    grid-column: auto;
+  }
+
+  .ds-career-mentorship-card,
+  .ds-career-mentorship-content {
+    min-height: 570px;
+  }
+
+  .ds-career-mentorship-content {
+    padding: 40px 25px;
+  }
+
+  .ds-career-mentorship-content > h3 {
+    font-size: 21px;
+  }
+
+  .ds-career-divider {
+    margin-bottom: 35px;
+  }
+
+  .ds-career-opportunities-card,
+  .ds-career-salary-card {
+    min-height: 520px;
+    padding: 32px 25px;
+  }
+}

@@ -1,0 +1,259 @@
+
+/* =========================================
+   GENERATIVE AI - TOOLS SECTION
+========================================= */
+
+.genai-tools-section {
+  width: 100%;
+  padding: 75px 0;
+  background: #fff;
+}
+
+.genai-tools-container {
+  position: relative;
+  width: 82%;
+  max-width: 1400px;
+  min-height: 470px;
+  margin: 0 auto;
+  padding: 76px 65px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  gap: 48px;
+  overflow: hidden;
+  border-radius: 10px;
+
+  background:
+    linear-gradient(
+      135deg,
+      transparent 0 18%,
+      rgba(255, 255, 255, 0.10) 18% 38%,
+      transparent 38% 100%
+    ),
+    linear-gradient(
+      115deg,
+      #56bcae 0%,
+      #72d8b5 52%,
+      #75d8b3 100%
+    );
+
+  box-shadow: 0 12px 35px rgba(24, 113, 105, 0.08);
+}
+
+/* Decorative background shapes */
+
+.genai-tools-container::before,
+.genai-tools-container::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.genai-tools-container::before {
+  width: 460px;
+  height: 460px;
+  left: -170px;
+  bottom: -300px;
+  border-radius: 50%;
+  background: rgba(0, 129, 143, 0.15);
+}
+
+.genai-tools-container::after {
+  width: 360px;
+  height: 360px;
+  right: -180px;
+  top: -230px;
+  transform: rotate(45deg);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+/* Individual columns */
+
+.genai-tools-item {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  min-height: 320px;
+  padding: 0 0 0 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Vertical separators */
+
+.genai-tools-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -25px;
+  width: 1px;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.38);
+}
+
+/* Number */
+
+.genai-tools-number {
+  display: block;
+  margin-bottom: 45px;
+  color: #fff;
+  font-size: 60px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+
+/* Heading */
+
+.genai-tools-item h3 {
+  max-width: 340px;
+  margin: 0 0 17px;
+  color: #fff;
+  font-size: 23px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+}
+
+/* Description */
+
+.genai-tools-item p {
+  max-width: 370px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.96);
+  font-size: 16px;
+  line-height: 1.75;
+  font-weight: 450;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.genai-tools-item {
+  transition: transform 0.3s ease;
+}
+
+.genai-tools-item:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .genai-tools-container {
+    width: 88%;
+    padding: 65px 35px;
+    gap: 35px;
+  }
+
+  .genai-tools-item {
+    padding-left: 25px;
+  }
+
+  .genai-tools-item:not(:last-child)::after {
+    right: -18px;
+  }
+
+  .genai-tools-number {
+    font-size: 54px;
+    margin-bottom: 40px;
+  }
+
+  .genai-tools-item h3 {
+    font-size: 21px;
+  }
+
+  .genai-tools-item p {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .genai-tools-section {
+    padding: 55px 0;
+  }
+
+  .genai-tools-container {
+    width: 90%;
+    padding: 50px 35px;
+    gap: 30px;
+  }
+
+  .genai-tools-item {
+    padding-left: 10px;
+    min-height: 350px;
+  }
+
+  .genai-tools-item:not(:last-child)::after {
+    right: -15px;
+  }
+
+  .genai-tools-number {
+    font-size: 46px;
+    margin-bottom: 35px;
+  }
+
+  .genai-tools-item h3 {
+    font-size: 19px;
+  }
+
+  .genai-tools-item p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .genai-tools-section {
+    padding: 40px 0;
+  }
+
+  .genai-tools-container {
+    width: 90%;
+    padding: 35px 28px;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .genai-tools-item {
+    min-height: auto;
+    padding: 0 0 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  }
+
+  .genai-tools-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .genai-tools-item:not(:last-child)::after {
+    display: none;
+  }
+
+  .genai-tools-number {
+    font-size: 45px;
+    margin-bottom: 22px;
+  }
+
+  .genai-tools-item h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+  }
+
+  .genai-tools-item p {
+    font-size: 14px;
+  }
+}

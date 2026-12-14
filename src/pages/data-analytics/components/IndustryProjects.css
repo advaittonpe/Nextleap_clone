@@ -1,0 +1,492 @@
+
+/* =========================================
+   DATA SCIENCE - INDUSTRY PROJECTS
+========================================= */
+
+.ds-industry-section {
+  width: 100%;
+  padding: 75px 5% 85px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.ds-industry-container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ds-industry-heading {
+  max-width: 1000px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.ds-industry-eyebrow {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #65a2e4;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.ds-industry-heading h2 {
+  margin: 0 0 15px;
+  color: #24121d;
+  font-size: clamp(38px, 4.5vw, 58px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.ds-industry-heading h2 span {
+  color: #65a2e4;
+}
+
+.ds-industry-heading p {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #707070;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   CAROUSEL
+========================================= */
+
+.ds-industry-carousel {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  height: 430px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #111111;
+}
+
+.ds-industry-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================================
+   PROJECT SLIDES
+========================================= */
+
+.ds-industry-project {
+  position: absolute;
+  inset: 0;
+
+  display: grid;
+  grid-template-columns: 65% 35%;
+
+  width: 100%;
+  height: 100%;
+
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(45px);
+
+  transition:
+    transform 550ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 400ms ease,
+    visibility 400ms ease;
+}
+
+.ds-industry-project.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+  z-index: 2;
+}
+
+/* =========================================
+   PROJECT IMAGE
+========================================= */
+
+.ds-industry-project-image {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #e9edf2;
+}
+
+.ds-industry-project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 700ms ease;
+}
+
+.ds-industry-project.active
+.ds-industry-project-image img {
+  transform: scale(1.02);
+}
+
+/* =========================================
+   INFORMATION PANEL
+========================================= */
+
+.ds-industry-project-info {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  padding: 42px;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  color: #ffffff;
+  background: #101113;
+}
+
+/* =========================================
+   TECHNOLOGY TAGS
+========================================= */
+
+.ds-industry-tags {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 28px;
+}
+
+.ds-industry-tags span {
+  padding: 7px 12px;
+
+  border: 1px solid #69a9e9;
+  border-radius: 5px;
+
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* =========================================
+   PROJECT TITLE
+========================================= */
+
+.ds-industry-project-info h3 {
+  position: relative;
+  z-index: 2;
+
+  max-width: 390px;
+  margin: 0;
+
+  color: #ffffff;
+  font-size: clamp(25px, 2.5vw, 36px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* =========================================
+   DECORATIVE CIRCLES
+========================================= */
+
+.ds-industry-decoration {
+  position: absolute;
+
+  width: 240px;
+  height: 340px;
+
+  right: -150px;
+  bottom: -120px;
+
+  border: 1px solid rgba(39, 145, 210, 0.45);
+  border-radius: 50%;
+
+  transform: rotate(-28deg);
+  pointer-events: none;
+}
+
+.ds-industry-decoration::before,
+.ds-industry-decoration::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+
+  border: 1px solid rgba(39, 145, 210, 0.25);
+  border-radius: 50%;
+}
+
+.ds-industry-decoration::after {
+  inset: 25px;
+}
+
+/* =========================================
+   PROJECT LINK
+========================================= */
+
+.ds-industry-project-link {
+  position: absolute;
+  z-index: 3;
+
+  left: 42px;
+  bottom: 38px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: color 250ms ease;
+}
+
+.ds-industry-project-link:hover {
+  color: #70b2f3;
+}
+
+.ds-industry-project-link span {
+  font-size: 22px;
+  transition: transform 250ms ease;
+}
+
+.ds-industry-project-link:hover span {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   NAVIGATION ARROWS
+========================================= */
+
+.ds-industry-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+
+  width: 42px;
+  height: 42px;
+
+  display: grid;
+  place-items: center;
+
+  border: none;
+  border-radius: 50%;
+
+  color: #ffffff;
+  background: rgba(20, 25, 35, 0.65);
+
+  font-size: 25px;
+  cursor: pointer;
+
+  transform: translateY(-50%);
+
+  transition:
+    background 250ms ease,
+    transform 250ms ease;
+}
+
+.ds-industry-arrow:hover {
+  background: #5799df;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.ds-industry-arrow-left {
+  left: 15px;
+}
+
+.ds-industry-arrow-right {
+  right: 15px;
+}
+
+/* =========================================
+   CAROUSEL FOOTER
+========================================= */
+
+.ds-industry-footer {
+  max-width: 1200px;
+  margin: 18px auto 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* COUNTER */
+
+.ds-industry-counter {
+  color: #26354b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ds-industry-counter span {
+  color: #a4aab3;
+  font-weight: 500;
+}
+
+/* PROGRESS INDICATORS */
+
+.ds-industry-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ds-industry-progress button {
+  width: 25px;
+  height: 4px;
+  padding: 0;
+
+  border: 0;
+  border-radius: 10px;
+  background: #dce2e9;
+
+  cursor: pointer;
+
+  transition:
+    width 300ms ease,
+    background 300ms ease;
+}
+
+.ds-industry-progress button.active {
+  width: 45px;
+  background: #5799df;
+}
+
+/* FOOTER LABEL */
+
+.ds-industry-footer-label {
+  color: #9299a4;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .ds-industry-section {
+    padding: 60px 4%;
+  }
+
+  .ds-industry-carousel {
+    height: 370px;
+  }
+
+  .ds-industry-project {
+    grid-template-columns: 58% 42%;
+  }
+
+  .ds-industry-project-info {
+    padding: 28px;
+  }
+
+  .ds-industry-tags {
+    margin-bottom: 22px;
+  }
+
+  .ds-industry-project-link {
+    left: 28px;
+    bottom: 25px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .ds-industry-section {
+    padding: 45px 16px 55px;
+  }
+
+  .ds-industry-heading {
+    margin-bottom: 22px;
+  }
+
+  .ds-industry-heading h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+  }
+
+  .ds-industry-heading p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .ds-industry-carousel {
+    height: 430px;
+  }
+
+  .ds-industry-project {
+    grid-template-columns: 1fr;
+    grid-template-rows: 55% 45%;
+  }
+
+  .ds-industry-project-info {
+    padding: 17px 20px;
+  }
+
+  .ds-industry-tags {
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+
+  .ds-industry-tags span {
+    padding: 5px 9px;
+    font-size: 10px;
+  }
+
+  .ds-industry-project-info h3 {
+    font-size: 22px;
+  }
+
+  .ds-industry-project-link {
+    left: 20px;
+    bottom: 13px;
+    font-size: 11px;
+  }
+
+  .ds-industry-arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 20px;
+  }
+
+  .ds-industry-arrow-left {
+    left: 8px;
+  }
+
+  .ds-industry-arrow-right {
+    right: 8px;
+  }
+
+  .ds-industry-footer-label {
+    font-size: 8px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-industry-project,
+  .ds-industry-project-image img,
+  .ds-industry-arrow,
+  .ds-industry-progress button {
+    transition: none;
+  }
+}

@@ -1,0 +1,402 @@
+
+/* =========================================
+   NEXTLEAP - AGENTIC AI HERO
+========================================= */
+
+.agentic-hero {
+  position: relative;
+  padding: 0;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+/* AQUA BACKGROUND */
+
+.agentic-hero-bg {
+  position: relative;
+  width: 100%;
+  overflow: visible;
+  background:
+    radial-gradient(
+      ellipse at 15% 25%,
+      rgba(255, 255, 255, 0.48) 0%,
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 75% 15%,
+      rgba(255, 255, 255, 0.38) 0%,
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 45% 85%,
+      rgba(119, 220, 211, 0.35) 0%,
+      transparent 45%
+    ),
+    linear-gradient(
+      110deg,
+      #b5e9e2 0%,
+      #c8f1e9 45%,
+      #b4e5e2 100%
+    );
+}
+
+/* HERO CONTAINER */
+
+.agentic-hero-container {
+  width: calc(100% - 64px);
+  max-width: 1350px;
+  margin: 0 auto;
+  padding-top: 76px;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+}
+
+/* HERO TOP */
+
+.agentic-hero-top {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  column-gap: 95px;
+  align-items: start;
+}
+
+/* HEADING */
+
+.agentic-hero-top h1 {
+  width: 100%;
+  max-width: 780px;
+  margin: 0;
+  padding: 0;
+  color: #202c4a;
+  font-size: clamp(48px, 4vw, 64px);
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: -2px;
+  text-align: right;
+}
+
+/* DESCRIPTION */
+
+.agentic-hero-content {
+  width: 100%;
+  max-width: 590px;
+  padding-top: 18px;
+}
+
+.agentic-hero-content p {
+  margin: 0;
+  color: #171717;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.agentic-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 16px;
+  margin-top: 26px;
+}
+
+.agentic-btn {
+  min-height: 54px;
+  padding: 0 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background 250ms ease,
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.agentic-btn:hover {
+  transform: translateY(-2px);
+}
+
+.agentic-btn-light {
+  color: #211820;
+  background: #fff;
+}
+
+.agentic-btn-light:hover {
+  background: #f5f7fa;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+}
+
+.agentic-btn-blue {
+  min-width: 270px;
+  color: #fff;
+  background: #5799df;
+}
+
+.agentic-btn-blue:hover {
+  background: #4389d1;
+  box-shadow: 0 5px 15px rgba(65, 137, 209, 0.2);
+}
+
+.agentic-btn-call {
+  width: fit-content;
+}
+
+/* LOWER VISUALS */
+
+.agentic-hero-bottom {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin: 78px auto 0;
+  display: grid;
+  grid-template-columns: 426px minmax(0, 1fr);
+  gap: 78px;
+  align-items: start;
+}
+
+/* COURSE HIGHLIGHTS */
+
+.agentic-highlights {
+  position: relative;
+  width: 100%;
+  height: 306px;
+  min-width: 0;
+  padding: 52px 54px 30px;
+  box-sizing: border-box;
+  overflow: hidden;
+  border-radius: 12px;
+  color: #fff;
+  background:
+    repeating-linear-gradient(
+      125deg,
+      transparent 0,
+      transparent 22px,
+      rgba(255, 255, 255, 0.07) 23px,
+      transparent 25px
+    ),
+    linear-gradient(135deg, #182b91, #1266c5);
+  box-shadow: 0 8px 25px rgba(24, 43, 145, 0.12);
+}
+
+.agentic-highlights h2 {
+  position: relative;
+  margin: 0 0 23px;
+  color: #fff;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.agentic-highlights ul {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agentic-highlights li {
+  margin-bottom: 11px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* HERO IMAGE */
+
+.agentic-hero-image {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  height: 460px;
+  min-width: 0;
+  margin-bottom: -135px;
+  overflow: hidden;
+  border-radius: 11px;
+  background: #082b55;
+  box-shadow: 0 12px 30px rgba(8, 43, 85, 0.12);
+}
+
+.agentic-hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* LAPTOP */
+
+@media (max-width: 1200px) {
+  .agentic-hero-container {
+    padding-top: 55px;
+  }
+
+  .agentic-hero-top {
+    column-gap: 45px;
+  }
+
+  .agentic-hero-top h1 {
+    font-size: clamp(42px, 4.5vw, 56px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+  }
+
+  .agentic-hero-content {
+    padding-top: 8px;
+  }
+
+  .agentic-hero-content p {
+    font-size: 17px;
+  }
+
+  .agentic-hero-bottom {
+    grid-template-columns: 340px minmax(0, 1fr);
+    gap: 45px;
+    margin-top: 60px;
+  }
+
+  .agentic-highlights {
+    height: 275px;
+    padding: 40px 35px;
+  }
+
+  .agentic-highlights h2 {
+    font-size: 24px;
+  }
+
+  .agentic-highlights li {
+    font-size: 16px;
+  }
+
+  .agentic-hero-image {
+    height: 400px;
+    margin-bottom: -100px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .agentic-hero-container {
+    width: calc(100% - 40px);
+    padding-top: 38px;
+  }
+
+  .agentic-hero-top {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .agentic-hero-top h1 {
+    max-width: 650px;
+    font-size: clamp(38px, 7vw, 52px);
+    line-height: 1.15;
+    letter-spacing: -1px;
+    text-align: left;
+  }
+
+  .agentic-hero-content {
+    max-width: 650px;
+    padding-top: 0;
+  }
+
+  .agentic-hero-content p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .agentic-hero-bottom {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 42px;
+    padding-bottom: 48px;
+  }
+
+  .agentic-highlights {
+    height: auto;
+    min-height: 230px;
+    padding: 35px;
+  }
+
+  .agentic-hero-image {
+    height: 350px;
+    margin-bottom: 0;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .agentic-hero-container {
+    width: calc(100% - 36px);
+    padding-top: 30px;
+  }
+
+  .agentic-hero-top h1 {
+    font-size: 36px;
+    line-height: 1.16;
+    letter-spacing: -1px;
+  }
+
+  .agentic-hero-content p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .agentic-hero-buttons {
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .agentic-btn {
+    min-height: 46px;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  .agentic-btn-blue {
+    min-width: 0;
+  }
+
+  .agentic-hero-bottom {
+    margin-top: 32px;
+  }
+
+  .agentic-highlights {
+    min-height: 220px;
+    padding: 30px 25px;
+  }
+
+  .agentic-highlights h2 {
+    font-size: 21px;
+  }
+
+  .agentic-highlights li {
+    font-size: 15px;
+  }
+
+  .agentic-hero-image {
+    height: 240px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .agentic-btn {
+    transition: none;
+  }
+}

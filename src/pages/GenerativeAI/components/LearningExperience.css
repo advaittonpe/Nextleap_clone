@@ -1,0 +1,489 @@
+
+/* =========================================
+   LEARNING EXPERIENCE SECTION
+========================================= */
+
+.ga-learning-section {
+  width: 100%;
+  padding: 58px 2.2% 65px;
+  background:
+    radial-gradient(ellipse at 95% 90%, rgba(225, 192, 247, 0.24), transparent 36%),
+    radial-gradient(ellipse at 8% 10%, rgba(219, 233, 247, 0.38), transparent 40%),
+    #f7f8fa;
+  position: relative;
+  overflow: hidden;
+}
+
+.ga-learning-container {
+  width: 100%;
+  max-width: 1335px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.95fr 2.05fr;
+  gap: 60px;
+  align-items: stretch;
+}
+
+/* =========================================
+   LEFT INTRODUCTION
+========================================= */
+
+.ga-learning-intro {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ga-learning-label {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 9px 15px;
+  margin-bottom: 16px;
+  border: 1px solid #d6e1eb;
+  border-radius: 5px;
+  color: #65a7e5;
+  background: rgba(255, 255, 255, 0.65);
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: 0.2px;
+}
+
+.ga-learning-intro h2 {
+  margin: 0 0 23px;
+  color: #28131e;
+  font-size: clamp(34px, 3vw, 43px);
+  font-weight: 600;
+  line-height: 1.17;
+  letter-spacing: -1px;
+}
+
+.ga-learning-intro > p {
+  max-width: 420px;
+  margin: 0;
+  color: #686970;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   24/7 ACCESS HIGHLIGHT
+========================================= */
+
+.ga-learning-access {
+  margin-top: auto;
+  padding-top: 45px;
+}
+
+.ga-learning-access-line {
+  width: 100%;
+  height: 1px;
+  margin-bottom: 13px;
+  background: #c9d7e4;
+  position: relative;
+}
+
+.ga-learning-access-line span {
+  position: absolute;
+  left: 35%;
+  top: -2px;
+  width: 65px;
+  height: 4px;
+  border-radius: 5px;
+  background: #69a9e7;
+}
+
+.ga-learning-access h3 {
+  margin: 0;
+  color: #69a9e7;
+  font-size: clamp(65px, 6vw, 100px);
+  font-weight: 650;
+  line-height: 1.05;
+  letter-spacing: -4px;
+}
+
+.ga-learning-access h4 {
+  margin: 8px 0 0;
+  color: #28131e;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+/* =========================================
+   FEATURE CARDS
+========================================= */
+
+.ga-learning-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* All cards have the same light default style */
+
+.ga-learning-cards .ga-learning-card,
+.ga-learning-cards .ga-learning-card.dark-card,
+.ga-learning-cards .ga-learning-card.light-card {
+  min-width: 0;
+  min-height: 410px;
+  padding: 42px 28px 30px;
+  border: 1px solid rgba(218, 224, 233, 0.85);
+  border-radius: 13px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+
+  background: #ffffff;
+  color: #28131e;
+
+  box-shadow: 0 8px 24px rgba(30, 42, 60, 0.035);
+
+  transform: translateY(0) scale(1);
+  filter: none;
+
+  transition:
+    background 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.45s ease,
+    border-color 0.45s ease,
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.55s ease;
+}
+
+/* Remove the permanently dark styling from the first card */
+
+.ga-learning-cards .ga-learning-card.dark-card {
+  background: #ffffff;
+  color: #28131e;
+  border-color: rgba(218, 224, 233, 0.85);
+}
+
+/* =========================================
+   CARD BACKGROUND EFFECTS
+========================================= */
+
+.ga-learning-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0;
+
+  background:
+    radial-gradient(
+      circle at 85% 85%,
+      rgba(93, 77, 255, 0.27),
+      transparent 38%
+    ),
+    radial-gradient(
+      circle at 10% 10%,
+      rgba(42, 184, 235, 0.15),
+      transparent 35%
+    );
+
+  transition: opacity 0.6s ease;
+}
+
+.ga-learning-card::after {
+  content: "";
+  position: absolute;
+  top: -120%;
+  left: -80%;
+  width: 55%;
+  height: 250%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transform: rotate(25deg);
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.09),
+    transparent
+  );
+
+  transition:
+    left 0.8s ease,
+    opacity 0.4s ease;
+}
+
+/* =========================================
+   HOVER: NON-ACTIVE CARDS
+========================================= */
+
+.ga-learning-cards:hover .ga-learning-card {
+  background: #ffffff;
+  color: #28131e;
+  border-color: rgba(218, 224, 233, 0.85);
+  transform: scale(0.975);
+  filter: none;
+  box-shadow: 0 5px 15px rgba(25, 35, 55, 0.035);
+}
+
+.ga-learning-cards:hover .ga-learning-card::before {
+  opacity: 0;
+}
+
+/* =========================================
+   HOVER: ONLY THE CURRENT CARD
+========================================= */
+
+.ga-learning-cards .ga-learning-card:hover {
+  background: #202b35;
+  color: #ffffff;
+  border-color: rgba(104, 143, 255, 0.55);
+
+  transform: translateY(-9px) scale(1.015);
+
+  box-shadow:
+    0 22px 45px rgba(22, 34, 55, 0.19),
+    0 0 25px rgba(92, 117, 255, 0.12);
+
+  filter: none;
+}
+
+.ga-learning-cards .ga-learning-card:hover::before {
+  opacity: 1;
+}
+
+.ga-learning-cards .ga-learning-card:hover::after {
+  opacity: 1;
+  left: 140%;
+}
+
+/* =========================================
+   ICONS
+========================================= */
+
+.ga-learning-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  position: relative;
+  z-index: 2;
+
+  color: #7772ed;
+
+  transition:
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.4s ease;
+}
+
+/* All icons use the same default colour */
+
+.ga-learning-cards .ga-learning-card.dark-card .ga-learning-icon {
+  color: #7772ed;
+}
+
+.ga-learning-card:hover .ga-learning-icon {
+  color: #9eabff;
+  transform: translateY(-5px) scale(1.12);
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.ga-learning-card-content {
+  position: relative;
+  z-index: 2;
+
+  transition: transform 0.5s ease;
+}
+
+.ga-learning-card:hover .ga-learning-card-content {
+  transform: translateY(-4px);
+}
+
+.ga-learning-card-content h3 {
+  margin: 0 0 16px;
+  color: inherit;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.23;
+  letter-spacing: -0.35px;
+}
+
+.ga-learning-card-content p {
+  margin: 0;
+  color: #666970;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* First card text also starts dark */
+
+.ga-learning-cards .ga-learning-card.dark-card .ga-learning-card-content p {
+  color: #666970;
+}
+
+/* Hovered card text becomes white */
+
+.ga-learning-card:hover .ga-learning-card-content h3,
+.ga-learning-card:hover .ga-learning-card-content p {
+  color: #ffffff;
+}
+
+/* =========================================
+   DECORATIVE WAVES
+========================================= */
+
+.ga-learning-decoration {
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  right: -75px;
+  bottom: -75px;
+
+  border-radius: 50%;
+  border: 1px solid rgba(89, 98, 255, 0.7);
+
+  background:
+    repeating-radial-gradient(
+      ellipse at 50% 50%,
+      transparent 0,
+      transparent 5px,
+      rgba(103, 80, 255, 0.55) 6px,
+      transparent 7px
+    );
+
+  transform: rotate(-25deg) scaleY(0.72);
+  opacity: 0;
+  pointer-events: none;
+
+  transition:
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.5s ease;
+}
+
+.ga-learning-decoration::before {
+  content: "";
+  position: absolute;
+  inset: 20px;
+  border-radius: 50%;
+  border: 1px solid rgba(60, 184, 245, 0.6);
+}
+
+.ga-learning-card:hover .ga-learning-decoration {
+  opacity: 0.9;
+  transform: rotate(0deg) scale(1.05);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .ga-learning-container {
+    grid-template-columns: 0.85fr 2fr;
+    gap: 35px;
+  }
+
+  .ga-learning-cards {
+    gap: 16px;
+  }
+
+  .ga-learning-cards .ga-learning-card {
+    padding: 35px 21px 25px;
+  }
+
+  .ga-learning-card-content h3 {
+    font-size: 20px;
+  }
+
+  .ga-learning-card-content p {
+    font-size: 14px;
+  }
+
+  .ga-learning-icon {
+    margin-bottom: 60px;
+  }
+}
+
+@media (max-width: 850px) {
+  .ga-learning-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .ga-learning-intro > p {
+    max-width: 650px;
+  }
+
+  .ga-learning-access {
+    margin-top: 35px;
+    padding-top: 25px;
+  }
+
+  .ga-learning-cards {
+    gap: 18px;
+  }
+
+  .ga-learning-cards .ga-learning-card {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ga-learning-section {
+    padding: 45px 18px 55px;
+  }
+
+  .ga-learning-label {
+    font-size: 15px;
+  }
+
+  .ga-learning-intro h2 {
+    font-size: 32px;
+  }
+
+  .ga-learning-intro > p {
+    font-size: 14px;
+  }
+
+  .ga-learning-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .ga-learning-cards .ga-learning-card {
+    min-height: 300px;
+    padding: 30px 25px;
+  }
+
+  .ga-learning-icon {
+    margin-bottom: 45px;
+  }
+
+  .ga-learning-card-content h3 {
+    font-size: 22px;
+  }
+
+  .ga-learning-card-content p {
+    font-size: 15px;
+  }
+
+  .ga-learning-access h3 {
+    font-size: 70px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ga-learning-card,
+  .ga-learning-card *,
+  .ga-learning-card::before,
+  .ga-learning-card::after {
+    transition: none !important;
+  }
+}

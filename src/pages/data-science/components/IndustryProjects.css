@@ -1,0 +1,380 @@
+
+/* =========================================
+   INDUSTRY PROJECTS
+========================================= */
+
+.ds-industry-projects {
+  width: 100%;
+  padding: 85px 0 110px;
+  background: #ffffff;
+  overflow: visible;
+}
+
+.ds-industry-container {
+  width: 82%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.ds-industry-header {
+  margin-bottom: 48px;
+}
+
+.ds-industry-header h2 {
+  margin: 0;
+  color: #211019;
+  font-size: clamp(58px, 7.2vw, 112px);
+  font-weight: 750;
+  line-height: 1.05;
+  letter-spacing: -4px;
+  white-space: nowrap;
+}
+
+.ds-industry-header h2 span {
+  color: #70aee8;
+}
+
+.ds-industry-header p {
+  width: 55%;
+  max-width: 660px;
+  margin: 25px 0 0 auto;
+  color: #707078;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   PROJECT LIST AND OVERLAP
+========================================= */
+
+.ds-industry-project-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-bottom: 20px;
+}
+
+.ds-industry-project-card {
+  position: sticky;
+  top: 185px;
+
+  display: grid;
+  grid-template-columns: 64% 36%;
+
+  width: 100%;
+  height: 500px;
+
+  overflow: hidden;
+  border-radius: 10px;
+  background: #111111;
+
+  box-shadow: 0 12px 35px rgba(15, 25, 45, 0.12);
+
+  z-index: calc(10 + var(--project-index));
+}
+
+/* =========================================
+   PROJECT IMAGE
+========================================= */
+
+.ds-industry-project-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #dce5e9;
+}
+
+.ds-industry-project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.7s ease;
+}
+
+.ds-industry-project-card:hover
+.ds-industry-project-image img {
+  transform: scale(1.035);
+}
+
+.ds-industry-project-number {
+  position: absolute;
+  top: 22px;
+  left: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+
+  background: rgba(10, 20, 35, 0.48);
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  backdrop-filter: blur(8px);
+}
+
+/* =========================================
+   PROJECT INFORMATION
+========================================= */
+
+.ds-industry-project-info {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  min-width: 0;
+  height: 100%;
+  padding: 48px 48px 42px;
+
+  overflow: hidden;
+  background: #111213;
+  color: #ffffff;
+}
+
+/* TECHNOLOGY TAGS */
+
+.ds-industry-project-tags {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ds-industry-project-tags span {
+  display: inline-flex;
+  align-items: center;
+
+  min-height: 34px;
+  padding: 5px 12px;
+
+  border: 1px solid #6397c2;
+  border-radius: 8px;
+
+  color: #f5f7fa;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* PROJECT TITLE */
+
+.ds-industry-project-info h3 {
+  position: relative;
+  z-index: 2;
+
+  max-width: 390px;
+  margin: 28px 0 0;
+
+  color: #ffffff;
+  font-size: clamp(25px, 2.1vw, 32px);
+  line-height: 1.2;
+  letter-spacing: -0.6px;
+  font-weight: 700;
+}
+
+/* VIEW PROJECT */
+
+.ds-industry-project-link {
+  position: relative;
+  z-index: 2;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: auto;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+
+  transition: color 0.25s ease;
+}
+
+.ds-industry-project-link span {
+  font-size: 21px;
+  transition: transform 0.25s ease;
+}
+
+.ds-industry-project-link:hover {
+  color: #78b8f0;
+}
+
+.ds-industry-project-link:hover span {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   BLUE DECORATIVE WAVE
+========================================= */
+
+.ds-industry-project-decoration {
+  position: absolute;
+  right: -65px;
+  bottom: -105px;
+
+  width: 270px;
+  height: 340px;
+
+  border: 1px solid rgba(0, 145, 210, 0.42);
+  border-radius: 48%;
+
+  transform: rotate(35deg);
+  pointer-events: none;
+}
+
+.ds-industry-project-decoration::before,
+.ds-industry-project-decoration::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+
+  border: 1px solid rgba(0, 145, 210, 0.35);
+  border-radius: 48%;
+}
+
+.ds-industry-project-decoration::after {
+  inset: 24px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .ds-industry-container {
+    width: 88%;
+  }
+
+  .ds-industry-header h2 {
+    font-size: clamp(52px, 8vw, 82px);
+    letter-spacing: -3px;
+  }
+
+  .ds-industry-project-card {
+    top: 150px;
+    height: 420px;
+    grid-template-columns: 60% 40%;
+  }
+
+  .ds-industry-project-info {
+    padding: 36px 30px;
+  }
+
+  .ds-industry-project-info h3 {
+    font-size: 26px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+  .ds-industry-projects {
+    padding: 55px 0 70px;
+  }
+
+  .ds-industry-container {
+    width: 90%;
+  }
+
+  .ds-industry-header {
+    margin-bottom: 30px;
+  }
+
+  .ds-industry-header h2 {
+    white-space: normal;
+    font-size: clamp(38px, 10vw, 58px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+  }
+
+  .ds-industry-header p {
+    width: 100%;
+    margin: 18px 0 0;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .ds-industry-project-list {
+    gap: 20px;
+  }
+
+  .ds-industry-project-card {
+    position: relative;
+    top: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    height: auto;
+    border-radius: 9px;
+  }
+
+  .ds-industry-project-image {
+    height: 245px;
+    min-height: 245px;
+  }
+
+  .ds-industry-project-info {
+    min-height: 260px;
+    padding: 27px 24px;
+  }
+
+  .ds-industry-project-info h3 {
+    margin-top: 22px;
+    font-size: 25px;
+  }
+
+  .ds-industry-project-tags span {
+    min-height: 30px;
+    font-size: 12px;
+  }
+
+  .ds-industry-project-link {
+    margin-top: 35px;
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+  .ds-industry-project-image {
+    height: 205px;
+    min-height: 205px;
+  }
+
+  .ds-industry-project-info {
+    min-height: 245px;
+    padding: 23px 20px;
+  }
+
+  .ds-industry-project-info h3 {
+    font-size: 23px;
+  }
+}

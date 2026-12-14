@@ -1,0 +1,441 @@
+
+/* =========================================
+   AGENTIC AI - FAQ SECTION
+========================================= */
+
+.agentic-faq {
+  position: relative;
+  width: 100%;
+  padding: 75px 0 90px;
+  overflow: hidden;
+  isolation: isolate;
+
+  background:
+    radial-gradient(
+      circle at 96% 95%,
+      rgba(225, 184, 255, 0.32),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 65% 100%,
+      rgba(193, 220, 255, 0.28),
+      transparent 40%
+    ),
+    #f2f3f5;
+}
+
+/* =========================================
+   DECORATIVE WAVE
+========================================= */
+
+.agentic-faq-wave {
+  position: absolute;
+  z-index: -1;
+  left: -145px;
+  bottom: -125px;
+  width: 520px;
+  height: 360px;
+  border-radius: 50%;
+  transform: rotate(24deg);
+  opacity: 0.75;
+  pointer-events: none;
+
+  background: repeating-radial-gradient(
+    ellipse at 50% 50%,
+    transparent 0,
+    transparent 5px,
+    rgba(174, 112, 242, 0.65) 6px,
+    rgba(230, 128, 196, 0.55) 7px,
+    transparent 8px
+  );
+
+  mask-image: linear-gradient(
+    135deg,
+    transparent 2%,
+    #000 30%,
+    #000 75%,
+    transparent 100%
+  );
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.agentic-faq-container {
+  position: relative;
+  width: calc(100% - 100px);
+  max-width: 1340px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: 75px;
+  align-items: start;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.agentic-faq-left {
+  position: sticky;
+  top: 125px;
+  max-width: 550px;
+}
+
+.agentic-faq-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 15px;
+
+  border: 1px solid #d2deeb;
+  border-radius: 5px;
+
+  color: #62a3df;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: 0.2px;
+}
+
+.agentic-faq-left h2 {
+  margin: 17px 0 35px;
+
+  color: #29151f;
+  font-size: clamp(36px, 3.2vw, 44px);
+  font-weight: 600;
+  line-height: 1.16;
+  letter-spacing: -1px;
+}
+
+.agentic-faq-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+
+  min-width: 240px;
+  min-height: 51px;
+  padding: 14px 25px;
+
+  border-radius: 8px;
+  background: #171717;
+  color: #fff;
+
+  font-size: 15px;
+  font-weight: 650;
+  text-decoration: none;
+
+  transition:
+    background 300ms ease,
+    transform 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.agentic-faq-button:hover {
+  background: #303030;
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(0, 0, 0, 0.15);
+}
+
+.agentic-faq-button svg {
+  transition: transform 300ms ease;
+}
+
+.agentic-faq-button:hover svg {
+  transform: translateX(4px);
+}
+
+/* =========================================
+   FAQ LIST
+========================================= */
+
+.agentic-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+/* =========================================
+   FAQ ITEM
+========================================= */
+
+.agentic-faq-item {
+  overflow: hidden;
+  border: 1px solid rgba(220, 225, 232, 0.8);
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.82);
+
+  box-shadow: 0 3px 12px rgba(30, 42, 60, 0.025);
+
+  transition:
+    border-color 300ms ease,
+    box-shadow 300ms ease,
+    background 300ms ease;
+}
+
+.agentic-faq-item:hover:not(.active) {
+  border-color: #b9d7f1;
+  box-shadow: 0 7px 20px rgba(69, 133, 193, 0.08);
+}
+
+/* =========================================
+   QUESTION BUTTON
+========================================= */
+
+.agentic-faq-question {
+  width: 100%;
+  min-height: 78px;
+  padding: 18px 27px 18px 29px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  border: none;
+  background: transparent;
+  color: #201a20;
+
+  text-align: left;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.4;
+
+  cursor: pointer;
+}
+
+.agentic-faq-question > span:first-child {
+  flex: 1;
+}
+
+/* =========================================
+   PLUS / MINUS ICON
+========================================= */
+
+.agentic-faq-toggle {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  color: #fff;
+
+  background: linear-gradient(
+    135deg,
+    #73b8ed,
+    #559bdb
+  );
+
+  transition:
+    transform 300ms ease,
+    background 300ms ease;
+}
+
+.agentic-faq-item.active .agentic-faq-toggle {
+  color: #292929;
+  background: #fff;
+}
+
+.agentic-faq-item:not(.active):hover .agentic-faq-toggle {
+  transform: rotate(90deg);
+}
+
+/* =========================================
+   ANSWER ANIMATION
+========================================= */
+
+.agentic-faq-answer-wrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+
+  transition:
+    grid-template-rows 400ms ease,
+    opacity 300ms ease;
+}
+
+.agentic-faq-answer {
+  min-height: 0;
+  overflow: hidden;
+  padding: 0 29px;
+
+  transition: padding 400ms ease;
+}
+
+.agentic-faq-answer p {
+  margin: 0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+.agentic-faq-item.active {
+  border-color: transparent;
+
+  background: linear-gradient(
+    110deg,
+    #559bdb 0%,
+    #69b0eb 55%,
+    #83c5f3 100%
+  );
+
+  box-shadow: 0 9px 25px rgba(73, 146, 211, 0.16);
+}
+
+.agentic-faq-item.active .agentic-faq-question {
+  color: #fff;
+}
+
+.agentic-faq-item.active .agentic-faq-question::after {
+  content: "";
+  position: absolute;
+}
+
+.agentic-faq-item.active .agentic-faq-answer-wrapper {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.agentic-faq-item.active .agentic-faq-answer {
+  padding: 15px 29px 29px;
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+  .agentic-faq-container {
+    width: calc(100% - 70px);
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 40px;
+  }
+
+  .agentic-faq-left h2 {
+    font-size: 37px;
+  }
+
+  .agentic-faq-question {
+    font-size: 17px;
+    padding: 17px 20px;
+  }
+
+  .agentic-faq-answer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .agentic-faq-item.active .agentic-faq-answer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+@media (max-width: 800px) {
+  .agentic-faq {
+    padding: 65px 0 75px;
+  }
+
+  .agentic-faq-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .agentic-faq-left {
+    position: relative;
+    top: auto;
+    max-width: 650px;
+  }
+
+  .agentic-faq-left h2 {
+    max-width: 600px;
+    font-size: 38px;
+  }
+
+  .agentic-faq-wave {
+    opacity: 0.4;
+  }
+}
+
+@media (max-width: 600px) {
+  .agentic-faq {
+    padding: 48px 0 60px;
+  }
+
+  .agentic-faq-container {
+    width: calc(100% - 40px);
+    gap: 32px;
+  }
+
+  .agentic-faq-label {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  .agentic-faq-left h2 {
+    margin: 16px 0 25px;
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .agentic-faq-button {
+    min-width: 210px;
+  }
+
+  .agentic-faq-list {
+    gap: 12px;
+  }
+
+  .agentic-faq-question {
+    min-height: 70px;
+    padding: 15px 15px 15px 18px;
+    font-size: 16px;
+    gap: 12px;
+  }
+
+  .agentic-faq-toggle {
+    width: 32px;
+    height: 32px;
+  }
+
+  .agentic-faq-answer p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .agentic-faq-answer {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .agentic-faq-item.active .agentic-faq-answer {
+    padding: 13px 18px 22px;
+  }
+
+  .agentic-faq-wave {
+    left: -250px;
+    bottom: -100px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .agentic-faq *,
+  .agentic-faq *::before,
+  .agentic-faq *::after {
+    transition: none !important;
+  }
+}

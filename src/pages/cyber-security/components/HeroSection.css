@@ -1,0 +1,453 @@
+
+/* =========================================
+   CYBER SECURITY HERO
+========================================= */
+
+.cyber-hero {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background: #ffffff;
+  isolation: isolate;
+}
+
+.cyber-hero-background {
+  position: relative;
+  width: 100%;
+  padding: 76px 0 0;
+  overflow: visible;
+
+  background:
+    radial-gradient(
+      ellipse at 10% 75%,
+      rgba(105, 222, 205, 0.38),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 85% 90%,
+      rgba(100, 190, 231, 0.35),
+      transparent 42%
+    ),
+    linear-gradient(
+      115deg,
+      #effbf9 0%,
+      #e1f7f3 48%,
+      #e5f5f8 100%
+    );
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.cyber-hero-container {
+  width: calc(100% - 100px);
+  max-width: 1340px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   TOP CONTENT
+========================================= */
+
+.cyber-hero-top {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 65px;
+  align-items: start;
+}
+
+.cyber-hero-heading {
+  min-width: 0;
+}
+
+.cyber-hero-heading h1 {
+  margin: 0;
+  color: #202b45;
+  font-size: clamp(40px, 4vw, 58px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  text-align: right;
+}
+
+.cyber-hero-content {
+  max-width: 540px;
+  padding-top: 3px;
+}
+
+.cyber-hero-content p {
+  margin: 0;
+  color: #202020;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.cyber-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 25px;
+}
+
+.cyber-btn {
+  min-height: 52px;
+  padding: 14px 24px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  background: #ffffff;
+  color: #251923;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 9px;
+
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition:
+    background 250ms ease,
+    color 250ms ease,
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.cyber-btn:hover {
+  background: #559bdf;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(52, 137, 204, 0.2);
+}
+
+/* =========================================
+   BOTTOM CONTENT
+========================================= */
+
+.cyber-hero-bottom {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: 0.55fr 1.45fr;
+  gap: 75px;
+  align-items: start;
+
+  margin-top: 75px;
+}
+
+/* =========================================
+   COURSE HIGHLIGHTS
+========================================= */
+
+.cyber-highlights {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 340px;
+  min-height: 276px;
+
+  padding: 39px 44px;
+
+  border-radius: 11px;
+  color: #ffffff;
+
+  background:
+    radial-gradient(
+      circle at 0% 100%,
+      rgba(22, 77, 190, 0.1),
+      transparent 55%
+    ),
+    repeating-linear-gradient(
+      125deg,
+      transparent 0,
+      transparent 15px,
+      rgba(255, 255, 255, 0.055) 16px,
+      transparent 18px
+    ),
+    linear-gradient(
+      135deg,
+      #172f86,
+      #0752b4 60%,
+      #173b91
+    );
+
+  box-shadow: 0 12px 30px rgba(13, 48, 111, 0.14);
+  overflow: hidden;
+}
+
+.cyber-highlights::after {
+  content: "";
+  position: absolute;
+
+  width: 230px;
+  height: 230px;
+  right: -110px;
+  bottom: -105px;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 12px rgba(255, 255, 255, 0.035),
+    0 0 0 24px rgba(255, 255, 255, 0.03),
+    0 0 0 36px rgba(255, 255, 255, 0.025);
+
+  pointer-events: none;
+}
+
+.cyber-highlights h2 {
+  position: relative;
+  z-index: 1;
+
+  margin: 0 0 24px;
+
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.cyber-highlights ul {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cyber-highlights li {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* =========================================
+   HERO BANNER IMAGE
+========================================= */
+
+.cyber-hero-image {
+  position: relative;
+  z-index: 5;
+
+  width: 100%;
+  align-self: start;
+
+  /* Keep top aligned with Course Highlights */
+  margin: 0 0 -78px;
+
+  transform: none;
+
+  border-radius: 11px;
+  overflow: hidden;
+
+  box-shadow: 0 15px 38px rgba(13, 37, 68, 0.13);
+}
+
+.cyber-hero-image img {
+  display: block;
+
+  width: 100%;
+  height: 460px;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 11px;
+}
+
+/* =========================================
+   NEXT SECTION STACKING
+========================================= */
+
+.cyber-overview {
+  position: relative;
+  z-index: 1;
+  background: #ffffff;
+
+  /* Space for overlapping banner */
+  padding-top: 145px;
+}
+
+.cyber-overview-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .cyber-hero-container {
+    width: calc(100% - 70px);
+  }
+
+  .cyber-hero-top {
+    gap: 40px;
+  }
+
+  .cyber-hero-heading h1 {
+    font-size: clamp(37px, 4vw, 49px);
+  }
+
+  .cyber-hero-bottom {
+    grid-template-columns: 0.6fr 1.4fr;
+    gap: 45px;
+  }
+
+  .cyber-highlights {
+    padding: 34px 30px;
+  }
+
+  .cyber-hero-image img {
+    height: 400px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .cyber-hero-background {
+    padding-top: 60px;
+  }
+
+  .cyber-hero-top {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .cyber-hero-heading h1 {
+    text-align: left;
+    font-size: 46px;
+  }
+
+  .cyber-hero-content {
+    max-width: 650px;
+  }
+
+  .cyber-hero-bottom {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 50px;
+  }
+
+  .cyber-highlights {
+    max-width: 100%;
+    min-height: auto;
+  }
+
+  .cyber-hero-image {
+    margin-bottom: -50px;
+    transform: none;
+  }
+
+  .cyber-hero-image img {
+    height: 390px;
+  }
+
+  .cyber-overview {
+    padding-top: 105px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .cyber-hero-background {
+    padding-top: 42px;
+  }
+
+  .cyber-hero-container {
+    width: calc(100% - 40px);
+  }
+
+  .cyber-hero-top {
+    gap: 23px;
+  }
+
+  .cyber-hero-heading h1 {
+    font-size: 34px;
+    line-height: 1.18;
+    letter-spacing: -0.8px;
+  }
+
+  .cyber-hero-content p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .cyber-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 11px;
+    margin-top: 22px;
+  }
+
+  .cyber-btn {
+    width: 100%;
+    min-height: 49px;
+  }
+
+  .cyber-hero-bottom {
+    gap: 24px;
+    margin-top: 38px;
+  }
+
+  .cyber-highlights {
+    max-width: 100%;
+    min-height: 245px;
+    padding: 30px 27px;
+  }
+
+  .cyber-highlights h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .cyber-highlights li {
+    font-size: 15px;
+  }
+
+  .cyber-hero-image {
+    margin-bottom: -30px;
+    transform: none;
+    border-radius: 9px;
+  }
+
+  .cyber-hero-image img {
+    height: 240px;
+    border-radius: 9px;
+  }
+
+  .cyber-overview {
+    padding-top: 75px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .cyber-btn {
+    transition: none;
+  }
+}

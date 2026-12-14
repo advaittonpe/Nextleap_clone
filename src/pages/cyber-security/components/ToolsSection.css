@@ -1,0 +1,249 @@
+
+/* =========================================
+   CYBER SECURITY - TOOLS SECTION
+========================================= */
+
+.cyber-tools-section {
+  width: 100%;
+  padding: 65px 0 55px;
+  background: #ffffff;
+}
+
+.cyber-tools-container {
+  position: relative;
+  width: 82%;
+  max-width: 1400px;
+  min-height: 400px;
+  margin: 0 auto;
+  padding: 75px 65px;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+
+  border-radius: 11px;
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      transparent 0%,
+      transparent 35%,
+      rgba(0, 139, 151, 0.15) 35.1%,
+      rgba(0, 139, 151, 0.15) 55%,
+      transparent 55.1%
+    ),
+    radial-gradient(
+      ellipse at 10% 100%,
+      rgba(0, 151, 160, 0.45),
+      transparent 45%
+    ),
+    linear-gradient(
+      110deg,
+      #58c0b2 0%,
+      #75d8b7 52%,
+      #70d3b4 100%
+    );
+}
+
+/* =========================================
+   INDIVIDUAL COLUMNS
+========================================= */
+
+.cyber-tools-card {
+  position: relative;
+  min-width: 0;
+  padding: 0 48px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.cyber-tools-card:first-child {
+  padding-left: 45px;
+}
+
+.cyber-tools-card:last-child {
+  border-right: none;
+  padding-right: 20px;
+}
+
+/* =========================================
+   NUMBER
+========================================= */
+
+.cyber-tools-number {
+  display: block;
+  margin: 0 0 48px;
+
+  color: #ffffff;
+  font-size: 58px;
+  font-weight: 650;
+  line-height: 1;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.cyber-tools-content {
+  max-width: 370px;
+}
+
+.cyber-tools-content h3 {
+  margin: 0 0 15px;
+
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.4px;
+}
+
+.cyber-tools-content p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.96);
+  font-size: 16px;
+  font-weight: 450;
+  line-height: 1.75;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.cyber-tools-card {
+  transition: transform 0.35s ease;
+}
+
+.cyber-tools-card:hover {
+  transform: translateY(-5px);
+}
+
+.cyber-tools-card:hover .cyber-tools-number {
+  text-shadow: 0 5px 18px rgba(0, 90, 100, 0.18);
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1250px) {
+  .cyber-tools-container {
+    width: 86%;
+    padding: 65px 35px;
+  }
+
+  .cyber-tools-card {
+    padding: 0 30px;
+  }
+
+  .cyber-tools-card:first-child {
+    padding-left: 25px;
+  }
+
+  .cyber-tools-number {
+    font-size: 52px;
+    margin-bottom: 42px;
+  }
+
+  .cyber-tools-content h3 {
+    font-size: 20px;
+  }
+
+  .cyber-tools-content p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .cyber-tools-section {
+    padding: 45px 0;
+  }
+
+  .cyber-tools-container {
+    width: 88%;
+    padding: 45px 30px;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .cyber-tools-card,
+  .cyber-tools-card:first-child,
+  .cyber-tools-card:last-child {
+    padding: 0 0 30px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .cyber-tools-card:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .cyber-tools-number {
+    font-size: 44px;
+    margin-bottom: 20px;
+  }
+
+  .cyber-tools-content {
+    max-width: 100%;
+  }
+
+  .cyber-tools-content h3 {
+    font-size: 21px;
+  }
+
+  .cyber-tools-content p {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .cyber-tools-section {
+    padding: 35px 0;
+  }
+
+  .cyber-tools-container {
+    width: 90%;
+    padding: 35px 25px;
+    gap: 28px;
+  }
+
+  .cyber-tools-number {
+    font-size: 40px;
+    margin-bottom: 17px;
+  }
+
+  .cyber-tools-content h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+  }
+
+  .cyber-tools-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .cyber-tools-card {
+    transition: none;
+  }
+}

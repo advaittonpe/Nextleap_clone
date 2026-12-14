@@ -1,0 +1,230 @@
+
+/* =========================================
+   NEXTLEAP - AGENTIC AI STATS SECTION
+========================================= */
+
+.agentic-stats-section {
+  width: 82%;
+  max-width: 1334px;
+  min-height: 388px;
+  margin: 145px auto 25px;
+  padding: 72px 7.5%;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  border-radius: 12px;
+
+  background:
+    radial-gradient(
+      circle at 22% 75%,
+      rgba(0, 135, 150, 0.22) 0%,
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 85% 10%,
+      rgba(190, 255, 222, 0.25) 0%,
+      transparent 30%
+    ),
+    linear-gradient(
+      110deg,
+      #54bbaa 0%,
+      #72d6b3 50%,
+      #65cfad 100%
+    );
+}
+
+/* DECORATIVE BACKGROUND SHAPES */
+
+.agentic-stats-section::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 360px;
+  left: -45px;
+  bottom: -165px;
+  background: rgba(0, 139, 157, 0.20);
+  clip-path: polygon(0 0, 100% 100%, 0 100%);
+  pointer-events: none;
+}
+
+.agentic-stats-section::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 400px;
+  right: -180px;
+  top: -160px;
+  border-radius: 50%;
+  background: rgba(195, 255, 220, 0.13);
+  pointer-events: none;
+}
+
+/* STATS CONTAINER */
+
+.agentic-stats-container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  width: 100%;
+}
+
+/* INDIVIDUAL STAT */
+
+.agentic-stat-item {
+  min-width: 0;
+  min-height: 230px;
+  padding: 0 48px;
+  box-sizing: border-box;
+  border-right: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.agentic-stat-item:first-child {
+  padding-left: 0;
+}
+
+.agentic-stat-item:last-child {
+  padding-right: 0;
+  border-right: none;
+}
+
+/* NUMBER */
+
+.agentic-stat-item h2 {
+  margin: 0 0 42px;
+  color: #fff;
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -1.5px;
+}
+
+/* TITLE */
+
+.agentic-stat-item h3 {
+  margin: 0 0 15px;
+  color: #fff;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+/* DESCRIPTION */
+
+.agentic-stat-item p {
+  max-width: 250px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* LAPTOP */
+
+@media (max-width: 1200px) {
+  .agentic-stats-section {
+    width: 88%;
+    padding: 65px 5%;
+    margin-top: 120px;
+  }
+
+  .agentic-stat-item {
+    padding: 0 28px;
+  }
+
+  .agentic-stat-item h2 {
+    font-size: 52px;
+    margin-bottom: 35px;
+  }
+
+  .agentic-stat-item h3 {
+    font-size: 20px;
+  }
+
+  .agentic-stat-item p {
+    font-size: 15px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .agentic-stats-section {
+    width: 90%;
+    min-height: auto;
+    margin-top: 90px;
+    padding: 55px 45px;
+  }
+
+  .agentic-stats-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 45px;
+  }
+
+  .agentic-stat-item {
+    min-height: 190px;
+    padding: 0 30px;
+  }
+
+  .agentic-stat-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .agentic-stat-item:nth-child(3) {
+    padding-left: 0;
+  }
+
+  .agentic-stat-item h2 {
+    margin-bottom: 25px;
+    font-size: 48px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+  .agentic-stats-section {
+    width: 90%;
+    margin: 65px auto 25px;
+    padding: 40px 28px;
+    border-radius: 10px;
+  }
+
+  .agentic-stats-container {
+    grid-template-columns: 1fr;
+    row-gap: 30px;
+  }
+
+  .agentic-stat-item {
+    min-height: auto;
+    padding: 0 0 28px;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+  }
+
+  .agentic-stat-item:first-child,
+  .agentic-stat-item:nth-child(3) {
+    padding-left: 0;
+  }
+
+  .agentic-stat-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .agentic-stat-item h2 {
+    margin-bottom: 14px;
+    font-size: 44px;
+  }
+
+  .agentic-stat-item h3 {
+    margin-bottom: 8px;
+    font-size: 19px;
+  }
+
+  .agentic-stat-item p {
+    font-size: 14px;
+  }
+}
