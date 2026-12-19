@@ -1,0 +1,246 @@
+
+/* =========================================
+   NEXTLEAP - AGENTIC AI
+   TOOLS & TECHNOLOGIES SECTION
+========================================= */
+
+.agentic-tools {
+  position: relative;
+  width: 100%;
+  padding: 65px 0 30px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.agentic-tools-container {
+  width: 90%;
+  max-width: 1340px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.agentic-tools-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 41px;
+  padding: 0 16px;
+  margin-bottom: 15px;
+
+  border: 1px solid #d5e1ed;
+  border-radius: 5px;
+
+  background: #fff;
+  color: #65a4dc;
+
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.15px;
+}
+
+/* =========================================
+   MAIN HEADING
+========================================= */
+
+.agentic-tools-container h2 {
+  margin: 0 0 25px;
+
+  color: #291b25;
+
+  font-size: clamp(32px, 2.7vw, 43px);
+  font-weight: 550;
+  line-height: 1.2;
+  letter-spacing: -0.9px;
+}
+
+/* =========================================
+   TECHNOLOGY BADGES CONTAINER
+========================================= */
+
+.agentic-tools-list {
+  width: 100%;
+  max-width: 1320px;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+  gap: 14px 15px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   INDIVIDUAL TECHNOLOGY BADGE
+========================================= */
+
+.agentic-tool-badge {
+  position: relative;
+
+  min-height: 51px;
+  padding: 0 35px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  border-radius: 9px;
+
+  background: linear-gradient(
+    135deg,
+    #5da4e5 0%,
+    #5799dc 100%
+  );
+
+  color: #fff;
+
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.05px;
+  white-space: nowrap;
+
+  box-shadow:
+    0 2px 5px rgba(43, 104, 166, 0.07);
+
+  transition:
+    background 220ms ease,
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+/* BADGE HOVER */
+
+.agentic-tool-badge:hover {
+  background: linear-gradient(
+    135deg,
+    #4d96dc 0%,
+    #4388ce 100%
+  );
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 7px 16px rgba(65, 137, 205, 0.19);
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .agentic-tools {
+    padding: 58px 0 30px;
+  }
+
+  .agentic-tools-container {
+    width: 92%;
+  }
+
+  .agentic-tools-list {
+    gap: 13px;
+  }
+
+  .agentic-tool-badge {
+    min-height: 49px;
+    padding: 0 27px;
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .agentic-tools {
+    padding: 48px 0 35px;
+  }
+
+  .agentic-tools-container h2 {
+    max-width: 600px;
+    font-size: 32px;
+    line-height: 1.25;
+  }
+
+  .agentic-tools-list {
+    gap: 12px;
+  }
+
+  .agentic-tool-badge {
+    min-height: 46px;
+    padding: 0 22px;
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .agentic-tools {
+    padding: 40px 0 30px;
+  }
+
+  .agentic-tools-container {
+    width: 90%;
+  }
+
+  .agentic-tools-label {
+    min-height: 35px;
+    padding: 0 12px;
+    margin-bottom: 13px;
+    font-size: 14px;
+  }
+
+  .agentic-tools-container h2 {
+    margin-bottom: 22px;
+    font-size: 28px;
+    line-height: 1.25;
+    letter-spacing: -0.5px;
+  }
+
+  .agentic-tools-list {
+    gap: 10px;
+  }
+
+  .agentic-tool-badge {
+    min-height: 42px;
+    padding: 0 16px;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .agentic-tool-badge {
+    transition: none;
+  }
+
+  .agentic-tool-badge:hover {
+    transform: none;
+  }
+}

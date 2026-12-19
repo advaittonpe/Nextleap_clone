@@ -1,0 +1,407 @@
+
+/* =========================================
+   GENERATIVE AI HERO SECTION
+========================================= */
+
+.genai-hero {
+  position: relative;
+  width: 100%;
+  padding: 70px 0 85px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #fff;
+}
+
+/* Soft mint background */
+
+.genai-hero-background {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: 78%;
+  z-index: -1;
+  background:
+    radial-gradient(
+      ellipse at 18% 85%,
+      rgba(110, 224, 205, 0.32),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 80% 75%,
+      rgba(176, 237, 230, 0.38),
+      transparent 45%
+    ),
+    linear-gradient(
+      115deg,
+      #f0fcf9 0%,
+      #ddf7f1 48%,
+      #eafaf7 100%
+    );
+}
+
+.genai-hero-container {
+  position: relative;
+  width: 82%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   INTRO SECTION
+========================================= */
+
+.genai-hero-intro {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 65px;
+  align-items: start;
+  margin-bottom: 78px;
+}
+
+.genai-hero-heading {
+  text-align: right;
+}
+
+.genai-hero-heading h1 {
+  margin: 0;
+  color: #202c48;
+  font-size: clamp(42px, 3.45vw, 57px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+/* Description */
+
+.genai-hero-content {
+  padding-top: 13px;
+}
+
+.genai-hero-content > p {
+  max-width: 570px;
+  margin: 0 0 25px;
+  color: #20232b;
+  font-size: 17px;
+  line-height: 1.85;
+  font-weight: 400;
+}
+
+/* =========================================
+   HERO BUTTONS
+========================================= */
+
+.genai-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  align-items: center;
+}
+
+.genai-hero-button {
+  min-height: 52px;
+  min-width: 170px;
+  padding: 13px 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #241b28;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: 0 3px 12px rgba(35, 76, 83, 0.035);
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.genai-hero-button:hover {
+  background: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(35, 76, 83, 0.12);
+}
+
+.genai-hero-button span {
+  font-size: 19px;
+  line-height: 1;
+}
+
+/* =========================================
+   SHOWCASE AREA
+========================================= */
+
+.genai-hero-showcase {
+  display: grid;
+  grid-template-columns: 0.65fr 1.55fr;
+  gap: 100px;
+  align-items: start;
+}
+
+/* =========================================
+   COURSE HIGHLIGHTS
+========================================= */
+
+.genai-hero-highlights {
+  position: relative;
+  min-height: 275px;
+  padding: 55px 48px;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 12px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(28, 42, 155, 0.15),
+      rgba(0, 77, 166, 0.08)
+    ),
+    linear-gradient(125deg, #292b9c 0%, #0874c7 100%);
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(22, 63, 155, 0.12);
+}
+
+.genai-hero-highlights::before {
+  content: "";
+  position: absolute;
+  inset: -40%;
+  z-index: -1;
+  background: repeating-radial-gradient(
+    ellipse at 100% 0%,
+    transparent 0,
+    transparent 13px,
+    rgba(255, 255, 255, 0.13) 14px,
+    transparent 16px
+  );
+  transform: rotate(-12deg);
+  opacity: 0.8;
+}
+
+.genai-hero-highlights::after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  right: -105px;
+  bottom: -110px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 12px rgba(255, 255, 255, 0.035),
+    0 0 0 24px rgba(255, 255, 255, 0.035),
+    0 0 0 36px rgba(255, 255, 255, 0.035);
+}
+
+.genai-hero-highlights h2 {
+  position: relative;
+  margin: 0 0 23px;
+  color: #fff;
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+.genai-hero-highlights ul {
+  position: relative;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.genai-hero-highlights li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 12px;
+  color: #fff;
+  font-size: 15.5px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.genai-hero-highlights li span {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* =========================================
+   HERO IMAGE
+========================================= */
+
+.genai-hero-image {
+  position: relative;
+  width: 100%;
+  height: 430px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #06172c;
+  box-shadow: 0 15px 35px rgba(10, 35, 65, 0.13);
+  transition: box-shadow 0.3s ease;
+}
+
+.genai-hero-image:hover {
+  box-shadow: 0 20px 42px rgba(10, 35, 65, 0.18);
+}
+
+.genai-hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.genai-hero-image:hover img {
+  transform: scale(1.025);
+}
+
+/* =========================================
+   LARGE SCREENS
+========================================= */
+
+@media (min-width: 1500px) {
+  .genai-hero-container {
+    width: 82%;
+  }
+
+  .genai-hero-image {
+    height: 470px;
+  }
+}
+
+/* =========================================
+   LAPTOP / TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .genai-hero-container {
+    width: 88%;
+  }
+
+  .genai-hero-intro {
+    gap: 35px;
+  }
+
+  .genai-hero-heading h1 {
+    font-size: 42px;
+    letter-spacing: -1px;
+  }
+
+  .genai-hero-content > p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .genai-hero-showcase {
+    gap: 45px;
+  }
+
+  .genai-hero-highlights {
+    padding: 40px 30px;
+  }
+
+  .genai-hero-image {
+    height: 360px;
+  }
+}
+
+/* =========================================
+   TABLET / MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .genai-hero {
+    padding: 48px 0 60px;
+  }
+
+  .genai-hero-container {
+    width: 90%;
+  }
+
+  .genai-hero-background {
+    height: 85%;
+  }
+
+  .genai-hero-intro {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-bottom: 45px;
+  }
+
+  .genai-hero-heading {
+    text-align: left;
+  }
+
+  .genai-hero-heading h1 {
+    font-size: 39px;
+    line-height: 1.15;
+  }
+
+  .genai-hero-content {
+    padding-top: 0;
+  }
+
+  .genai-hero-content > p {
+    max-width: 100%;
+    font-size: 15px;
+  }
+
+  .genai-hero-showcase {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .genai-hero-highlights {
+    min-height: auto;
+    padding: 35px 30px;
+  }
+
+  .genai-hero-image {
+    height: 340px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .genai-hero-heading h1 {
+    font-size: 31px;
+    letter-spacing: -0.7px;
+  }
+
+  .genai-hero-content > p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .genai-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .genai-hero-button {
+    width: 100%;
+  }
+
+  .genai-hero-highlights {
+    padding: 32px 24px;
+  }
+
+  .genai-hero-highlights h2 {
+    font-size: 22px;
+  }
+
+  .genai-hero-highlights li {
+    font-size: 14px;
+  }
+
+  .genai-hero-image {
+    height: 245px;
+  }
+}

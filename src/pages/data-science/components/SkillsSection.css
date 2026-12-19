@@ -1,0 +1,335 @@
+
+/* =========================================
+   DATA SCIENCE - SKILLS SECTION
+========================================= */
+
+.ds-skills-section {
+  position: relative;
+  width: 100%;
+  padding: 48px 0 44px;
+  box-sizing: border-box;
+  overflow: hidden;
+  color: #ffffff;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(48, 55, 117, 0.65),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(42, 29, 103, 0.65),
+      transparent 42%
+    ),
+    linear-gradient(
+      110deg,
+      #102c40 0%,
+      #092d35 50%,
+      #111c40 100%
+    );
+}
+
+.ds-skills-container {
+  width: calc(100% - 80px);
+  max-width: 1340px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.ds-skills-header {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: 90px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.ds-skills-heading {
+  max-width: 600px;
+}
+
+.ds-skills-label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 41px;
+  padding: 0 16px;
+  margin-bottom: 14px;
+  box-sizing: border-box;
+
+  border: 1px solid rgba(153, 181, 218, 0.28);
+  border-radius: 6px;
+
+  color: #68a9e9;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.ds-skills-heading h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 43px;
+  font-weight: 650;
+  line-height: 1.17;
+  letter-spacing: -0.8px;
+}
+
+.ds-skills-intro {
+  max-width: 550px;
+  margin: 0;
+  color: #d1dce3;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* =========================================
+   TIMELINE
+========================================= */
+
+.ds-skills-timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 60px;
+  width: 100%;
+  margin-bottom: 66px;
+}
+
+/* Connecting horizontal line */
+
+.ds-skills-line {
+  position: absolute;
+  top: 24px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: rgba(190, 210, 222, 0.25);
+  z-index: 0;
+}
+
+/* Number markers */
+
+.ds-skills-marker {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.ds-skills-marker span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 64px;
+  height: 64px;
+  box-sizing: border-box;
+
+  border: 1px solid rgba(177, 205, 218, 0.24);
+  border-radius: 11px;
+
+  background: #102e3b;
+  color: #ffffff;
+
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* =========================================
+   SKILL CONTENT GRID
+========================================= */
+
+.ds-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 60px;
+  width: 100%;
+}
+
+.ds-skill-card {
+  min-width: 0;
+}
+
+.ds-skill-card h3 {
+  margin: 0 0 14px;
+  color: #ffffff;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.3px;
+}
+
+.ds-skill-card p {
+  margin: 0;
+  color: #c7d6dd;
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ds-skills-container {
+    width: calc(100% - 90px);
+  }
+
+  .ds-skills-header {
+    gap: 50px;
+  }
+
+  .ds-skills-heading h2 {
+    font-size: 38px;
+  }
+
+  .ds-skills-intro {
+    font-size: 15px;
+  }
+
+  .ds-skills-timeline,
+  .ds-skills-grid {
+    gap: 35px;
+  }
+
+  .ds-skills-marker span {
+    width: 58px;
+    height: 58px;
+    font-size: 22px;
+  }
+
+  .ds-skills-line {
+    top: 22px;
+  }
+
+  .ds-skills-timeline {
+    margin-bottom: 48px;
+  }
+
+  .ds-skill-card h3 {
+    font-size: 20px;
+  }
+
+  .ds-skill-card p {
+    font-size: 14.5px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .ds-skills-section {
+    padding: 45px 0 50px;
+  }
+
+  .ds-skills-container {
+    width: calc(100% - 60px);
+  }
+
+  .ds-skills-header {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 35px;
+  }
+
+  .ds-skills-heading h2 {
+    max-width: 650px;
+    font-size: 36px;
+  }
+
+  .ds-skills-intro {
+    max-width: 650px;
+  }
+
+  .ds-skills-timeline,
+  .ds-skills-grid {
+    gap: 25px;
+  }
+
+  .ds-skills-timeline {
+    margin-bottom: 38px;
+  }
+
+  .ds-skill-card h3 {
+    font-size: 18px;
+  }
+
+  .ds-skill-card p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .ds-skills-section {
+    padding: 35px 0 42px;
+  }
+
+  .ds-skills-container {
+    width: calc(100% - 36px);
+  }
+
+  .ds-skills-label {
+    min-height: 35px;
+    padding: 0 11px;
+    font-size: 14px;
+  }
+
+  .ds-skills-heading h2 {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .ds-skills-heading h2 br {
+    display: none;
+  }
+
+  .ds-skills-intro {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .ds-skills-timeline {
+    display: none;
+  }
+
+  .ds-skills-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .ds-skill-card h3 {
+    margin-bottom: 9px;
+    font-size: 18px;
+  }
+
+  .ds-skill-card p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-skills-section * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

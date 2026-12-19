@@ -1,0 +1,264 @@
+
+/* =========================================
+   TESTIMONIALS SECTION
+========================================= */
+
+.ds-testimonials-section {
+  width: 100%;
+  padding: 65px 0 80px;
+  background: #fff;
+}
+
+.ds-testimonials-container {
+  width: 70%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ds-testimonials-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.ds-testimonials-heading span {
+  display: block;
+  margin-bottom: 10px;
+  color: #555e69;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.ds-testimonials-heading h2 {
+  margin: 0;
+  color: #26151f;
+  font-size: 31px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+/* =========================================
+   TESTIMONIAL GRID
+========================================= */
+
+.ds-testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* =========================================
+   COMMON CARD STYLING
+========================================= */
+
+.ds-testimonial-card {
+  min-width: 0;
+  height: 332px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #dedede;
+  border-radius: 8px;
+  background: #fff;
+}
+
+/* =========================================
+   VIDEO TESTIMONIAL CARDS
+========================================= */
+
+.ds-testimonial-video {
+  border-color: transparent;
+  background: #073b9b;
+}
+
+.ds-testimonial-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.ds-testimonial-video:hover .ds-testimonial-image {
+  transform: scale(1.04);
+}
+
+.ds-testimonial-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 65%,
+    rgba(0, 0, 0, 0.55) 100%
+  );
+  pointer-events: none;
+}
+
+/* PLAY BUTTON */
+
+.ds-testimonial-play {
+  width: 46px;
+  height: 46px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #fff;
+  color: #111;
+  padding-left: 3px;
+}
+
+/* VIDEO STUDENT NAME */
+
+.ds-testimonial-video-name {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* =========================================
+   WRITTEN TESTIMONIAL CARDS
+========================================= */
+
+.ds-testimonial-text {
+  padding: 18px 17px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+
+/* LINKEDIN LOGO */
+
+.ds-testimonial-linkedin {
+  width: 27px;
+  height: 27px;
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  background: #087eae;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+/* TESTIMONIAL QUOTE */
+
+.ds-testimonial-quote {
+  margin: 0;
+  padding-right: 12px;
+  color: #424650;
+  font-size: 13px;
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+/* STUDENT NAME */
+
+.ds-testimonial-author {
+  margin: auto 0 0;
+  padding-top: 20px;
+  color: #626673;
+  font-size: 14px;
+  line-height: 1.55;
+  font-weight: 700;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+  .ds-testimonials-container {
+    width: 88%;
+    max-width: none;
+  }
+
+  .ds-testimonials-grid {
+    gap: 15px;
+  }
+
+  .ds-testimonial-card {
+    height: 320px;
+  }
+
+  .ds-testimonial-text {
+    padding: 16px 13px;
+  }
+
+  .ds-testimonial-quote {
+    font-size: 12px;
+  }
+
+  .ds-testimonial-author {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   SMALL TABLETS
+========================================= */
+
+@media (max-width: 800px) {
+  .ds-testimonials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ds-testimonial-card {
+    height: 330px;
+  }
+
+  .ds-testimonial-quote {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 500px) {
+  .ds-testimonials-section {
+    padding: 45px 0 60px;
+  }
+
+  .ds-testimonials-container {
+    width: 90%;
+  }
+
+  .ds-testimonials-heading h2 {
+    font-size: 26px;
+  }
+
+  .ds-testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .ds-testimonial-card {
+    height: 310px;
+  }
+
+  .ds-testimonial-text {
+    padding: 20px;
+  }
+}

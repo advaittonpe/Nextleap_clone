@@ -1,0 +1,361 @@
+
+/* =========================================
+   CYBER SECURITY - SKILLS SECTION
+========================================= */
+
+.cyber-skills-section {
+  position: relative;
+  width: 100%;
+  padding: 65px 0 75px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 10%,
+      rgba(65, 61, 143, 0.35),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(62, 31, 126, 0.55),
+      transparent 45%
+    ),
+    linear-gradient(
+      115deg,
+      #101c35 0%,
+      #092c35 52%,
+      #11152f 100%
+    );
+}
+
+.cyber-skills-container {
+  width: 82%;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.cyber-skills-header {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 70px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.cyber-skills-heading {
+  min-width: 0;
+}
+
+.cyber-skills-label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 41px;
+  padding: 7px 14px;
+  margin-bottom: 15px;
+
+  border: 1px solid rgba(123, 174, 230, 0.3);
+  border-radius: 5px;
+
+  color: #70afe9;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.cyber-skills-heading h2 {
+  margin: 0;
+  color: #ffffff;
+
+  font-size: clamp(36px, 3.2vw, 44px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+.cyber-skills-intro {
+  max-width: 560px;
+  margin: 22px 0 0;
+
+  color: #d5e0e8;
+  font-size: 16px;
+  line-height: 1.85;
+  font-weight: 400;
+}
+
+/* =========================================
+   TIMELINE
+========================================= */
+
+.cyber-skills-timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 65px;
+  padding-top: 0;
+}
+
+/* Horizontal connecting line */
+
+.cyber-skills-line {
+  position: absolute;
+  top: 24px;
+  left: 30px;
+  right: 0;
+
+  height: 1px;
+  background: rgba(174, 199, 216, 0.28);
+}
+
+/* =========================================
+   SKILL ITEM
+========================================= */
+
+.cyber-skills-item {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Number box */
+
+.cyber-skills-number {
+  position: relative;
+  z-index: 2;
+
+  width: 63px;
+  height: 63px;
+  margin-bottom: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(163, 194, 215, 0.28);
+  border-radius: 11px;
+
+  background: #102632;
+  color: #ffffff;
+
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Skill details */
+
+.cyber-skills-details {
+  max-width: 390px;
+  transition: transform 0.35s ease;
+}
+
+.cyber-skills-details h3 {
+  margin: 0 0 14px;
+
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 650;
+  letter-spacing: -0.35px;
+}
+
+.cyber-skills-details p {
+  margin: 0;
+
+  color: #c5d5dd;
+  font-size: 15.5px;
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.cyber-skills-item:hover .cyber-skills-number {
+  background: linear-gradient(135deg, #559ce0, #293e79);
+  border-color: rgba(130, 187, 242, 0.8);
+  transform: translateY(-5px);
+  box-shadow: 0 9px 25px rgba(64, 145, 221, 0.2);
+}
+
+.cyber-skills-item:hover .cyber-skills-details {
+  transform: translateY(-4px);
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .cyber-skills-container {
+    width: 86%;
+  }
+
+  .cyber-skills-header {
+    gap: 45px;
+  }
+
+  .cyber-skills-timeline {
+    column-gap: 40px;
+  }
+
+  .cyber-skills-details h3 {
+    font-size: 19px;
+  }
+
+  .cyber-skills-details p {
+    font-size: 14px;
+  }
+
+  .cyber-skills-number {
+    margin-bottom: 55px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .cyber-skills-section {
+    padding: 55px 0 65px;
+  }
+
+  .cyber-skills-header {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 40px;
+  }
+
+  .cyber-skills-intro {
+    max-width: 700px;
+    margin-top: 0;
+  }
+
+  .cyber-skills-timeline {
+    column-gap: 25px;
+  }
+
+  .cyber-skills-number {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 45px;
+    font-size: 21px;
+  }
+
+  .cyber-skills-line {
+    top: 27px;
+    left: 25px;
+  }
+
+  .cyber-skills-details h3 {
+    font-size: 17px;
+  }
+
+  .cyber-skills-details p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .cyber-skills-section {
+    padding: 45px 0 50px;
+  }
+
+  .cyber-skills-container {
+    width: 90%;
+  }
+
+  .cyber-skills-label {
+    min-height: 35px;
+    font-size: 14px;
+  }
+
+  .cyber-skills-heading h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .cyber-skills-heading h2 br {
+    display: none;
+  }
+
+  .cyber-skills-intro {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .cyber-skills-timeline {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-left: 0;
+  }
+
+  .cyber-skills-line {
+    top: 25px;
+    bottom: 30px;
+    left: 26px;
+    right: auto;
+    width: 1px;
+    height: auto;
+  }
+
+  .cyber-skills-item {
+    display: grid;
+    grid-template-columns: 54px 1fr;
+    gap: 20px;
+  }
+
+  .cyber-skills-number {
+    width: 54px;
+    height: 54px;
+    margin: 0;
+    font-size: 19px;
+  }
+
+  .cyber-skills-details {
+    padding-top: 3px;
+  }
+
+  .cyber-skills-details h3 {
+    font-size: 18px;
+    margin-bottom: 9px;
+  }
+
+  .cyber-skills-details p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .cyber-skills-item,
+  .cyber-skills-item * {
+    transition: none;
+  }
+}

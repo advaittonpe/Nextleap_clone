@@ -1,0 +1,355 @@
+
+/* =========================================
+   NEXTLEAP - INVESTMENT BANKING SKILLS
+========================================= */
+
+.ib-skills-section {
+  position: relative;
+  width: 100%;
+  padding: 48px 0 65px;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 100%,
+      rgba(64, 47, 133, 0.38),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 100% 5%,
+      rgba(38, 59, 130, 0.35),
+      transparent 42%
+    ),
+    linear-gradient(
+      115deg,
+      #111b2d 0%,
+      #071d27 52%,
+      #101c3c 100%
+    );
+}
+
+/* MAIN CONTAINER */
+
+.ib-skills-container {
+  position: relative;
+  z-index: 1;
+  width: 82%;
+  max-width: 1480px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.ib-skills-header {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: end;
+  gap: 70px;
+  margin-bottom: 23px;
+}
+
+.ib-skills-heading {
+  min-width: 0;
+}
+
+.ib-skills-label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 41px;
+  padding: 7px 14px;
+  border: 1px solid rgba(153, 183, 219, 0.3);
+  border-radius: 6px;
+  color: #83b9ed;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  box-sizing: border-box;
+}
+
+.ib-skills-heading h2 {
+  margin: 16px 0 0;
+  color: #f7f8fc;
+  font-size: clamp(29px, 2.7vw, 43px);
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+}
+
+.ib-skills-intro {
+  max-width: 550px;
+  justify-self: end;
+  margin: 0 0 5px;
+  color: #d4dce7;
+  font-size: 16px;
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+/* =========================================
+   TIMELINE
+   Numbers align with the three skill columns
+========================================= */
+
+.ib-skills-timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: center;
+  min-height: 64px;
+  margin: 22px 0 68px;
+}
+
+.ib-skills-timeline-line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(148, 176, 203, 0.4),
+    rgba(148, 176, 203, 0.23)
+  );
+  transform: translateY(-50%);
+}
+
+.ib-skills-timeline-marker {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-width: 0;
+}
+
+.ib-skills-timeline-marker span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 63px;
+  height: 63px;
+  border: 1px solid rgba(159, 190, 214, 0.28);
+  border-radius: 11px;
+  background: #0c1d2a;
+  color: #f6f8fc;
+  font-size: 24px;
+  font-weight: 700;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ib-skills-timeline-marker span:hover {
+  background: rgba(75, 145, 210, 0.2);
+  border-color: rgba(112, 178, 237, 0.65);
+  box-shadow: 0 0 20px rgba(76, 155, 222, 0.14);
+}
+
+/* =========================================
+   SKILL CONTENT
+   Same three-column grid as the timeline
+========================================= */
+
+.ib-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  width: 100%;
+}
+
+.ib-skill-card {
+  min-width: 0;
+  padding: 0 35px 4px 0;
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+}
+
+.ib-skill-card:nth-child(2) {
+  padding-left: 0;
+}
+
+.ib-skill-card:nth-child(3) {
+  padding-left: 0;
+}
+
+.ib-skill-card:hover {
+  transform: translateY(-5px);
+}
+
+.ib-skill-card-number {
+  display: none;
+}
+
+.ib-skill-card h3 {
+  margin: 0 0 15px;
+  color: #f5f6fb;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.35;
+  letter-spacing: -0.3px;
+}
+
+.ib-skill-card p {
+  max-width: 440px;
+  margin: 0;
+  color: #d0d9e5;
+  font-size: 16px;
+  line-height: 1.75;
+  font-weight: 400;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ib-skills-container {
+    width: 88%;
+  }
+
+  .ib-skills-header {
+    gap: 40px;
+  }
+
+  .ib-skills-grid {
+    gap: 0;
+  }
+
+  .ib-skill-card {
+    padding-right: 25px;
+  }
+
+  .ib-skill-card h3 {
+    font-size: 21px;
+  }
+
+  .ib-skill-card p {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .ib-skills-section {
+    padding: 48px 0 55px;
+  }
+
+  .ib-skills-header {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .ib-skills-intro {
+    justify-self: start;
+    max-width: 650px;
+  }
+
+  .ib-skills-timeline {
+    margin: 35px 0 45px;
+  }
+
+  .ib-skills-grid {
+    gap: 0;
+  }
+
+  .ib-skill-card {
+    padding-right: 18px;
+  }
+
+  .ib-skill-card h3 {
+    font-size: 18px;
+  }
+
+  .ib-skill-card p {
+    font-size: 14px;
+  }
+
+  .ib-skills-timeline-marker span {
+    width: 54px;
+    height: 54px;
+    font-size: 20px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .ib-skills-section {
+    padding: 40px 0 45px;
+  }
+
+  .ib-skills-container {
+    width: 90%;
+  }
+
+  .ib-skills-label {
+    min-height: 35px;
+    font-size: 13px;
+  }
+
+  .ib-skills-heading h2 {
+    font-size: 29px;
+  }
+
+  .ib-skills-intro {
+    font-size: 14px;
+  }
+
+  .ib-skills-timeline {
+    display: none;
+  }
+
+  .ib-skills-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 28px;
+  }
+
+  .ib-skill-card {
+    position: relative;
+    padding: 22px 0 23px 47px;
+    border-bottom: 1px solid rgba(160, 185, 210, 0.2);
+  }
+
+  .ib-skill-card:last-child {
+    border-bottom: none;
+  }
+
+  .ib-skill-card-number {
+    position: absolute;
+    top: 23px;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid rgba(159, 190, 214, 0.35);
+    border-radius: 7px;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 650;
+  }
+
+  .ib-skill-card h3 {
+    font-size: 19px;
+    margin-bottom: 9px;
+  }
+
+  .ib-skill-card p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}

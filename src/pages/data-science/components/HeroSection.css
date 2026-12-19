@@ -1,0 +1,418 @@
+
+/* =========================================
+   NEXTLEAP - DATA SCIENCE HERO
+========================================= */
+
+.ds-hero {
+  position: relative;
+  padding-top: 76px;
+  padding-bottom: 0;
+  background: #fff;
+}
+
+/* AQUA BACKGROUND */
+
+.ds-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 850px;
+  z-index: 0;
+
+  background:
+    radial-gradient(
+      ellipse at 15% 25%,
+      rgba(255, 255, 255, 0.48) 0%,
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 75% 15%,
+      rgba(255, 255, 255, 0.38) 0%,
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 45% 85%,
+      rgba(119, 220, 211, 0.35) 0%,
+      transparent 45%
+    ),
+    linear-gradient(
+      110deg,
+      #b5e9e2 0%,
+      #c8f1e9 45%,
+      #b4e5e2 100%
+    );
+}
+
+/* HERO TOP */
+
+.ds-hero-top {
+  position: relative;
+  z-index: 1;
+
+  width: calc(100% - 64px);
+  max-width: 1350px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  column-gap: 95px;
+  align-items: start;
+}
+
+/* HEADING */
+
+.ds-hero .ds-hero-top h1 {
+  width: 100%;
+  max-width: 780px;
+  margin: 0;
+  padding: 0;
+
+  color: #202c4a;
+  font-size: clamp(48px, 4vw, 64px);
+  font-weight: 400;
+  line-height: 1.13;
+  letter-spacing: -2px;
+
+  text-align: right;
+}
+
+/* DESCRIPTION */
+
+.ds-hero-intro {
+  width: 100%;
+  max-width: 590px;
+  padding-top: 18px;
+}
+
+.ds-hero-intro p {
+  margin: 0;
+  color: #171717;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.ds-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 16px;
+  margin-top: 26px;
+}
+
+.ds-button {
+  min-height: 54px;
+  padding: 0 25px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  box-sizing: border-box;
+  border: none;
+  border-radius: 9px;
+
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition:
+    background 250ms ease,
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.ds-button:hover {
+  transform: translateY(-2px);
+}
+
+.ds-button-light {
+  color: #211820;
+  background: #fff;
+}
+
+.ds-button-light:hover {
+  background: #f5f7fa;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+}
+
+.ds-button-blue {
+  min-width: 270px;
+  color: #fff;
+  background: #5799df;
+}
+
+.ds-button-blue:hover {
+  background: #4389d1;
+  box-shadow: 0 5px 15px rgba(65, 137, 209, 0.2);
+}
+
+/* LOWER VISUALS */
+
+.ds-hero-visuals {
+  position: relative;
+  z-index: 1;
+
+  width: calc(100% - 156px);
+  max-width: 1474px;
+  margin: 78px auto 0;
+
+  display: grid;
+  grid-template-columns: 426px minmax(0, 1fr);
+  gap: 78px;
+  align-items: start;
+}
+
+/* COURSE HIGHLIGHTS */
+
+.ds-highlights {
+  position: relative;
+  width: 100%;
+  height: 306px;
+  min-width: 0;
+
+  padding: 52px 54px 30px;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  border-radius: 12px;
+  color: #fff;
+
+  background:
+    repeating-linear-gradient(
+      125deg,
+      transparent 0,
+      transparent 22px,
+      rgba(255, 255, 255, 0.07) 23px,
+      transparent 25px
+    ),
+    linear-gradient(135deg, #182b91, #1266c5);
+}
+
+.ds-highlights h2 {
+  position: relative;
+  margin: 0 0 23px;
+
+  color: #fff;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.ds-highlights ul {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ds-highlights li {
+  margin-bottom: 11px;
+
+  color: #fff;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* HERO IMAGE */
+
+.ds-hero-image {
+  width: 100%;
+  height: 460px;
+  min-width: 0;
+
+  overflow: hidden;
+  border-radius: 11px;
+  background: #082b55;
+}
+
+.ds-hero-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+/* LAPTOP */
+
+@media (max-width: 1200px) {
+  .ds-hero {
+    padding-top: 55px;
+  }
+
+  .ds-hero::before {
+    height: 700px;
+  }
+
+  .ds-hero-top {
+    grid-template-columns: 1.1fr 0.9fr;
+    column-gap: 45px;
+  }
+
+  .ds-hero .ds-hero-top h1 {
+    font-size: clamp(42px, 4.5vw, 56px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+  }
+
+  .ds-hero-intro {
+    padding-top: 8px;
+  }
+
+  .ds-hero-intro p {
+    font-size: 17px;
+  }
+
+  .ds-hero-visuals {
+    width: calc(100% - 80px);
+    grid-template-columns: 340px minmax(0, 1fr);
+    gap: 45px;
+    margin-top: 60px;
+  }
+
+  .ds-highlights {
+    height: 275px;
+    padding: 40px 35px;
+  }
+
+  .ds-highlights h2 {
+    font-size: 24px;
+  }
+
+  .ds-highlights li {
+    font-size: 16px;
+  }
+
+  .ds-hero-image {
+    height: 400px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .ds-hero {
+    padding: 38px 0 48px;
+  }
+
+  .ds-hero::before {
+    height: 100%;
+  }
+
+  .ds-hero-top {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .ds-hero .ds-hero-top h1 {
+    max-width: 650px;
+    font-size: clamp(38px, 7vw, 52px);
+    line-height: 1.15;
+    letter-spacing: -1px;
+    text-align: left;
+  }
+
+  .ds-hero-intro {
+    max-width: 650px;
+    padding-top: 0;
+  }
+
+  .ds-hero-intro p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .ds-hero-visuals {
+    width: calc(100% - 64px);
+    grid-template-columns: 1fr;
+    gap: 22px;
+    margin-top: 42px;
+  }
+
+  .ds-highlights {
+    height: auto;
+    min-height: 230px;
+    padding: 35px;
+  }
+
+  .ds-hero-image {
+    height: 350px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .ds-hero {
+    padding: 30px 0 38px;
+  }
+
+  .ds-hero-top,
+  .ds-hero-visuals {
+    width: calc(100% - 36px);
+  }
+
+  .ds-hero .ds-hero-top h1 {
+    font-size: 36px;
+    line-height: 1.16;
+    letter-spacing: -1px;
+  }
+
+  .ds-hero-intro p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .ds-hero-buttons {
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .ds-button {
+    min-height: 46px;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  .ds-button-blue {
+    min-width: 0;
+  }
+
+  .ds-hero-visuals {
+    margin-top: 32px;
+  }
+
+  .ds-highlights {
+    min-height: 220px;
+    padding: 30px 25px;
+  }
+
+  .ds-highlights h2 {
+    font-size: 21px;
+  }
+
+  .ds-highlights li {
+    font-size: 15px;
+  }
+
+  .ds-hero-image {
+    height: 240px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-button {
+    transition: none;
+  }
+}

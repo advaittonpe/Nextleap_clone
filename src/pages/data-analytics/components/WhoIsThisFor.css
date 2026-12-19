@@ -1,0 +1,279 @@
+
+/* =========================================
+   WHO IS THIS PROGRAMME FOR
+========================================= */
+
+.who-section {
+  width: 100%;
+  padding: 60px 5%;
+  background: #f1f3f6;
+}
+
+.who-container {
+  max-width: 1500px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 5%;
+  align-items: center;
+}
+
+/* IMAGE */
+
+.who-image {
+  width: 100%;
+  height: 550px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #050505;
+}
+
+.who-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.who-image:hover img {
+  transform: scale(1.045);
+}
+
+/* CONTENT */
+
+.who-content {
+  width: 100%;
+}
+
+.who-label {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid #cbd9e8;
+  border-radius: 5px;
+  color: #5798dc;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: 0.5px;
+}
+
+.who-content h2 {
+  margin: 18px 0 24px;
+  color: #241820;
+  font-size: clamp(34px, 2.8vw, 46px);
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+.who-description {
+  margin: 0 0 32px;
+  color: #68717c;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* AUDIENCE OPTIONS */
+
+.who-options {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.who-option {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  width: 100%;
+  min-height: 58px;
+  padding: 12px 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  border: none;
+  border-bottom: 1px solid #d4d9e2;
+  border-radius: 5px;
+
+  background: transparent;
+  color: #686b78;
+
+  text-align: left;
+  cursor: pointer;
+
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* GRADIENT ANIMATION */
+
+.who-option::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: linear-gradient(
+    105deg,
+    #202c4d 0%,
+    #315a9d 55%,
+    #5798dc 100%
+  );
+
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* HOVER */
+
+.who-option:hover {
+  color: #fff;
+  transform: translateX(7px);
+  box-shadow: 0 5px 16px rgba(45, 93, 157, 0.15);
+}
+
+.who-option:hover::before {
+  opacity: 1;
+}
+
+/* ACTIVE */
+
+.who-option.active {
+  color: #fff;
+  border-bottom-color: transparent;
+  box-shadow: 0 5px 16px rgba(45, 93, 157, 0.15);
+}
+
+.who-option.active::before {
+  opacity: 1;
+}
+
+/* NUMBER */
+
+.who-number {
+  min-width: 28px;
+  font-weight: 700;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.who-option:hover .who-number,
+.who-option.active .who-number {
+  transform: scale(1.15);
+  color: #fff;
+}
+
+/* OPTION TEXT */
+
+.who-option-text {
+  flex: 1;
+  transition: transform 0.3s ease;
+}
+
+.who-option:hover .who-option-text {
+  transform: translateX(3px);
+}
+
+/* KEYBOARD */
+
+.who-option:focus-visible {
+  outline: 3px solid #202c4d;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .who-section {
+    padding: 50px 4%;
+  }
+
+  .who-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 4%;
+  }
+
+  .who-image {
+    height: 450px;
+  }
+
+  .who-content h2 {
+    font-size: 34px;
+  }
+
+  .who-option {
+    font-size: 16px;
+    gap: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .who-section {
+    padding: 40px 20px;
+  }
+
+  .who-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .who-image {
+    height: 340px;
+  }
+
+  .who-label {
+    font-size: 13px;
+  }
+
+  .who-content h2 {
+    font-size: 32px;
+  }
+
+  .who-description {
+    font-size: 16px;
+  }
+
+  .who-option {
+    min-height: 56px;
+    padding: 12px 10px;
+    gap: 12px;
+    font-size: 15px;
+  }
+
+  /* Disable movement on touch layouts */
+  .who-option:hover {
+    transform: none;
+  }
+
+  .who-option:hover .who-option-text {
+    transform: none;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .who-option,
+  .who-option::before,
+  .who-number,
+  .who-option-text,
+  .who-image img {
+    transition: none;
+  }
+}

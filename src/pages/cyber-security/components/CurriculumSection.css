@@ -1,0 +1,739 @@
+
+/* =========================================
+   CYBER SECURITY - CURRICULUM
+========================================= */
+
+.cyber-curriculum {
+  width: 100%;
+  padding: 65px 0 75px;
+  background: #ffffff;
+  color: #172b49;
+  scroll-margin-top: 100px;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.cyber-curriculum-heading {
+  max-width: 760px;
+  margin: 0 auto 48px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.cyber-curriculum-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 15px;
+
+  border: 1px solid #dce7f1;
+  border-radius: 6px;
+
+  background: #fbfdff;
+  color: #65a6df;
+
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+
+  transition:
+    border-color 250ms ease,
+    background 250ms ease;
+}
+
+.cyber-curriculum-label:hover {
+  border-color: #a9ccef;
+  background: #f4f9ff;
+}
+
+.cyber-curriculum-heading h2 {
+  margin: 14px 0 25px;
+  color: #25131e;
+
+  font-size: clamp(32px, 3.2vw, 42px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+.cyber-curriculum-heading p {
+  margin: 0;
+  color: #687386;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.cyber-curriculum-layout {
+  width: calc(100% - 70px);
+  max-width: 1570px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+
+/* =========================================
+   STICKY SIDEBAR
+========================================= */
+
+.cyber-curriculum-sidebar {
+  position: sticky;
+  top: 235px;
+  align-self: start;
+  z-index: 5;
+}
+
+.cyber-curriculum-sidebar-inner {
+  padding: 14px;
+
+  background: linear-gradient(
+    145deg,
+    #f7fafc,
+    #f0f5f9
+  );
+
+  border: 1px solid #e2eaf0;
+  border-radius: 16px;
+
+  box-shadow: 0 5px 20px rgba(24, 48, 76, 0.035);
+
+  transition:
+    box-shadow 300ms ease,
+    border-color 300ms ease;
+}
+
+.cyber-curriculum-sidebar-inner:hover {
+  border-color: #d5e2ed;
+  box-shadow: 0 9px 25px rgba(24, 48, 76, 0.065);
+}
+
+.cyber-module-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.cyber-module-link {
+  position: relative;
+  width: 100%;
+  min-height: 58px;
+  padding: 11px 13px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  border: 1px solid transparent;
+  border-radius: 10px;
+
+  background: transparent;
+  color: #202a3b;
+  text-align: left;
+  cursor: pointer;
+
+  transition:
+    background 300ms cubic-bezier(0.2, 0.7, 0.3, 1),
+    border-color 300ms ease,
+    box-shadow 300ms ease,
+    transform 300ms cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.cyber-module-link:hover {
+  background: #ffffff;
+  border-color: #e5edf5;
+  transform: translateX(3px);
+  box-shadow: 0 4px 12px rgba(20, 44, 73, 0.045);
+}
+
+.cyber-module-link.active {
+  background: #ffffff;
+  border-color: #edf1f5;
+  box-shadow: 0 5px 16px rgba(20, 44, 73, 0.08);
+}
+
+.cyber-module-link.active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+
+  border-radius: 0 5px 5px 0;
+  background: #2b79d0;
+}
+
+.cyber-module-number {
+  flex-shrink: 0;
+  width: 29px;
+  height: 29px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #e4eaf0;
+  color: #142b4c;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition:
+    background 300ms ease,
+    color 300ms ease,
+    border-color 300ms ease,
+    transform 300ms ease;
+}
+
+.cyber-module-link:hover .cyber-module-number {
+  border-color: #b8d4ef;
+  transform: scale(1.06);
+}
+
+.cyber-module-link.active .cyber-module-number {
+  background: #14294b;
+  border-color: #14294b;
+  color: #ffffff;
+}
+
+.cyber-module-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cyber-module-info strong {
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.25;
+  color: #202a3b;
+
+  transition: color 250ms ease;
+}
+
+.cyber-module-link:hover .cyber-module-info strong,
+.cyber-module-link.active .cyber-module-info strong {
+  color: #14294b;
+}
+
+.cyber-module-info small {
+  color: #737c8c;
+  font-size: 12px;
+  font-weight: 550;
+}
+
+/* =========================================
+   DOWNLOAD BUTTON
+========================================= */
+
+.cyber-curriculum-download {
+  width: 100%;
+  min-height: 51px;
+  margin-top: 15px;
+  padding: 12px 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  background: linear-gradient(
+    110deg,
+    #14294b,
+    #1b365f
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9px;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+
+  transition:
+    background 300ms ease,
+    transform 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.cyber-curriculum-download:hover {
+  background: linear-gradient(
+    110deg,
+    #2468ad,
+    #348bd5
+  );
+
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(20, 41, 75, 0.17);
+}
+
+.cyber-curriculum-download:active {
+  transform: translateY(0);
+}
+
+/* =========================================
+   MODULE PANELS
+========================================= */
+
+.cyber-curriculum-main {
+  min-width: 0;
+}
+
+.cyber-module-panel {
+  padding: 30px 31px;
+  margin-bottom: 27px;
+
+  border: 1px solid #e5eaf0;
+  border-radius: 19px;
+  background: #ffffff;
+
+  box-shadow: 0 3px 14px rgba(24, 48, 76, 0.018);
+
+  scroll-margin-top: 105px;
+
+  transition:
+    border-color 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.cyber-module-panel:hover {
+  border-color: #dce5ee;
+  box-shadow: 0 7px 24px rgba(24, 48, 76, 0.045);
+}
+
+.cyber-module-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding-bottom: 20px;
+  margin-bottom: 28px;
+
+  border-bottom: 1px solid #e8edf2;
+}
+
+.cyber-module-eyebrow {
+  display: block;
+  margin-bottom: 9px;
+  color: #3379c8;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.cyber-module-header h3 {
+  margin: 0;
+  color: #142b4b;
+  font-size: 26px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.3px;
+}
+
+.cyber-module-tool {
+  flex-shrink: 0;
+  padding: 11px 17px;
+
+  background: #14294b;
+  border: 1px solid #203b64;
+  border-radius: 30px;
+
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 650;
+
+  transition:
+    background 250ms ease,
+    transform 250ms ease;
+}
+
+.cyber-module-tool:hover {
+  background: #286eaf;
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   WEEK CONTENT
+========================================= */
+
+.cyber-week {
+  padding-bottom: 9px;
+  margin-bottom: 20px;
+  border-bottom: 1px dashed #e8edf1;
+}
+
+.cyber-week:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.cyber-week-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 13px;
+}
+
+.cyber-week-heading > span {
+  flex-shrink: 0;
+  padding: 8px 13px;
+
+  border: 1px solid #e3ebfa;
+  border-radius: 8px;
+
+  background: #eaf1fc;
+  color: #3479c7;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  transition:
+    background 250ms ease,
+    border-color 250ms ease;
+}
+
+.cyber-week:hover .cyber-week-heading > span {
+  background: #e1edff;
+  border-color: #d2e3fb;
+}
+
+.cyber-week-heading h4 {
+  margin: 0;
+  color: #172b49;
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+/* =========================================
+   TOPIC CARDS
+========================================= */
+
+.cyber-week-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cyber-topic {
+  min-height: 70px;
+  padding: 13px 16px;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+
+  background: #f4f8fb;
+  border: 1px solid transparent;
+  border-radius: 11px;
+
+  transition:
+    background 280ms ease,
+    border-color 280ms ease,
+    transform 280ms cubic-bezier(0.2, 0.7, 0.3, 1),
+    box-shadow 280ms ease;
+}
+
+.cyber-topic:hover {
+  background: #edf5fc;
+  border-color: #e1edf7;
+  transform: translateX(3px);
+  box-shadow: 0 5px 15px rgba(24, 53, 82, 0.055);
+}
+
+.cyber-topic-dot {
+  flex-shrink: 0;
+  width: 13px;
+  height: 13px;
+  margin-top: 5px;
+
+  border: 2px solid #317bc8;
+  border-radius: 50%;
+  background: #ffffff;
+
+  transition:
+    background 250ms ease,
+    border-color 250ms ease,
+    box-shadow 250ms ease,
+    transform 250ms ease;
+}
+
+.cyber-topic:hover .cyber-topic-dot {
+  background: #317bc8;
+  border-color: #317bc8;
+  box-shadow: 0 0 0 3px rgba(49, 123, 200, 0.12);
+  transform: scale(1.08);
+}
+
+.cyber-topic h5 {
+  margin: 0 0 4px;
+  color: #1a2c43;
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+
+  transition: color 250ms ease;
+}
+
+.cyber-topic:hover h5 {
+  color: #2368a9;
+}
+
+.cyber-topic p {
+  margin: 0;
+  color: #687487;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+/* =========================================
+   WEEK OUTCOME
+========================================= */
+
+.cyber-week-outcome {
+  min-height: 49px;
+  margin-top: 14px;
+  padding: 12px 15px;
+
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+
+  background: linear-gradient(
+    105deg,
+    #14294b,
+    #192f55
+  );
+
+  color: #ffffff;
+
+  transition:
+    background 280ms ease,
+    box-shadow 280ms ease,
+    transform 280ms ease;
+}
+
+.cyber-week-outcome:hover {
+  background: linear-gradient(
+    105deg,
+    #1b3b69,
+    #234b7d
+  );
+
+  box-shadow: 0 5px 15px rgba(20, 41, 75, 0.12);
+}
+
+.cyber-outcome-icon {
+  flex-shrink: 0;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.cyber-week-outcome p {
+  margin: 0;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.cyber-week-outcome strong {
+  font-weight: 700;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1100px) {
+  .cyber-curriculum-layout {
+    width: calc(100% - 45px);
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .cyber-curriculum-sidebar {
+    top: 235px;
+  }
+
+  .cyber-module-panel {
+    padding: 25px 22px;
+  }
+
+  .cyber-module-header h3 {
+    font-size: 23px;
+  }
+
+  .cyber-week-heading h4 {
+    font-size: 17px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 800px) {
+  .cyber-curriculum {
+    padding: 50px 0;
+  }
+
+  .cyber-curriculum-layout {
+    width: calc(100% - 35px);
+    grid-template-columns: 1fr;
+  }
+
+  .cyber-curriculum-sidebar {
+    position: relative;
+    top: auto;
+    z-index: 3;
+  }
+
+  .cyber-curriculum-sidebar-inner {
+    padding: 10px;
+  }
+
+  .cyber-module-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .cyber-module-panel {
+    scroll-margin-top: 25px;
+  }
+
+  .cyber-curriculum-heading {
+    margin-bottom: 35px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .cyber-curriculum {
+    padding: 38px 0 50px;
+  }
+
+  .cyber-curriculum-heading {
+    padding: 0 22px;
+  }
+
+  .cyber-curriculum-label {
+    font-size: 15px;
+  }
+
+  .cyber-curriculum-heading h2 {
+    font-size: 29px;
+    margin-bottom: 17px;
+  }
+
+  .cyber-curriculum-heading p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .cyber-curriculum-layout {
+    width: calc(100% - 24px);
+    gap: 17px;
+  }
+
+  .cyber-module-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .cyber-module-link {
+    min-height: 53px;
+  }
+
+  .cyber-module-panel {
+    padding: 21px 15px;
+    margin-bottom: 17px;
+    border-radius: 13px;
+  }
+
+  .cyber-module-header {
+    gap: 10px;
+    padding-bottom: 16px;
+    margin-bottom: 21px;
+  }
+
+  .cyber-module-header h3 {
+    font-size: 20px;
+  }
+
+  .cyber-module-tool {
+    padding: 8px 11px;
+    font-size: 10px;
+  }
+
+  .cyber-week-heading {
+    align-items: flex-start;
+    gap: 9px;
+  }
+
+  .cyber-week-heading > span {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+
+  .cyber-week-heading h4 {
+    font-size: 15px;
+  }
+
+  .cyber-topic {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .cyber-topic h5 {
+    font-size: 14px;
+  }
+
+  .cyber-topic p {
+    font-size: 13px;
+  }
+
+  .cyber-week-outcome {
+    align-items: flex-start;
+    padding: 11px;
+  }
+
+  .cyber-week-outcome p {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .cyber-curriculum *,
+  .cyber-curriculum *::before,
+  .cyber-curriculum *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,184 +1,1035 @@
-.counter {
-  font-size: 16px;
-  padding: 5px 10px;
-  border-radius: 5px;
-  color: var(--accent);
-  background: var(--accent-bg);
-  border: 2px solid transparent;
-  transition: border-color 0.3s;
-  margin-bottom: 24px;
 
-  &:hover {
-    border-color: var(--accent-border);
-  }
-  &:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
+/* =========================================
+   ACCREDITATIONS PAGE - GLOBAL
+========================================= */
+
+.accred-page {
+  width: 100%;
+  overflow: hidden;
+  color: #17243a;
+  font-family: inherit;
+  background: #fff;
 }
 
-.hero {
-  position: relative;
-
-  .base,
-  .framework,
-  .vite {
-    inset-inline: 0;
-    margin: 0 auto;
-  }
-
-  .base {
-    width: 170px;
-    position: relative;
-    z-index: 0;
-  }
-
-  .framework,
-  .vite {
-    position: absolute;
-  }
-
-  .framework {
-    z-index: 1;
-    top: 34px;
-    height: 28px;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(44deg) rotateY(39deg)
-      scale(1.4);
-  }
-
-  .vite {
-    z-index: 0;
-    top: 107px;
-    height: 26px;
-    width: auto;
-    transform: perspective(2000px) rotateZ(300deg) rotateX(40deg) rotateY(39deg)
-      scale(0.8);
-  }
+.accred-page * {
+  box-sizing: border-box;
 }
 
-#center {
+/* =========================================
+   1. INDUSTRY RECOGNITION SECTION
+========================================= */
+
+.accred-recognition {
+  width: min(1120px, calc(100% - 48px));
+  margin: 38px auto 0;
+  padding: 42px 26px 46px;
+  background: linear-gradient(145deg, #f9fafc, #f6f8fb);
+  border-radius: 3px;
+}
+
+/* Introduction */
+
+.accred-intro {
+  max-width: 700px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.accred-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #697586;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+}
+
+.accred-eyebrow i {
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+  background: #77b82a;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(119, 184, 42, 0.1);
+}
+
+.accred-intro h1 {
+  margin: 0 0 17px;
+  color: #6d7888;
+  font-size: clamp(30px, 3.2vw, 42px);
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -1.2px;
+}
+
+.nvidia-text {
+  color: #72b52b;
+}
+
+.microsoft-text {
+  color: #188da5;
+}
+
+.accred-intro > p {
+  max-width: 550px;
+  margin: 0 auto;
+  color: #727d8b;
+  font-size: 17px;
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+/* Accreditation grid */
+
+.accred-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.accred-card {
+  min-width: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e5e9ee;
+  border-radius: 19px;
+  box-shadow: 0 5px 18px rgba(22, 39, 61, 0.035);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.accred-card:hover {
+  transform: translateY(-5px);
+  border-color: #d4e3f3;
+  box-shadow: 0 15px 35px rgba(22, 39, 61, 0.09);
+}
+
+/* Certificate image area */
+
+.accred-image {
+  height: 380px;
+  padding: 17px;
   display: flex;
-  flex-direction: column;
-  gap: 25px;
-  place-content: center;
-  place-items: center;
-  flex-grow: 1;
-
-  @media (max-width: 1024px) {
-    padding: 32px 20px 24px;
-    gap: 18px;
-  }
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #fff;
+  border-bottom: 1px solid #e8ebef;
 }
 
-#next-steps {
-  display: flex;
-  border-top: 1px solid var(--border);
-  text-align: left;
-
-  & > div {
-    flex: 1 1 0;
-    padding: 32px;
-    @media (max-width: 1024px) {
-      padding: 24px 20px;
-    }
-  }
-
-  .icon {
-    margin-bottom: 16px;
-    width: 22px;
-    height: 22px;
-  }
-
-  @media (max-width: 1024px) {
-    flex-direction: column;
-    text-align: center;
-  }
-}
-
-#docs {
-  border-right: 1px solid var(--border);
-
-  @media (max-width: 1024px) {
-    border-right: none;
-    border-bottom: 1px solid var(--border);
-  }
-}
-
-#next-steps ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  gap: 8px;
-  margin: 32px 0 0;
-
-  .logo {
-    height: 18px;
-  }
-
-  a {
-    color: var(--text-h);
-    font-size: 16px;
-    border-radius: 6px;
-    background: var(--social-bg);
-    display: flex;
-    padding: 6px 12px;
-    align-items: center;
-    gap: 8px;
-    text-decoration: none;
-    transition: box-shadow 0.3s;
-
-    &:hover {
-      box-shadow: var(--shadow);
-    }
-    .button-icon {
-      height: 18px;
-      width: 18px;
-    }
-  }
-
-  @media (max-width: 1024px) {
-    margin-top: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-
-    li {
-      flex: 1 1 calc(50% - 8px);
-    }
-
-    a {
-      width: 100%;
-      justify-content: center;
-      box-sizing: border-box;
-    }
-  }
-}
-
-#spacer {
-  height: 88px;
-  border-top: 1px solid var(--border);
-  @media (max-width: 1024px) {
-    height: 48px;
-  }
-}
-
-.ticks {
+.accred-artwork {
   position: relative;
   width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
 
-  &::before,
-  &::after {
-    content: '';
-    position: absolute;
-    top: -4.5px;
-    border: 5px solid transparent;
+/* NextLeap logo styling used in artwork */
+
+.art-nextleap {
+  color: #101722;
+  font-size: clamp(16px, 2vw, 24px);
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  white-space: nowrap;
+}
+
+.art-nextleap span {
+  color: #1555a5;
+}
+
+/* NVIDIA certificate */
+
+.nvidia-image .accred-artwork {
+  flex-direction: column;
+  border: 9px solid #526e91;
+  border-radius: 11px;
+  background:
+    linear-gradient(135deg, transparent 70%, rgba(115, 184, 49, 0.06)),
+    #fff;
+}
+
+.nvidia-top {
+  width: 72%;
+  min-height: 78px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border: 2px solid #333;
+  background: #fff;
+}
+
+.art-divider {
+  width: 1px;
+  height: 43px;
+  background: #aaa;
+}
+
+.nvidia-mark {
+  color: #65b32e;
+  font-size: 14px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.inception-mark {
+  color: #222;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.nvidia-copy {
+  margin-top: 22px;
+  text-align: center;
+  color: #273144;
+}
+
+.nvidia-copy p {
+  margin: 5px 0;
+  font-size: clamp(14px, 1.5vw, 19px);
+  line-height: 1.4;
+}
+
+.nvidia-copy h3 {
+  margin: 10px 0 0;
+  font-size: clamp(17px, 2vw, 26px);
+  font-weight: 700;
+}
+
+.nvidia-copy h3 span {
+  color: #68b72b;
+  font-size: 1.25em;
+}
+
+.art-icons {
+  width: 80%;
+  display: flex;
+  justify-content: space-around;
+  margin-top: 28px;
+  color: #777;
+  font-size: 28px;
+}
+
+.art-caption {
+  width: 86%;
+  display: flex;
+  justify-content: space-around;
+  gap: 8px;
+  margin-top: 7px;
+  color: #62748b;
+  text-align: center;
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+/* Microsoft certificate */
+
+.microsoft-image .accred-artwork {
+  flex-direction: column;
+  border: 5px solid #8db5ed;
+  border-radius: 11px;
+  background:
+    radial-gradient(circle at 0 50%, rgba(88, 160, 232, 0.07), transparent 30%),
+    #fff;
+}
+
+.microsoft-top {
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid #d9e1e9;
+}
+
+.microsoft-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #666;
+  font-size: clamp(14px, 1.8vw, 24px);
+}
+
+.microsoft-brand small {
+  display: block;
+  margin-top: 2px;
+  color: #23599e;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.microsoft-window {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+}
+
+.microsoft-window i {
+  background: #f25022;
+}
+
+.microsoft-window i:nth-child(2) {
+  background: #7fba00;
+}
+
+.microsoft-window i:nth-child(3) {
+  background: #00a4ef;
+}
+
+.microsoft-window i:nth-child(4) {
+  background: #ffb900;
+}
+
+.microsoft-handshake {
+  margin-top: 15px;
+  color: #2460a2;
+  font-size: 28px;
+}
+
+.microsoft-small {
+  margin: 8px 0 3px;
+  color: #273b58;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.microsoft-artwork h3 {
+  margin: 3px 0 18px;
+  color: #2256a0;
+  font-size: clamp(17px, 2vw, 24px);
+  text-align: center;
+}
+
+.microsoft-info {
+  width: 85%;
+  display: flex;
+  justify-content: space-around;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 9px;
+  background: #f6f8fc;
+}
+
+.microsoft-info > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #1c59a5;
+  font-size: 23px;
+}
+
+.microsoft-info small {
+  color: #50627b;
+  font-size: 8px;
+  line-height: 1.5;
+}
+
+.microsoft-info b {
+  color: #17243a;
+  font-size: 10px;
+}
+
+.microsoft-bottom {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 12px 5px;
+  background: #1251a9;
+  color: white;
+  text-align: center;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+/* UKRLP certificate */
+
+.ukrlp-image .accred-artwork,
+.ico-image .accred-artwork {
+  flex-direction: row;
+  gap: 20px;
+  background: #fff;
+}
+
+.ukrlp-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #101010;
+}
+
+.ukrlp-logo strong {
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.ukrlp-logo span {
+  margin-top: 5px;
+  color: #1b2750;
+  font-size: 17px;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.ukrlp-divider {
+  width: 1px;
+  height: 95px;
+  background: #aaa;
+}
+
+.ukrlp-flag {
+  font-size: 62px;
+}
+
+.ukrlp-provider {
+  margin-left: -12px;
+  color: #222;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.ukrlp-provider b {
+  font-size: 16px;
+}
+
+/* ICO certificate */
+
+.ico-artwork {
+  flex-direction: column !important;
+  gap: 0 !important;
+}
+
+.ico-artwork strong {
+  color: #808080;
+  font-family: Arial, sans-serif;
+  font-size: clamp(90px, 12vw, 150px);
+  font-weight: 700;
+  letter-spacing: -10px;
+  line-height: 1;
+}
+
+.ico-artwork span {
+  color: #777;
+  font-size: 12px;
+}
+
+/* Card content */
+
+.accred-card-content {
+  padding: 22px 25px 26px;
+}
+
+.accred-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.accred-card-heading h2 {
+  margin: 0;
+  color: #192a42;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.verified-badge {
+  flex-shrink: 0;
+  padding: 8px 12px;
+  border-radius: 30px;
+  background: #eef2f6;
+  color: #263d59;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.nvidia-badge {
+  background: #edf5e5;
+  color: #527e24;
+}
+
+.microsoft-badge {
+  background: #e9f2fc;
+  color: #1b578e;
+}
+
+.accred-description {
+  min-height: 74px;
+  margin: 13px 0 19px;
+  color: #344258;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.accred-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  padding-top: 17px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.accred-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.accred-details span {
+  color: #9299a3;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+
+.accred-details strong {
+  color: #1d2d44;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* =========================================
+   2. STUDENT BENEFITS
+========================================= */
+
+.accred-benefits {
+  width: min(1500px, calc(100% - 80px));
+  margin: 0 auto;
+  padding: 155px 0 125px;
+}
+
+.accred-benefits-heading {
+  max-width: 1050px;
+  margin: 0 auto 55px;
+}
+
+.accred-section-label {
+  display: inline-block;
+  padding: 10px 17px;
+  border: 1px solid #d3e1ed;
+  border-radius: 5px;
+  color: #69a7dd;
+  background: rgba(255, 255, 255, 0.6);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.accred-benefits-heading h2 {
+  margin: 18px 0 25px;
+  color: #25141d;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.accred-benefits-heading > p {
+  max-width: 1000px;
+  margin: 0;
+  color: #707986;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.accred-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  padding-top: 65px;
+  border-top: 1px solid #e0e3e7;
+}
+
+.accred-benefit-card {
+  position: relative;
+  min-height: 335px;
+  padding: 42px 27px 32px;
+  overflow: hidden;
+  border: 1px solid #e7e9ed;
+  border-radius: 21px;
+  background:
+    radial-gradient(
+      circle at 100% 0%,
+      rgba(243, 246, 253, 0.95) 0,
+      rgba(243, 246, 253, 0.95) 28%,
+      transparent 28.5%
+    ),
+    #fff;
+  box-shadow: 0 8px 25px rgba(20, 35, 55, 0.045);
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.accred-benefit-card:hover {
+  transform: translateY(-7px);
+  border-color: #9cc7f2;
+  box-shadow: 0 18px 38px rgba(74, 143, 214, 0.12);
+}
+
+.accred-benefit-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 16px;
+  border-radius: 12px;
+  background: #f2f5fa;
+  color: #626c7b;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.accred-benefit-card h3 {
+  margin: 0 0 20px;
+  color: #152a46;
+  font-size: 23px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.accred-benefit-card p {
+  margin: 0;
+  color: #747d88;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   3. FREQUENTLY ASKED QUESTIONS
+========================================= */
+
+.accred-faq {
+  position: relative;
+  padding: 48px 0 70px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 0% 55%,
+      rgba(222, 178, 235, 0.35),
+      transparent 34%
+    ),
+    radial-gradient(
+      ellipse at 100% 80%,
+      rgba(207, 181, 232, 0.4),
+      transparent 35%
+    ),
+    linear-gradient(110deg, #f1f3f5 0%, #f0f2f6 55%, #f3edf7 100%);
+}
+
+/* Decorative wave */
+
+.accred-faq::before {
+  content: "";
+  position: absolute;
+  left: -110px;
+  bottom: 15px;
+  width: 520px;
+  height: 330px;
+  opacity: 0.55;
+  background: repeating-radial-gradient(
+    ellipse at 30% 50%,
+    transparent 0,
+    transparent 5px,
+    #d38bdc 6px,
+    transparent 7px
+  );
+  transform: rotate(28deg);
+  pointer-events: none;
+}
+
+.accred-faq-inner {
+  position: relative;
+  z-index: 1;
+  width: min(1500px, calc(100% - 80px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.accred-faq-left {
+  padding-top: 3px;
+}
+
+.accred-faq-left h2 {
+  max-width: 570px;
+  margin: 18px 0 40px;
+  color: #26151e;
+  font-size: clamp(35px, 4vw, 49px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.accred-advisor-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 40px;
+  border: 1px solid #171717;
+  border-radius: 9px;
+  background: #171717;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.accred-advisor-button:hover {
+  transform: translateY(-3px);
+  background: #303030;
+  box-shadow: 0 9px 20px rgba(0, 0, 0, 0.15);
+}
+
+.accred-advisor-button span {
+  font-size: 22px;
+}
+
+/* FAQ list */
+
+.accred-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.accred-faq-item {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.58);
+  box-shadow: 0 4px 14px rgba(28, 39, 55, 0.025);
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.accred-faq-item:hover {
+  box-shadow: 0 8px 20px rgba(28, 39, 55, 0.06);
+}
+
+.accred-faq-item.active {
+  background: linear-gradient(110deg, #5a9bdf, #80c2f5);
+  border-color: transparent;
+  box-shadow: 0 12px 28px rgba(74, 153, 220, 0.15);
+}
+
+.accred-faq-question {
+  width: 100%;
+  min-height: 86px;
+  padding: 20px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border: 0;
+  background: transparent;
+  color: #171b21;
+  text-align: left;
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.accred-faq-item.active .accred-faq-question {
+  color: #fff;
+}
+
+.accred-faq-toggle {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #69a9e4;
+  color: #fff;
+  font-size: 29px;
+  font-weight: 400;
+  line-height: 1;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.accred-faq-question:hover .accred-faq-toggle {
+  transform: scale(1.06);
+}
+
+.accred-faq-item.active .accred-faq-toggle {
+  background: #fff;
+  color: #333;
+}
+
+.accred-faq-answer {
+  margin: 0 32px;
+  padding: 24px 0 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  color: #fff;
+  animation: accred-faq-open 0.3s ease;
+}
+
+.accred-faq-answer p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.85;
+  font-weight: 400;
+}
+
+@keyframes accred-faq-open {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
   }
 
-  &::before {
-    left: 0;
-    border-left-color: var(--border);
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
-  &::after {
-    right: 0;
-    border-right-color: var(--border);
+}
+
+/* =========================================
+   4. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+  .accred-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .accred-faq-inner {
+    gap: 40px;
+  }
+
+  .accred-benefit-card {
+    min-height: 290px;
+  }
+
+  .accred-image {
+    height: 330px;
+  }
+}
+
+@media (max-width: 900px) {
+  .accred-faq-inner {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .accred-faq-left h2 {
+    max-width: 700px;
+  }
+
+  .accred-faq::before {
+    opacity: 0.3;
+  }
+}
+
+@media (max-width: 760px) {
+  .accred-recognition {
+    width: calc(100% - 28px);
+    margin-top: 20px;
+    padding: 35px 14px;
+  }
+
+  .accred-intro {
+    margin-bottom: 30px;
+  }
+
+  .accred-intro h1 {
+    font-size: 30px;
+  }
+
+  .accred-intro > p {
+    font-size: 15px;
+  }
+
+  .accred-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .accred-image {
+    height: 300px;
+    padding: 12px;
+  }
+
+  .accred-card-content {
+    padding: 19px;
+  }
+
+  .accred-description {
+    min-height: 0;
+    font-size: 15px;
+  }
+
+  .accred-benefits {
+    width: calc(100% - 36px);
+    padding: 85px 0;
+  }
+
+  .accred-benefits-heading {
+    margin-bottom: 35px;
+  }
+
+  .accred-section-label {
+    padding: 9px 12px;
+    font-size: 14px;
+  }
+
+  .accred-benefits-heading h2 {
+    font-size: 32px;
+  }
+
+  .accred-benefits-heading > p {
+    font-size: 15px;
+  }
+
+  .accred-benefits-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding-top: 35px;
+  }
+
+  .accred-benefit-card {
+    min-height: 0;
+    padding: 35px 25px;
+  }
+
+  .accred-faq {
+    padding: 55px 0;
+  }
+
+  .accred-faq-inner {
+    width: calc(100% - 36px);
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .accred-faq-left h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+  }
+
+  .accred-faq-question {
+    min-height: 75px;
+    padding: 17px 18px;
+    font-size: 16px;
+  }
+
+  .accred-faq-toggle {
+    width: 34px;
+    height: 34px;
+    font-size: 25px;
+  }
+
+  .accred-faq-answer {
+    margin: 0 18px;
+    padding: 20px 0;
+  }
+
+  .accred-faq-answer p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 420px) {
+  .accred-card-heading {
+    align-items: flex-start;
+  }
+
+  .accred-card-heading h2 {
+    font-size: 17px;
+  }
+
+  .verified-badge {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .accred-details {
+    gap: 16px;
+  }
+
+  .ukrlp-artwork {
+    gap: 10px !important;
+  }
+
+  .ukrlp-logo strong {
+    font-size: 38px;
+  }
+
+  .ukrlp-logo span {
+    font-size: 12px;
+  }
+
+  .ukrlp-flag {
+    font-size: 40px;
+  }
+
+  .ukrlp-provider {
+    font-size: 10px;
+  }
+
+  .microsoft-top {
+    gap: 8px;
+  }
+
+  .microsoft-brand {
+    font-size: 13px;
+  }
+
+  .microsoft-window {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+/* =========================================
+   5. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .accred-card,
+  .accred-benefit-card,
+  .accred-faq-item,
+  .accred-faq-toggle,
+  .accred-advisor-button {
+    transition: none;
+  }
+
+  .accred-faq-answer {
+    animation: none;
   }
 }

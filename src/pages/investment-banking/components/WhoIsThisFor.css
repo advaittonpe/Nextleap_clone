@@ -1,0 +1,305 @@
+
+/* =========================================
+   NEXTLEAP - INVESTMENT BANKING AUDIENCE
+========================================= */
+
+.ib-audience-section {
+  width: 100%;
+  padding: 75px 0;
+  background: linear-gradient(115deg, #f0f2f5 0%, #f5f6f8 100%);
+  box-sizing: border-box;
+}
+
+.ib-audience-container {
+  width: 82%;
+  max-width: 1480px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: 80px;
+  align-items: center;
+}
+
+/* LEFT IMAGE */
+
+.ib-audience-image {
+  width: 100%;
+  height: 590px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #e2e8ef;
+  box-shadow: 0 12px 35px rgba(24, 38, 58, 0.09);
+}
+
+.ib-audience-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.65s ease;
+}
+
+.ib-audience-image:hover img {
+  transform: scale(1.035);
+}
+
+/* RIGHT CONTENT */
+
+.ib-audience-content {
+  min-width: 0;
+}
+
+.ib-audience-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 41px;
+  padding: 7px 15px;
+  border: 1px solid rgba(87, 156, 224, 0.3);
+  border-radius: 5px;
+  color: #69a7df;
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: 0.2px;
+  box-sizing: border-box;
+}
+
+.ib-audience-content h2 {
+  margin: 18px 0 24px;
+  color: #281b25;
+  font-size: clamp(30px, 2.6vw, 43px);
+  font-weight: 550;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+.ib-audience-intro {
+  max-width: 720px;
+  margin: 0 0 31px;
+  color: #686b73;
+  font-size: 16px;
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+/* AUDIENCE OPTIONS */
+
+.ib-audience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 100%;
+}
+
+.ib-audience-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  width: 100%;
+  min-height: 49px;
+  padding: 10px 15px;
+
+  border: none;
+  border-bottom: 1px solid #d9dce5;
+  border-radius: 4px;
+
+  background: transparent;
+  color: #777984;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.3s ease,
+    padding 0.3s ease;
+}
+
+.ib-audience-row:last-child {
+  border-bottom-color: transparent;
+}
+
+.ib-audience-row:hover,
+.ib-audience-row:focus-visible,
+.ib-audience-row.active {
+  padding-left: 16px;
+  background: linear-gradient(105deg, #202c4b 0%, #579ce0 100%);
+  color: #fff;
+  border-bottom-color: transparent;
+  outline: none;
+}
+
+.ib-audience-number {
+  flex: 0 0 28px;
+  color: #858795;
+  font-size: 19px;
+  font-weight: 650;
+  transition: color 0.3s ease;
+}
+
+.ib-audience-title {
+  color: inherit;
+  font-size: 17px;
+  font-weight: 550;
+  line-height: 1.45;
+  transition: color 0.3s ease;
+}
+
+.ib-audience-row:hover .ib-audience-number,
+.ib-audience-row:focus-visible .ib-audience-number,
+.ib-audience-row.active .ib-audience-number {
+  color: #fff;
+}
+
+.ib-audience-row:hover .ib-audience-title,
+.ib-audience-row:focus-visible .ib-audience-title,
+.ib-audience-row.active .ib-audience-title {
+  color: #fff;
+}
+
+/* PREREQUISITES */
+
+.ib-audience-prerequisites {
+  margin-top: 25px;
+}
+
+.ib-audience-prerequisites h3 {
+  margin: 0 0 13px;
+  color: #281b25;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.ib-audience-prerequisites ul {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ib-audience-prerequisites li {
+  position: relative;
+  padding-left: 24px;
+  color: #302a35;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.ib-audience-prerequisites li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: #8174ef;
+  transform: rotate(45deg);
+}
+
+/* LAPTOP */
+
+@media (max-width: 1200px) {
+  .ib-audience-container {
+    width: 88%;
+    gap: 50px;
+  }
+
+  .ib-audience-image {
+    height: 530px;
+  }
+
+  .ib-audience-content h2 {
+    font-size: 35px;
+  }
+
+  .ib-audience-row {
+    gap: 15px;
+  }
+
+  .ib-audience-title {
+    font-size: 15px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .ib-audience-section {
+    padding: 55px 0;
+  }
+
+  .ib-audience-container {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    width: 88%;
+  }
+
+  .ib-audience-image {
+    height: 450px;
+  }
+
+  .ib-audience-content h2 {
+    font-size: 36px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+  .ib-audience-section {
+    padding: 40px 0 50px;
+  }
+
+  .ib-audience-container {
+    width: 90%;
+    gap: 30px;
+  }
+
+  .ib-audience-image {
+    height: 340px;
+    border-radius: 9px;
+  }
+
+  .ib-audience-label {
+    min-height: 35px;
+    font-size: 13px;
+  }
+
+  .ib-audience-content h2 {
+    margin: 15px 0;
+    font-size: 29px;
+  }
+
+  .ib-audience-intro {
+    font-size: 14px;
+    margin-bottom: 22px;
+  }
+
+  .ib-audience-row {
+    min-height: 52px;
+    gap: 12px;
+    padding: 10px 9px;
+  }
+
+  .ib-audience-number {
+    flex-basis: 25px;
+    font-size: 16px;
+  }
+
+  .ib-audience-title {
+    font-size: 14px;
+  }
+
+  .ib-audience-prerequisites {
+    margin-top: 22px;
+  }
+}

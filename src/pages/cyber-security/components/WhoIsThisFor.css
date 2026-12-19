@@ -1,0 +1,353 @@
+
+/* =========================================
+   CYBER SECURITY - WHO IS THIS FOR
+========================================= */
+
+.cyber-who-section {
+  position: relative;
+  width: 100%;
+  padding: 75px 0 85px;
+  background: #f3f4f7;
+  overflow: hidden;
+}
+
+.cyber-who-container {
+  width: 82%;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 82px;
+  align-items: center;
+}
+
+/* =========================================
+   LEFT IMAGE
+========================================= */
+
+.cyber-who-image {
+  position: relative;
+  width: 100%;
+  height: 530px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #d9eaf2;
+}
+
+.cyber-who-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.7s ease;
+}
+
+.cyber-who-image:hover img {
+  transform: scale(1.035);
+}
+
+/* =========================================
+   RIGHT CONTENT
+========================================= */
+
+.cyber-who-content {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Label */
+
+.cyber-who-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 41px;
+  padding: 7px 15px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid rgba(85, 156, 224, 0.3);
+  border-radius: 5px;
+
+  color: #559ce0;
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: 0.2px;
+}
+
+/* Heading */
+
+.cyber-who-content h2 {
+  margin: 0 0 25px;
+
+  color: #291923;
+  font-size: clamp(34px, 3vw, 44px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+/* Description */
+
+.cyber-who-description {
+  max-width: 720px;
+  margin: 0 0 28px;
+
+  color: #62636d;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* =========================================
+   AUDIENCE LIST
+========================================= */
+
+.cyber-who-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.cyber-who-item {
+  position: relative;
+  width: 100%;
+  min-height: 53px;
+  padding: 11px 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  border: 0;
+  border-bottom: 1px solid #d9dce5;
+  border-radius: 4px;
+
+  background: transparent;
+  color: #747783;
+
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+
+  transition:
+    background 0.4s ease,
+    color 0.35s ease,
+    padding 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Number */
+
+.cyber-who-number {
+  flex: 0 0 27px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #858896;
+  transition: color 0.3s ease;
+}
+
+/* Audience title */
+
+.cyber-who-title {
+  flex: 1;
+  font-size: 19px;
+  font-weight: 550;
+  line-height: 1.4;
+  transition:
+    color 0.3s ease,
+    transform 0.35s ease;
+}
+
+/* Arrow */
+
+.cyber-who-arrow {
+  opacity: 0;
+  transform: translateX(-8px);
+  font-size: 22px;
+  transition:
+    opacity 0.3s ease,
+    transform 0.35s ease;
+}
+
+/* =========================================
+   HOVER ANIMATION
+========================================= */
+
+.cyber-who-item:hover,
+.cyber-who-item.active {
+  padding-left: 16px;
+  padding-right: 20px;
+
+  background: linear-gradient(
+    105deg,
+    #202d4b 0%,
+    #326da9 55%,
+    #559ce0 100%
+  );
+
+  color: #ffffff;
+  border-bottom-color: transparent;
+
+  box-shadow: 0 5px 15px rgba(55, 111, 170, 0.12);
+}
+
+.cyber-who-item:hover .cyber-who-number,
+.cyber-who-item.active .cyber-who-number {
+  color: #ffffff;
+}
+
+.cyber-who-item:hover .cyber-who-title,
+.cyber-who-item.active .cyber-who-title {
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.cyber-who-item:hover .cyber-who-arrow,
+.cyber-who-item.active .cyber-who-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Keyboard focus */
+
+.cyber-who-item:focus-visible {
+  outline: 3px solid #559ce0;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1250px) {
+  .cyber-who-container {
+    width: 86%;
+    gap: 55px;
+  }
+
+  .cyber-who-image {
+    height: 490px;
+  }
+
+  .cyber-who-content h2 {
+    font-size: 38px;
+  }
+
+  .cyber-who-title {
+    font-size: 17px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .cyber-who-section {
+    padding: 60px 0 70px;
+  }
+
+  .cyber-who-container {
+    width: 88%;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .cyber-who-image {
+    height: 440px;
+  }
+
+  .cyber-who-label {
+    font-size: 15px;
+  }
+
+  .cyber-who-content h2 {
+    font-size: 31px;
+  }
+
+  .cyber-who-description {
+    font-size: 14px;
+  }
+
+  .cyber-who-item {
+    min-height: 49px;
+    gap: 12px;
+    padding: 10px;
+  }
+
+  .cyber-who-number {
+    font-size: 16px;
+  }
+
+  .cyber-who-title {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .cyber-who-section {
+    padding: 45px 0 55px;
+  }
+
+  .cyber-who-container {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .cyber-who-image {
+    height: 350px;
+  }
+
+  .cyber-who-label {
+    min-height: 35px;
+    font-size: 13px;
+    margin-bottom: 13px;
+  }
+
+  .cyber-who-content h2 {
+    font-size: 30px;
+    line-height: 1.25;
+    margin-bottom: 18px;
+  }
+
+  .cyber-who-description {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+  }
+
+  .cyber-who-item {
+    min-height: 51px;
+    gap: 13px;
+  }
+
+  .cyber-who-title {
+    font-size: 15px;
+  }
+
+  .cyber-who-number {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .cyber-who-item,
+  .cyber-who-item *,
+  .cyber-who-image img {
+    transition: none;
+  }
+}

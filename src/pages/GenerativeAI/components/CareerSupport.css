@@ -1,0 +1,559 @@
+
+/* ================================
+   CAREER SUPPORT SECTION
+================================ */
+
+.ga-career-section {
+  position: relative;
+  width: 100%;
+  padding: 76px 0 82px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 95% 95%,
+      rgba(194, 151, 255, 0.13),
+      transparent 32%
+    ),
+    #f3f4f6;
+  color: #25121e;
+}
+
+.ga-career-container {
+  width: min(1340px, 88%);
+  margin: 0 auto;
+}
+
+/* ================================
+   HEADING
+================================ */
+
+.ga-career-heading {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.ga-career-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 16px;
+  margin-bottom: 17px;
+  border: 1px solid #d4e0ed;
+  border-radius: 6px;
+  color: #68a9e5;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.ga-career-heading h2 {
+  margin: 0;
+  color: #28121f;
+  font-size: clamp(32px, 3vw, 43px);
+  font-weight: 600;
+  line-height: 1.17;
+  letter-spacing: -1.2px;
+}
+
+/* ================================
+   CARD GRID
+================================ */
+
+.ga-career-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.ga-career-grid > article {
+  min-width: 0;
+  min-height: 610px;
+  border-radius: 11px;
+  overflow: hidden;
+}
+
+/* ================================
+   MENTORSHIP CARD
+================================ */
+
+.ga-career-mentor-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 76px 48px 42px;
+  color: #fff;
+  background:
+    radial-gradient(
+      ellipse at 100% 90%,
+      rgba(93, 77, 173, 0.58),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 0% 10%,
+      rgba(19, 151, 135, 0.58),
+      transparent 40%
+    ),
+    linear-gradient(135deg, #080b0d, #030405 65%, #11111b);
+  isolation: isolate;
+}
+
+.ga-career-mentor-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.28;
+  background-image:
+    radial-gradient(circle, rgba(255,255,255,0.7) 0.7px, transparent 1px);
+  background-size: 5px 5px;
+  mask-image: linear-gradient(
+    135deg,
+    black,
+    transparent 48%,
+    black
+  );
+}
+
+.ga-career-mentor-card::after {
+  content: "";
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  right: -145px;
+  bottom: -110px;
+  z-index: -1;
+  border-radius: 50%;
+  border: 1px solid rgba(104, 129, 255, 0.3);
+  box-shadow:
+    0 0 0 8px rgba(104, 129, 255, 0.035),
+    0 0 0 18px rgba(104, 129, 255, 0.035),
+    0 0 0 29px rgba(104, 129, 255, 0.035);
+}
+
+.ga-career-mentor-card > h3 {
+  max-width: 430px;
+  margin: 0 auto;
+  color: #fff;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.ga-career-divider {
+  width: 82%;
+  height: 1px;
+  margin: 25px auto 34px;
+  background: rgba(255, 255, 255, 0.27);
+}
+
+.ga-career-feature {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 22px;
+  margin-bottom: 28px;
+  align-items: start;
+}
+
+.ga-career-feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: #28233d;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.16);
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.ga-career-feature-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.ga-career-feature:hover .ga-career-feature-icon {
+  transform: translateY(-4px) rotate(-5deg);
+  background: #eaf2ff;
+}
+
+.ga-career-feature h4 {
+  margin: 2px 0 10px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ga-career-feature p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15.5px;
+  line-height: 1.72;
+}
+
+/* ================================
+   INFORMATION CARDS
+================================ */
+
+.ga-career-info-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 43px 30px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.35);
+  box-shadow:
+    0 8px 28px rgba(29, 38, 57, 0.025),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.ga-career-info-card:hover {
+  transform: translateY(-7px);
+  background: rgba(255, 255, 255, 0.85);
+  border-color: #fff;
+  box-shadow: 0 18px 42px rgba(34, 45, 75, 0.1);
+}
+
+.ga-career-card-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: 110px;
+  margin-bottom: 20px;
+}
+
+/* ================================
+   PLANET ILLUSTRATION
+================================ */
+
+.ga-career-planet {
+  position: relative;
+  display: block;
+  width: 72px;
+  height: 55px;
+  margin-left: 8px;
+  border-radius: 50%;
+  transform: rotate(-13deg);
+  background: linear-gradient(
+    145deg,
+    #91a6ff 0%,
+    #5579ee 48%,
+    #8c63dc 100%
+  );
+  box-shadow: inset -8px -9px 15px rgba(77, 61, 180, 0.22);
+}
+
+.ga-career-planet::before {
+  content: "";
+  position: absolute;
+  width: 94px;
+  height: 26px;
+  left: -11px;
+  top: 16px;
+  border: 7px solid transparent;
+  border-top-color: #8295ee;
+  border-bottom-color: #b6a4ef;
+  border-radius: 50%;
+  transform: rotate(-12deg);
+}
+
+.ga-career-planet span {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: linear-gradient(
+    140deg,
+    rgba(255, 255, 255, 0.25),
+    transparent 60%
+  );
+}
+
+.ga-career-planet-star {
+  position: absolute;
+  top: 0;
+  left: 76px;
+  color: #7968e9;
+  font-size: 30px;
+  line-height: 1;
+}
+
+/* ================================
+   CARD HEADINGS
+================================ */
+
+.ga-career-info-card h3 {
+  margin: 0 0 24px;
+  color: #281620;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.23;
+  letter-spacing: -0.35px;
+}
+
+/* ================================
+   LISTS
+================================ */
+
+.ga-career-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.ga-career-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #35252d;
+  font-size: 15.5px;
+  line-height: 1.45;
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease;
+}
+
+.ga-career-list li:hover {
+  transform: translateX(4px);
+  color: #579edc;
+}
+
+.ga-career-list li svg {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  margin-top: 4px;
+  color: #68a8df;
+  fill: #68a8df;
+  stroke-width: 1.5;
+}
+
+.ga-career-list li span {
+  display: block;
+}
+
+/* ================================
+   CAREER PATH CARD
+================================ */
+
+.ga-career-path-card {
+  padding-bottom: 32px;
+}
+
+.ga-career-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  margin-top: auto;
+  padding-top: 35px;
+  color: #62616a;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  transition: color 0.25s ease;
+}
+
+.ga-career-link:hover {
+  color: #579fe0;
+}
+
+.ga-career-link span {
+  font-size: 17px;
+}
+
+/* ================================
+   SALARY CARD
+================================ */
+
+.ga-career-orb {
+  height: 110px;
+}
+
+.ga-career-orb img {
+  display: block;
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  object-position: left center;
+  transition: transform 0.45s ease;
+}
+
+.ga-career-salary-card:hover .ga-career-orb img {
+  transform: rotate(8deg) scale(1.07);
+}
+
+.ga-career-salary-card h3 {
+  margin-bottom: 23px;
+}
+
+.ga-career-salary-note {
+  margin: 24px 0 0;
+  color: #73717a;
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+
+.ga-career-salary-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: auto;
+  padding-top: 30px;
+}
+
+.ga-career-amount {
+  display: block;
+  color: #6aa9e6;
+  font-size: 52px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -1.5px;
+  font-variant-numeric: tabular-nums;
+}
+
+.ga-career-salary-bottom strong {
+  color: #281620;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1100px) {
+  .ga-career-container {
+    width: 91%;
+  }
+
+  .ga-career-grid {
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 18px;
+  }
+
+  .ga-career-grid > article {
+    min-height: 590px;
+  }
+
+  .ga-career-mentor-card {
+    padding: 55px 28px 32px;
+  }
+
+  .ga-career-mentor-card > h3 {
+    font-size: 24px;
+  }
+
+  .ga-career-info-card {
+    padding: 36px 22px 25px;
+  }
+
+  .ga-career-info-card h3 {
+    font-size: 21px;
+  }
+
+  .ga-career-feature {
+    grid-template-columns: 48px 1fr;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 800px) {
+  .ga-career-section {
+    padding: 60px 0;
+  }
+
+  .ga-career-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ga-career-grid > article {
+    min-height: 570px;
+  }
+
+  .ga-career-mentor-card {
+    grid-column: 1 / -1;
+    min-height: auto !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .ga-career-section {
+    padding: 48px 0;
+  }
+
+  .ga-career-container {
+    width: 90%;
+  }
+
+  .ga-career-heading {
+    margin-bottom: 28px;
+  }
+
+  .ga-career-heading h2 {
+    font-size: 29px;
+    line-height: 1.2;
+  }
+
+  .ga-career-eyebrow {
+    font-size: 14px;
+  }
+
+  .ga-career-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ga-career-grid > article {
+    min-height: auto;
+  }
+
+  .ga-career-mentor-card {
+    padding: 42px 25px 28px;
+  }
+
+  .ga-career-mentor-card > h3 {
+    font-size: 23px;
+  }
+
+  .ga-career-feature {
+    grid-template-columns: 48px 1fr;
+    gap: 14px;
+  }
+
+  .ga-career-feature h4 {
+    font-size: 18px;
+  }
+
+  .ga-career-feature p {
+    font-size: 14px;
+  }
+
+  .ga-career-info-card {
+    padding: 32px 27px;
+    min-height: 490px !important;
+  }
+
+  .ga-career-info-card h3 {
+    font-size: 22px;
+  }
+
+  .ga-career-amount {
+    font-size: 46px;
+  }
+}

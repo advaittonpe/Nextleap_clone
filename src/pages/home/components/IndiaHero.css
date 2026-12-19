@@ -1,0 +1,555 @@
+
+/* ========================================
+   INDIA HERO SECTION
+======================================== */
+
+.india-hero {
+  position: relative;
+  width: 100%;
+  min-height: 820px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 108px 5% 120px;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 110%,
+      rgba(255, 255, 255, 0.95) 0%,
+      rgba(173, 211, 255, 0.7) 28%,
+      transparent 65%
+    ),
+    linear-gradient(
+      180deg,
+      #f8f9fd 0%,
+      #eaf3ff 48%,
+      #a9d3ff 100%
+    );
+}
+
+/* Glowing curved arc */
+
+.india-hero::before {
+  content: "";
+  position: absolute;
+  width: 115%;
+  height: 430px;
+  left: -7.5%;
+  bottom: -285px;
+
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+
+  box-shadow:
+    0 -5px 20px rgba(255, 255, 255, 0.45),
+    0 -15px 50px rgba(255, 255, 255, 0.2);
+
+  pointer-events: none;
+}
+
+/* Main content */
+
+.india-hero-content {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 1620px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+/* Brand label */
+
+.india-hero-brand {
+  position: relative;
+
+  display: inline-block;
+  padding: 10px 24px;
+  margin-bottom: 20px;
+
+  border: 1px solid #65a3db;
+
+  color: #5797d4;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.india-hero-brand::before {
+  content: "";
+  position: absolute;
+
+  left: -1px;
+  top: -17px;
+
+  height: 17px;
+  border-left: 1px solid #65a3db;
+}
+
+/* Main heading */
+
+.india-hero-title {
+  width: 100%;
+
+  margin: 0 0 4px;
+
+  color: #050505;
+
+  font-size: clamp(42px, 5.4vw, 96px);
+  line-height: 1.12;
+  font-weight: 500;
+  letter-spacing: -2px;
+}
+
+/* Gradient banner */
+
+.india-hero-banner {
+  width: 100%;
+  min-height: 225px;
+
+  padding: 0 20px;
+  box-sizing: border-box;
+
+  border-radius: 9px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    repeating-linear-gradient(
+      125deg,
+      transparent 0px,
+      rgba(255, 255, 255, 0.08) 5px,
+      transparent 12px,
+      transparent 35px
+    ),
+    linear-gradient(
+      110deg,
+      #35256e 0%,
+      #304b91 35%,
+      #168cc8 72%,
+      #35b3d5 100%
+    );
+
+  color: #ffffff;
+
+  font-size: clamp(42px, 5.1vw, 90px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -1.5px;
+}
+
+/* Description */
+
+.india-hero-description {
+  max-width: 1300px;
+
+  margin: 39px auto 37px;
+
+  color: #647080;
+
+  font-size: clamp(16px, 1.45vw, 25px);
+  line-height: 1.75;
+  font-weight: 400;
+}
+
+/* CTA buttons */
+
+.india-hero-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.india-hero-btn {
+  min-width: 255px;
+  min-height: 63px;
+
+  padding: 0 28px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  box-sizing: border-box;
+  border-radius: 11px;
+
+  text-decoration: none;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+.india-hero-btn span {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.india-hero-btn-light {
+  background: #ffffff;
+  color: #171717;
+}
+
+.india-hero-btn-light:hover {
+  background: #edf5ff;
+  transform: translateY(-3px);
+}
+
+.india-hero-btn-primary {
+  background: #5799dc;
+  color: #ffffff;
+}
+
+.india-hero-btn-primary:hover {
+  background: #347fc9;
+  transform: translateY(-3px);
+}
+
+
+/* ========================================
+   COMPANY LOGO SLIDER
+======================================== */
+
+.india-partner-slider {
+  position: absolute;
+  z-index: 2;
+
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: 105px;
+
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.97);
+
+  display: flex;
+  align-items: center;
+}
+
+.india-partner-track {
+  display: flex;
+  width: max-content;
+
+  animation: indiaLogoSlide 25s linear infinite;
+}
+
+.india-partner-track:hover {
+  animation-play-state: paused;
+}
+
+.india-partner-group {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  gap: 130px;
+  padding: 0 65px;
+
+  min-width: 100vw;
+  box-sizing: border-box;
+}
+
+.india-company {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+/* Microsoft logo */
+
+.microsoft-logo {
+  color: #737373;
+  font-size: 30px;
+  gap: 9px;
+}
+
+.microsoft-symbol {
+  display: grid;
+
+  grid-template-columns: 16px 16px;
+  grid-template-rows: 16px 16px;
+
+  gap: 3px;
+}
+
+.microsoft-symbol i:nth-child(1) {
+  background: #f25022;
+}
+
+.microsoft-symbol i:nth-child(2) {
+  background: #7fba00;
+}
+
+.microsoft-symbol i:nth-child(3) {
+  background: #00a4ef;
+}
+
+.microsoft-symbol i:nth-child(4) {
+  background: #ffb900;
+}
+
+/* UKRLP */
+
+.ukrlp-logo {
+  color: #ffffff;
+  text-shadow: 0 1px 3px #789;
+
+  font-size: 21px;
+  gap: 10px;
+}
+
+.ukrlp-flag {
+  font-size: 40px;
+}
+
+/* NVIDIA */
+
+.nvidia-logo {
+  color: #080808;
+  font-size: 34px;
+  gap: 8px;
+}
+
+.nvidia-symbol {
+  color: #76b900;
+  font-size: 48px;
+}
+
+/* ICO */
+
+.ico-logo {
+  color: #858585;
+
+  flex-direction: column;
+  line-height: 0.9;
+}
+
+.ico-logo strong {
+  font-size: 46px;
+}
+
+.ico-logo small {
+  font-size: 7px;
+  font-weight: 400;
+}
+
+/* Continuous animation */
+
+@keyframes indiaLogoSlide {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+/* ========================================
+   MICROSOFT PARTNER BADGE
+======================================== */
+
+.india-hero-partner {
+  position: absolute;
+
+  bottom: 32px;
+  left: 27px;
+
+  z-index: 3;
+
+  width: 95px;
+  min-height: 115px;
+
+  padding: 7px 5px;
+  box-sizing: border-box;
+
+  background: #ffffff;
+
+  border: 3px solid #65519a;
+  border-radius: 3px 3px 30px 30px;
+
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+
+  color: #292929;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+.india-partner-small {
+  font-size: 6px;
+  font-weight: 700;
+}
+
+.india-hero-partner strong {
+  margin-top: 4px;
+
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.india-partner-globe {
+  margin: 3px 0;
+
+  font-size: 27px;
+  color: #65519a;
+}
+
+.india-partner-microsoft {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.india-partner-microsoft i {
+  width: 10px;
+  height: 10px;
+
+  background: conic-gradient(
+    #f25022 0deg 90deg,
+    #7fba00 90deg 180deg,
+    #00a4ef 180deg 270deg,
+    #ffb900 270deg
+  );
+}
+
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+  .india-hero {
+    min-height: 650px;
+    padding: 85px 18px 100px;
+  }
+
+  .india-hero-brand {
+    font-size: 21px;
+    padding: 9px 17px;
+    margin-bottom: 25px;
+  }
+
+  .india-hero-title {
+    font-size: clamp(35px, 8vw, 55px);
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+  }
+
+  .india-hero-banner {
+    min-height: 145px;
+
+    font-size: clamp(31px, 7vw, 50px);
+    line-height: 1.3;
+    padding: 12px;
+  }
+
+  .india-hero-description {
+    margin: 28px auto;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .india-hero-buttons {
+    width: 100%;
+    gap: 12px;
+  }
+
+  .india-hero-btn {
+    width: 100%;
+    min-width: 0;
+    min-height: 56px;
+    font-size: 16px;
+  }
+
+  .india-partner-slider {
+    height: 80px;
+  }
+
+  .india-partner-group {
+    gap: 65px;
+    padding: 0 35px;
+  }
+
+  .microsoft-logo {
+    font-size: 22px;
+  }
+
+  .nvidia-logo {
+    font-size: 26px;
+  }
+
+  .nvidia-symbol {
+    font-size: 34px;
+  }
+
+  .ico-logo strong {
+    font-size: 35px;
+  }
+
+  .ukrlp-flag {
+    font-size: 30px;
+  }
+
+  .india-hero-partner {
+    width: 75px;
+    min-height: 95px;
+    left: 12px;
+    bottom: 12px;
+  }
+}
+
+
+/* ========================================
+   SMALL MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 420px) {
+  .india-hero {
+    min-height: 620px;
+    padding-top: 75px;
+  }
+
+  .india-hero-title {
+    font-size: 35px;
+  }
+
+  .india-hero-banner {
+    min-height: 125px;
+    font-size: 30px;
+  }
+
+  .india-hero-description {
+    font-size: 14px;
+  }
+}

@@ -614,3 +614,606 @@
     scroll-behavior: auto !important;
   }
 }
+
+
+/* =========================================
+   SKILL PROGRAMMES - NESTED DROPDOWN
+========================================= */
+
+.skill-navigation-item {
+  position: relative;
+}
+
+/* First-level dropdown */
+
+.skill-navigation-dropdown {
+  width: 375px;
+  min-width: 375px;
+  left: -15px;
+  top: calc(100% + 8px);
+  padding: 25px 24px;
+  border-radius: 0 0 10px 10px;
+  overflow: visible;
+}
+
+.skill-dropdown {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.skill-dropdown-heading {
+  margin: 0 0 12px;
+  padding: 5px 0;
+  color: #5795ce;
+  font-size: 14px;
+  font-weight: 750;
+  letter-spacing: 0.3px;
+}
+
+/* First-level menu items */
+
+.skill-dropdown-item {
+  position: relative;
+  width: 100%;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.skill-dropdown-item:last-child {
+  border-bottom: none;
+}
+
+.skill-dropdown-trigger {
+  width: 100%;
+  min-height: 66px;
+  padding: 14px 20px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: #292929;
+  font-family: inherit;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.skill-dropdown-trigger:hover,
+.skill-dropdown-item.submenu-active > .skill-dropdown-trigger {
+  color: #5795ce;
+}
+
+.skill-dropdown-trigger svg {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.skill-dropdown-item.submenu-active
+.skill-dropdown-trigger svg {
+  transform: rotate(90deg);
+}
+
+/* Second-level dropdown */
+
+.skill-submenu {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  width: 310px;
+  min-height: 100%;
+  padding: 12px 0;
+  background: #fff;
+  border: 1px solid #edf0f4;
+  border-radius: 10px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  z-index: 20;
+  animation: dropdown-enter 0.18s ease both;
+}
+
+/* Hover bridge between both menus */
+
+.skill-submenu::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 100%;
+  width: 12px;
+  height: 100%;
+}
+
+.skill-submenu a {
+  display: block;
+  padding: 13px 22px;
+  color: #444;
+  font-size: 15px;
+  line-height: 1.4;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    padding-left 0.2s ease;
+}
+
+.skill-submenu a:hover {
+  background: #f2f6fc;
+  color: #5795ce;
+  padding-left: 27px;
+}
+
+/* Keyboard accessibility */
+
+.skill-dropdown-trigger:focus-visible,
+.skill-submenu a:focus-visible {
+  outline: 2px solid #5795ce;
+  outline-offset: -2px;
+}
+
+/* =========================================
+   TABLET AND MOBILE
+========================================= */
+
+@media (max-width: 1050px) {
+  .skill-navigation-dropdown {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    margin: 5px 0 10px;
+    padding: 15px 12px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: none;
+    background: #f8fafc;
+  }
+
+  .skill-dropdown-heading {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+
+  .skill-dropdown-trigger {
+    min-height: 50px;
+    padding: 12px 10px;
+    font-size: 16px;
+  }
+
+  .skill-submenu {
+    position: static;
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 5px 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: #eef3f9;
+    animation: none;
+  }
+
+  .skill-submenu::before {
+    display: none;
+  }
+
+  .skill-submenu a {
+    padding: 12px 25px;
+    font-size: 14px;
+  }
+
+  .skill-submenu a:hover {
+    padding-left: 30px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-dropdown-trigger,
+  .skill-dropdown-trigger svg,
+  .skill-submenu a {
+    transition: none;
+  }
+
+  .skill-submenu {
+    animation: none;
+  }
+}
+
+/* =========================================
+   HEADER POLISH - FINAL REFINEMENTS
+========================================= */
+
+/* Keep dropdown connected to navigation trigger */
+
+.skill-navigation-dropdown {
+  top: 100%;
+  padding-top: 25px;
+  z-index: 1005;
+}
+
+/* Invisible hover bridge */
+
+.skill-navigation-dropdown::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -9px;
+  height: 10px;
+}
+
+/* Refined dropdown heading */
+
+.skill-dropdown-heading {
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: 0.45px;
+  margin-bottom: 10px;
+}
+
+/* Refined first-level items */
+
+.skill-dropdown-item {
+  border-bottom: 1px solid #e9edf2;
+}
+
+.skill-dropdown-trigger {
+  min-height: 67px;
+  padding: 15px 19px;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.25px;
+  border-radius: 5px;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.skill-dropdown-trigger:hover,
+.skill-dropdown-item.submenu-active > .skill-dropdown-trigger {
+  color: #397fc4;
+  background: #f5f9fe;
+}
+
+/* Refined arrow */
+
+.skill-dropdown-trigger svg {
+  width: 18px;
+  height: 18px;
+  color: #555f6c;
+}
+
+/* Refined second-level panel */
+
+.skill-submenu {
+  min-width: 310px;
+  max-height: 75vh;
+  overflow-y: auto;
+  border: 1px solid #edf1f5;
+  border-radius: 9px;
+  box-shadow:
+    0 12px 30px rgba(20, 45, 75, 0.10),
+    0 3px 8px rgba(20, 45, 75, 0.04);
+  transform-origin: top left;
+}
+
+/* Refined course links */
+
+.skill-submenu a {
+  padding: 13px 22px;
+  font-size: 15px;
+  font-weight: 450;
+  color: #444c58;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    padding-left 0.2s ease;
+}
+
+.skill-submenu a:hover {
+  color: #327cc4;
+  background: #f3f8fe;
+  padding-left: 27px;
+}
+
+/* Keyboard and focus support */
+
+.skill-navigation-item:focus-within
+.skill-navigation-dropdown {
+  visibility: visible;
+}
+
+.skill-dropdown-item:focus-within > .skill-submenu {
+  display: flex;
+}
+
+/* Mobile refinements */
+
+@media (max-width: 1050px) {
+  .skill-navigation-dropdown {
+    top: auto;
+    padding: 15px 12px;
+  }
+
+  .skill-navigation-dropdown::before {
+    display: none;
+  }
+
+  .skill-dropdown-trigger {
+    min-height: 52px;
+    font-size: 16px;
+  }
+
+  .skill-submenu {
+    max-height: none;
+    overflow: visible;
+    border-radius: 6px;
+  }
+}
+
+/* Compact dropdown sizing */
+
+.skill-navigation-dropdown {
+  width: 355px;
+  min-width: 355px;
+  padding: 20px 20px;
+}
+
+.skill-dropdown-heading {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.skill-dropdown-trigger {
+  min-height: 59px;
+  padding: 12px 15px;
+  font-size: 18px;
+}
+
+.skill-submenu {
+  width: 290px;
+  min-width: 290px;
+  padding: 9px 0;
+}
+
+.skill-submenu a {
+  padding: 11px 19px;
+  font-size: 14px;
+}
+
+.skill-submenu a:hover {
+  padding-left: 24px;
+}
+/* WHY NEXTLEAP DROPDOWN - REFINED */
+
+.why-nextleap-dropdown {
+  width: 300px;
+  min-width: 300px;
+  padding: 16px 18px;
+  border-radius: 9px;
+}
+
+.why-nextleap-dropdown .dropdown-group {
+  gap: 2px;
+}
+
+.why-nextleap-dropdown .dropdown-group h4 {
+  display: none;
+}
+
+.why-nextleap-dropdown .dropdown-group a {
+  padding: 12px 10px;
+  font-size: 18px;
+  font-weight: 450;
+  line-height: 1.35;
+  color: #333b46;
+  border-radius: 5px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.why-nextleap-dropdown .dropdown-group a:hover {
+  background: #f5f8fc;
+  color: #397fc4;
+  padding-left: 13px;
+}
+
+@media (max-width: 1050px) {
+  .why-nextleap-dropdown {
+    width: 100%;
+    min-width: 0;
+    padding: 10px;
+  }
+
+  .why-nextleap-dropdown .dropdown-group a {
+    padding: 11px 12px;
+    font-size: 16px;
+  }
+}
+
+
+
+
+/* COMPACT DESKTOP HEADER */
+
+@media (min-width: 1051px) {
+  .utility-bar {
+    height: 55px;
+  }
+
+  .linkedin-button {
+    height: 37px;
+    padding: 0 19px;
+  }
+
+  .strategy-button {
+    height: 38px;
+    padding: 0 17px;
+  }
+
+  .verify-link,
+  .linkedin-button,
+  .strategy-button,
+  .utility-action {
+    font-size: 14px;
+  }
+
+  .utility-left {
+    gap: 25px;
+  }
+
+  .utility-right {
+    gap: 23px;
+  }
+
+  .main-navigation {
+    height: 73px;
+  }
+
+  .navigation-container {
+    gap: 22px;
+  }
+
+  .logo-text {
+    font-size: 31px;
+  }
+
+  .navigation-menu {
+    gap: 17px;
+  }
+
+  .navigation-trigger,
+  .navigation-simple-link {
+    font-size: 14px;
+  }
+
+  .navigation-enrol-button {
+    min-width: 195px;
+    height: 55px;
+    padding: 0 22px;
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   DROPDOWN HOVER FIX
+========================================= */
+
+/* Remove the gap between navigation and dropdown */
+@media (min-width: 1051px) {
+  .navigation-item {
+    position: relative;
+  }
+
+  .navigation-dropdown {
+    top: 100%;
+    margin-top: 0;
+    z-index: 1100;
+  }
+
+  /* Invisible bridge to keep hover connected */
+  .navigation-item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: 12px;
+    pointer-events: auto;
+  }
+
+  /* Keep the skill dropdown's existing layout */
+  .skill-navigation-dropdown {
+    top: 100%;
+  }
+
+  /* Smooth submenu movement */
+  .skill-submenu {
+    margin-left: 0;
+  }
+
+  .skill-submenu::before {
+    width: 16px;
+  }
+
+  .navigation-dropdown,
+  .skill-submenu {
+    pointer-events: auto;
+  }
+}
+
+
+/* =========================================
+   INDIA HEADER - LANGUAGE COURSES
+========================================= */
+
+.india-language-dropdown {
+  width: 290px;
+  min-width: 290px;
+  padding: 18px 20px;
+  border-radius: 0 0 8px 8px;
+}
+
+.india-language-dropdown .dropdown-group {
+  gap: 2px;
+}
+
+.india-language-dropdown .dropdown-group h4 {
+  display: none;
+}
+
+.india-language-dropdown .dropdown-group a {
+  display: block;
+  padding: 13px 18px;
+  color: #292929;
+  font-size: 20px;
+  font-weight: 450;
+  line-height: 1.4;
+  border-radius: 5px;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    padding-left 0.2s ease;
+}
+
+.india-language-dropdown .dropdown-group a:hover {
+  color: #5795ce;
+  background: #f5f8fc;
+  padding-left: 23px;
+}
+
+.india-classes-link {
+  white-space: nowrap;
+}
+
+/* Mobile language dropdown */
+
+@media (max-width: 1050px) {
+  .india-language-dropdown {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    margin: 5px 0 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    box-shadow: none;
+    background: #f8fafc;
+  }
+
+  .india-language-dropdown .dropdown-group a {
+    padding: 12px;
+    font-size: 16px;
+  }
+
+  .india-classes-link {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0f4;
+  }
+}

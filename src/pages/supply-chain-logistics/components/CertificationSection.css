@@ -1,0 +1,264 @@
+
+.sc-certification {
+  width: 100%;
+  padding: 70px 0 85px;
+  background: #ffffff;
+}
+
+.sc-certification-container {
+  width: calc(100% - 100px);
+  max-width: 1335px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.75fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+/* LEFT SIDE */
+
+.sc-certification-left {
+  min-width: 0;
+}
+
+.sc-certification-heading {
+  margin-bottom: 50px;
+}
+
+.sc-certification-label {
+  display: inline-block;
+  padding: 8px 15px;
+  border: 1px solid #d9e4ee;
+  border-radius: 6px;
+  color: #66a6e3;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  margin-bottom: 15px;
+}
+
+.sc-certification-heading h2 {
+  color: #28121f;
+  font-size: clamp(32px, 3vw, 43px);
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.8px;
+  margin: 0 0 26px;
+}
+
+.sc-certification-heading p {
+  max-width: 800px;
+  color: #69717b;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* IMAGE + ACCORDION */
+
+.sc-certification-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.sc-certification-robot {
+  width: 100%;
+  height: 410px;
+  overflow: hidden;
+  border-radius: 11px;
+  background: #101010;
+}
+
+.sc-certification-robot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ACCORDION */
+
+.sc-certification-accordion {
+  width: 100%;
+  border: 1px solid #dedede;
+  border-radius: 11px;
+  overflow: hidden;
+}
+
+.sc-certification-item {
+  border-bottom: 1px solid #dedede;
+}
+
+.sc-certification-item:last-child {
+  border-bottom: none;
+}
+
+.sc-certification-trigger {
+  width: 100%;
+  min-height: 58px;
+  padding: 16px 19px;
+  border: none;
+  background: #ffffff;
+  color: #202027;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.sc-certification-item.active .sc-certification-trigger {
+  background: linear-gradient(105deg, #589cde, #82c4f5);
+  color: #ffffff;
+}
+
+.sc-certification-arrow {
+  font-size: 23px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.sc-certification-description {
+  padding: 25px 19px;
+  color: #69717b;
+  font-size: 16px;
+  line-height: 1.75;
+  background: #ffffff;
+}
+
+/* RIGHT SIDE */
+
+.sc-certification-right {
+  min-width: 0;
+}
+
+.sc-certification-certificate {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 11px;
+  margin-bottom: 27px;
+}
+
+.sc-certification-certificate img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.sc-certification-right h3 {
+  margin: 0 0 27px;
+  color: #28121f;
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 650;
+}
+
+/* PLATFORM ICONS */
+
+.sc-certification-platforms {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.sc-certification-platform {
+  width: 110px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0fc;
+  border-radius: 11px;
+  padding: 20px;
+}
+
+.sc-certification-platform img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .sc-certification-container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .sc-certification-right {
+    max-width: 600px;
+  }
+
+  .sc-certification-content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .sc-certification {
+    padding: 45px 0 60px;
+  }
+
+  .sc-certification-container {
+    width: calc(100% - 36px);
+  }
+
+  .sc-certification-heading {
+    margin-bottom: 30px;
+  }
+
+  .sc-certification-label {
+    font-size: 15px;
+  }
+
+  .sc-certification-heading h2 {
+    font-size: 30px;
+  }
+
+  .sc-certification-heading h2 br {
+    display: none;
+  }
+
+  .sc-certification-heading p {
+    font-size: 14px;
+  }
+
+  .sc-certification-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .sc-certification-robot {
+    height: 350px;
+  }
+
+  .sc-certification-right {
+    width: 100%;
+  }
+
+  .sc-certification-certificate {
+    height: 240px;
+  }
+
+  .sc-certification-right h3 {
+    font-size: 21px;
+  }
+
+  .sc-certification-platform {
+    width: 85px;
+    height: 85px;
+    padding: 16px;
+  }
+}

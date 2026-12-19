@@ -1,0 +1,543 @@
+
+/* =========================================
+   CURRICULUM SECTION
+========================================= */
+
+.ga-curriculum-section {
+  width: 100%;
+  padding: 70px 2.2% 90px;
+  background: #ffffff;
+  color: #172b4d;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ga-curriculum-heading {
+  max-width: 760px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.ga-curriculum-label {
+  display: inline-block;
+  padding: 9px 17px;
+  border: 1px solid #dce8f5;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #ffffff, #f7faff);
+  color: #579bdc;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.35px;
+}
+
+.ga-curriculum-heading h2 {
+  margin: 17px 0 22px;
+  color: #24131b;
+  font-size: clamp(32px, 3vw, 43px);
+  line-height: 1.2;
+  font-weight: 650;
+  letter-spacing: -1.3px;
+}
+
+.ga-curriculum-heading p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #687386;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.ga-curriculum-layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  align-items: start;
+  gap: 30px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   LEFT SIDEBAR
+========================================= */
+
+.ga-curriculum-sidebar {
+  position: sticky;
+  top: 105px;
+  max-height: calc(100vh - 125px);
+  display: flex;
+  flex-direction: column;
+  padding: 13px;
+  background: linear-gradient(145deg, #f7fafc, #f0f5f9);
+  border: 1px solid #e3eaf1;
+  border-radius: 15px;
+  box-shadow:
+    0 5px 20px rgba(20, 41, 78, 0.045),
+    0 1px 3px rgba(20, 41, 78, 0.025);
+}
+
+.ga-curriculum-nav {
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: #b8c7d8 transparent;
+}
+
+.ga-curriculum-nav::-webkit-scrollbar {
+  width: 5px;
+}
+
+.ga-curriculum-nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ga-curriculum-nav::-webkit-scrollbar-thumb {
+  background: #b8c7d8;
+  border-radius: 10px;
+}
+
+.ga-curriculum-nav-item {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 13px 11px;
+  margin-bottom: 5px;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.ga-curriculum-nav-item:hover {
+  background: #ffffff;
+  border-color: #e8edf3;
+  transform: translateX(2px);
+}
+
+.ga-curriculum-nav-item.active {
+  background: #ffffff;
+  border: 1px solid #e5edf6;
+  border-left: 3px solid #3284d8;
+  box-shadow:
+    0 4px 13px rgba(21, 44, 77, 0.075),
+    0 1px 3px rgba(21, 44, 77, 0.025);
+}
+
+.ga-curriculum-nav-number {
+  flex-shrink: 0;
+  width: 31px;
+  height: 31px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #dfe7ef;
+  color: #263b59;
+  font-size: 13px;
+  font-weight: 750;
+  transition: all 0.25s ease;
+}
+
+.ga-curriculum-nav-item.active .ga-curriculum-nav-number {
+  color: #ffffff;
+  background: #14294e;
+  border-color: #14294e;
+  box-shadow: 0 3px 7px rgba(20, 41, 78, 0.18);
+}
+
+.ga-curriculum-nav-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ga-curriculum-nav-text strong {
+  color: #172b4d;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.ga-curriculum-nav-text small {
+  color: #778397;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* Download button */
+
+.ga-curriculum-download {
+  flex-shrink: 0;
+  width: 100%;
+  margin-top: 10px;
+  padding: 15px 10px;
+  background: linear-gradient(115deg, #14294e, #1c3a67);
+  border: 1px solid #1b3b68;
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(20, 41, 78, 0.12);
+  transition:
+    background 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.ga-curriculum-download:hover {
+  background: linear-gradient(115deg, #203e6a, #2c568b);
+  box-shadow: 0 6px 15px rgba(20, 41, 78, 0.2);
+  transform: translateY(-2px);
+}
+
+.ga-curriculum-download span {
+  margin-left: 5px;
+  font-size: 18px;
+}
+
+/* =========================================
+   MODULE CONTENT
+========================================= */
+
+.ga-curriculum-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+.ga-curriculum-module {
+  position: relative;
+  scroll-margin-top: 105px;
+  padding: 31px;
+  background: #ffffff;
+  border: 1px solid #e5e9ee;
+  border-radius: 17px;
+  box-shadow:
+    0 4px 18px rgba(20, 41, 78, 0.035),
+    0 1px 3px rgba(20, 41, 78, 0.025);
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.ga-curriculum-module:hover {
+  border-color: #dce5ee;
+  box-shadow:
+    0 8px 25px rgba(20, 41, 78, 0.055),
+    0 2px 5px rgba(20, 41, 78, 0.025);
+}
+
+/* Module heading */
+
+.ga-curriculum-module-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e8ecf0;
+}
+
+.ga-curriculum-module-meta {
+  display: block;
+  margin-bottom: 9px;
+  color: #2878ca;
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: 0.15px;
+}
+
+.ga-curriculum-module-header h3 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 25px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+}
+
+.ga-curriculum-tag {
+  flex-shrink: 0;
+  padding: 10px 17px;
+  background: linear-gradient(135deg, #14294e, #203e68);
+  border: 1px solid #203e68;
+  border-radius: 30px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 650;
+  box-shadow: 0 3px 8px rgba(20, 41, 78, 0.1);
+}
+
+/* =========================================
+   WEEK CONTENT
+========================================= */
+
+.ga-curriculum-week {
+  padding-bottom: 19px;
+  margin-bottom: 19px;
+  border-bottom: 1px dashed #e3e8ee;
+}
+
+.ga-curriculum-week:last-child {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.ga-curriculum-week-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 14px;
+}
+
+.ga-curriculum-week-number {
+  flex-shrink: 0;
+  padding: 8px 14px;
+  border: 1px solid #e0eafa;
+  border-radius: 7px;
+  background: linear-gradient(135deg, #eef5ff, #e7f0fc);
+  color: #2877c9;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.ga-curriculum-week-heading h4 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+/* =========================================
+   TOPIC CARDS
+========================================= */
+
+.ga-curriculum-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.ga-curriculum-topic {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 14px 16px;
+  background: #f4f7fa;
+  border: 1px solid #f0f3f6;
+  border-radius: 11px;
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.ga-curriculum-topic:hover {
+  background: #eef4fa;
+  border-color: #e4edf6;
+  transform: translateX(3px);
+}
+
+.ga-curriculum-topic-dot {
+  flex-shrink: 0;
+  width: 13px;
+  height: 13px;
+  margin-top: 5px;
+  border: 2px solid #3181ce;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(49, 129, 206, 0.07);
+}
+
+.ga-curriculum-topic h5 {
+  margin: 0 0 4px;
+  color: #172b4d;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.ga-curriculum-topic p {
+  margin: 0;
+  color: #697587;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   WEEK OUTCOME
+========================================= */
+
+.ga-curriculum-outcome {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: 13px;
+  padding: 15px 17px;
+  background: linear-gradient(110deg, #122747, #172f56);
+  border: 1px solid #1b345b;
+  border-radius: 10px;
+  color: #ffffff;
+  box-shadow: 0 3px 9px rgba(20, 41, 78, 0.08);
+}
+
+.ga-curriculum-outcome-icon {
+  flex-shrink: 0;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.ga-curriculum-outcome p {
+  margin: 0;
+  color: #f4f7fc;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.ga-curriculum-outcome strong {
+  color: #ffffff;
+  font-weight: 750;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+  .ga-curriculum-section {
+    padding: 55px 3% 70px;
+  }
+
+  .ga-curriculum-layout {
+    grid-template-columns: 245px minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .ga-curriculum-module {
+    padding: 24px 21px;
+  }
+
+  .ga-curriculum-module-header h3 {
+    font-size: 22px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .ga-curriculum-section {
+    padding: 45px 16px 60px;
+  }
+
+  .ga-curriculum-heading {
+    margin-bottom: 30px;
+  }
+
+  .ga-curriculum-heading h2 {
+    font-size: 29px;
+  }
+
+  .ga-curriculum-heading p {
+    font-size: 14px;
+  }
+
+  .ga-curriculum-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .ga-curriculum-sidebar {
+    position: relative;
+    top: auto;
+    width: 100%;
+    max-height: 310px;
+  }
+
+  .ga-curriculum-nav-item {
+    padding: 10px;
+  }
+
+  .ga-curriculum-content {
+    width: 100%;
+    gap: 18px;
+  }
+
+  .ga-curriculum-module {
+    padding: 21px 16px;
+    scroll-margin-top: 20px;
+  }
+
+  .ga-curriculum-module-header h3 {
+    font-size: 20px;
+  }
+
+  .ga-curriculum-tag {
+    padding: 8px 11px;
+    font-size: 11px;
+  }
+
+  .ga-curriculum-week-heading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .ga-curriculum-week-heading h4 {
+    font-size: 16px;
+  }
+
+  .ga-curriculum-topic {
+    padding: 12px;
+  }
+
+  .ga-curriculum-topic h5 {
+    font-size: 14px;
+  }
+
+  .ga-curriculum-topic p {
+    font-size: 13px;
+  }
+
+  .ga-curriculum-outcome {
+    padding: 13px;
+  }
+
+  .ga-curriculum-outcome p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 420px) {
+  .ga-curriculum-module-header {
+    flex-direction: column;
+  }
+
+  .ga-curriculum-tag {
+    align-self: flex-start;
+  }
+}

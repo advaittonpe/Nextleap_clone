@@ -1,0 +1,424 @@
+
+/* =========================================
+   GENERATIVE AI - JOB READY SECTION
+========================================= */
+
+.genai-job-ready-section {
+  position: relative;
+  width: 100%;
+  padding: 75px 0 90px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.genai-job-ready-container {
+  width: 82%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: 85px;
+  align-items: start;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.genai-job-ready-left {
+  width: 100%;
+  padding-top: 2px;
+}
+
+.genai-job-ready-intro {
+  max-width: 690px;
+  margin: 0 0 27px;
+  color: #211923;
+  font-size: 19px;
+  line-height: 1.65;
+  font-weight: 650;
+  letter-spacing: -0.25px;
+}
+
+.genai-job-ready-description {
+  max-width: 700px;
+  margin: 0 0 32px;
+  color: #62636d;
+  font-size: 16px;
+  line-height: 1.78;
+  font-weight: 400;
+  letter-spacing: 0.05px;
+}
+
+/* =========================================
+   FEATURES
+========================================= */
+
+.genai-job-ready-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 25px;
+  row-gap: 19px;
+  margin: 0 0 39px;
+}
+
+.genai-job-ready-feature {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #302632;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.genai-job-ready-feature:hover {
+  color: #559ce0;
+}
+
+.genai-job-ready-bullet {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 2px;
+  background: #7771e9;
+  transform: rotate(-25deg);
+  box-shadow: 0 0 0 4px rgba(119, 113, 233, 0.08);
+}
+
+/* =========================================
+   DOWNLOAD CURRICULUM BUTTON
+========================================= */
+
+.genai-job-ready-button {
+  min-width: 255px;
+  min-height: 52px;
+  padding: 14px 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border-radius: 8px;
+  background: linear-gradient(110deg, #559ce0, #4b94dc);
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 5px 13px rgba(71, 145, 215, 0.13);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.genai-job-ready-button:hover {
+  background: linear-gradient(110deg, #438bd2, #357fc8);
+  transform: translateY(-3px);
+  box-shadow: 0 9px 20px rgba(71, 145, 215, 0.24);
+}
+
+.genai-job-ready-button span {
+  font-size: 20px;
+  transition: transform 0.25s ease;
+}
+
+.genai-job-ready-button:hover span {
+  transform: translateX(4px);
+}
+
+/* =========================================
+   RIGHT CONTENT
+========================================= */
+
+.genai-job-ready-right {
+  width: 100%;
+}
+
+.genai-job-ready-right > h2 {
+  max-width: 590px;
+  margin: -5px 0 34px;
+  color: #291923;
+  font-size: 42px;
+  line-height: 1.19;
+  letter-spacing: -1px;
+  font-weight: 500;
+}
+
+/* =========================================
+   LEARNING CARDS
+========================================= */
+
+.genai-job-ready-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.genai-job-ready-card {
+  position: relative;
+  min-width: 0;
+  min-height: 400px;
+  padding: 27px 29px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.genai-job-ready-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 16px 35px rgba(35, 48, 70, 0.11);
+  border-color: rgba(255, 255, 255, 0.95);
+}
+
+.genai-job-ready-card-blue {
+  background: linear-gradient(
+    145deg,
+    #dff3f8 0%,
+    #d5edf5 100%
+  );
+}
+
+.genai-job-ready-card-peach {
+  background: linear-gradient(
+    145deg,
+    #fff0df 0%,
+    #ffead5 100%
+  );
+}
+
+/* =========================================
+   CARD IMAGE
+========================================= */
+
+.genai-job-ready-card-image {
+  width: 68px;
+  height: 68px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  transition: transform 0.35s ease;
+}
+
+.genai-job-ready-card:hover .genai-job-ready-card-image {
+  transform: translateY(-3px) scale(1.05);
+}
+
+.genai-job-ready-card-image img {
+  display: block;
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+}
+
+/* =========================================
+   CARD TEXT
+========================================= */
+
+.genai-job-ready-card h3 {
+  margin: 0 0 16px;
+  color: #291923;
+  font-size: 23px;
+  line-height: 1.23;
+  font-weight: 600;
+  letter-spacing: -0.45px;
+}
+
+.genai-job-ready-card p {
+  margin: 0;
+  color: #342b35;
+  font-size: 15.5px;
+  line-height: 1.78;
+  font-weight: 400;
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1400px) {
+  .genai-job-ready-container {
+    width: 86%;
+    gap: 65px;
+  }
+
+  .genai-job-ready-right > h2 {
+    font-size: 39px;
+  }
+
+  .genai-job-ready-card {
+    padding: 25px 24px 28px;
+  }
+
+  .genai-job-ready-card h3 {
+    font-size: 21px;
+  }
+
+  .genai-job-ready-card p {
+    font-size: 14.5px;
+    line-height: 1.75;
+  }
+}
+
+/* =========================================
+   TABLET / SMALL LAPTOP
+========================================= */
+
+@media (max-width: 1100px) {
+  .genai-job-ready-container {
+    width: 88%;
+    grid-template-columns: 1fr 0.95fr;
+    gap: 40px;
+  }
+
+  .genai-job-ready-intro {
+    font-size: 17px;
+  }
+
+  .genai-job-ready-description {
+    font-size: 15px;
+  }
+
+  .genai-job-ready-right > h2 {
+    font-size: 34px;
+  }
+
+  .genai-job-ready-cards {
+    gap: 12px;
+  }
+
+  .genai-job-ready-card {
+    min-height: 390px;
+    padding: 22px 19px;
+  }
+
+  .genai-job-ready-card h3 {
+    font-size: 19px;
+  }
+
+  .genai-job-ready-card p {
+    font-size: 13.5px;
+  }
+
+  .genai-job-ready-feature {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   TABLET PORTRAIT
+========================================= */
+
+@media (max-width: 850px) {
+  .genai-job-ready-section {
+    padding: 60px 0 70px;
+  }
+
+  .genai-job-ready-container {
+    width: 88%;
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .genai-job-ready-intro,
+  .genai-job-ready-description {
+    max-width: 100%;
+  }
+
+  .genai-job-ready-right > h2 {
+    max-width: 620px;
+    font-size: 36px;
+  }
+
+  .genai-job-ready-card {
+    min-height: 340px;
+    padding: 26px;
+  }
+
+  .genai-job-ready-card h3 {
+    font-size: 21px;
+  }
+
+  .genai-job-ready-card p {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .genai-job-ready-section {
+    padding: 45px 0 55px;
+  }
+
+  .genai-job-ready-container {
+    width: 90%;
+    gap: 42px;
+  }
+
+  .genai-job-ready-intro {
+    font-size: 17px;
+    line-height: 1.55;
+    margin-bottom: 20px;
+  }
+
+  .genai-job-ready-description {
+    font-size: 14px;
+    line-height: 1.75;
+    margin-bottom: 25px;
+  }
+
+  .genai-job-ready-features {
+    grid-template-columns: 1fr;
+    row-gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .genai-job-ready-feature {
+    font-size: 14px;
+  }
+
+  .genai-job-ready-button {
+    width: 100%;
+  }
+
+  .genai-job-ready-right > h2 {
+    font-size: 30px;
+    line-height: 1.25;
+    margin-bottom: 24px;
+  }
+
+  .genai-job-ready-cards {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .genai-job-ready-card {
+    min-height: auto;
+    padding: 26px;
+  }
+
+  .genai-job-ready-card-image {
+    margin-bottom: 19px;
+  }
+
+  .genai-job-ready-card h3 {
+    font-size: 21px;
+    margin-bottom: 13px;
+  }
+
+  .genai-job-ready-card p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+}

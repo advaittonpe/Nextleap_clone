@@ -1,0 +1,458 @@
+
+/* =========================================
+   AGENTIC AI - CURRICULUM SECTION
+========================================= */
+
+.agentic-curriculum {
+  width: 100%;
+  padding: 55px 0 75px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.agentic-curriculum-container {
+  width: 68%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* SECTION LABEL */
+
+.agentic-curriculum-label {
+  width: fit-content;
+  min-height: 41px;
+  padding: 0 16px;
+  margin: 0 auto 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #dce6ef;
+  border-radius: 6px;
+
+  color: #66a6df;
+  background: #fff;
+
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.15px;
+}
+
+/* HEADING */
+
+.agentic-curriculum-heading {
+  max-width: 900px;
+  margin: 0 auto 25px;
+
+  color: #291b25;
+  font-size: clamp(32px, 2.8vw, 44px);
+  font-weight: 550;
+  line-height: 1.16;
+  letter-spacing: -1px;
+  text-align: center;
+}
+
+/* ACCORDION LIST */
+
+.agentic-curriculum-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+/* MODULE */
+
+.agentic-module {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: #fff;
+
+  transition:
+    background 300ms ease,
+    border-color 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.agentic-module:not(.active):hover {
+  background: #f8fbff;
+  border-color: #e6f0fa;
+}
+
+.agentic-module.active {
+  background: linear-gradient(
+    110deg,
+    #579bdf 0%,
+    #6eafe9 52%,
+    #83c3f5 100%
+  );
+
+  border-color: rgba(91, 166, 224, 0.2);
+
+  box-shadow: 0 5px 18px rgba(67, 139, 207, 0.09);
+}
+
+/* MODULE HEADER */
+
+.agentic-module-trigger {
+  width: 100%;
+  min-height: 75px;
+  padding: 15px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+
+  color: #29242a;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.4;
+  text-align: left;
+
+  cursor: pointer;
+  box-sizing: border-box;
+
+  transition: color 250ms ease;
+}
+
+.agentic-module.active .agentic-module-trigger {
+  color: #fff;
+}
+
+.agentic-module-trigger:focus-visible {
+  outline: 3px solid #263f80;
+  outline-offset: -4px;
+}
+
+/* TITLE */
+
+.agentic-module-title {
+  min-width: 0;
+}
+
+.agentic-module-sessions {
+  margin-left: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* PLUS / MINUS */
+
+.agentic-module-icon {
+  width: 35px;
+  height: 35px;
+  min-width: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: linear-gradient(135deg, #58a4e5, #7cbcf0);
+
+  color: #fff;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1;
+
+  box-shadow: 0 2px 6px rgba(37, 105, 166, 0.12);
+
+  transition:
+    transform 350ms cubic-bezier(0.22, 1, 0.36, 1),
+    background 250ms ease,
+    color 250ms ease;
+}
+
+.agentic-module.active .agentic-module-icon {
+  background: #fff;
+  color: #343434;
+  transform: rotate(180deg);
+}
+
+/* =========================================
+   SMOOTH ACCORDION ANIMATION
+========================================= */
+
+.agentic-module-content-wrapper {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+
+  transition:
+    grid-template-rows 450ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 300ms ease;
+}
+
+.agentic-module.active .agentic-module-content-wrapper {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.agentic-module-content-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* CONTENT */
+
+.agentic-module-content {
+  margin: 0 30px;
+  padding: 27px 0 30px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.38);
+}
+
+.agentic-module-content p {
+  margin: 0 0 15px;
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* TOPICS */
+
+.agentic-module-content ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agentic-module-content li {
+  position: relative;
+  margin: 0 0 12px;
+  padding-left: 24px;
+
+  color: #202b43;
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.agentic-module-content li:last-child {
+  margin-bottom: 0;
+}
+
+.agentic-module-content li::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 0;
+
+  width: 9px;
+  height: 9px;
+
+  border-radius: 2px;
+  background: #8874ed;
+  transform: rotate(45deg);
+}
+
+/* DOWNLOAD BUTTON */
+
+.agentic-curriculum-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 37px;
+}
+
+.agentic-curriculum-download {
+  min-width: 285px;
+  min-height: 52px;
+  padding: 0 25px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  border-radius: 9px;
+
+  background: linear-gradient(110deg, #579bdf, #65a9e7);
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow: 0 3px 9px rgba(65, 137, 205, 0.12);
+
+  transition:
+    background 250ms ease,
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.agentic-curriculum-download:hover {
+  background: linear-gradient(110deg, #438bd2, #579bdf);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(65, 137, 205, 0.2);
+}
+
+/* LAPTOP */
+
+@media (max-width: 1200px) {
+  .agentic-curriculum-container {
+    width: 78%;
+  }
+
+  .agentic-curriculum-heading {
+    font-size: 39px;
+  }
+
+  .agentic-module-trigger {
+    padding: 15px 25px;
+    font-size: 17px;
+  }
+
+  .agentic-module-content {
+    margin: 0 25px;
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .agentic-curriculum {
+    padding: 45px 0 60px;
+  }
+
+  .agentic-curriculum-container {
+    width: 88%;
+  }
+
+  .agentic-curriculum-heading {
+    font-size: 34px;
+    line-height: 1.22;
+  }
+
+  .agentic-module-trigger {
+    min-height: 70px;
+    padding: 14px 20px;
+    font-size: 16px;
+  }
+
+  .agentic-module-sessions {
+    font-size: 14px;
+  }
+
+  .agentic-module-content {
+    margin: 0 20px;
+    padding: 22px 0 25px;
+  }
+
+  .agentic-module-content p {
+    font-size: 15px;
+  }
+
+  .agentic-module-content li {
+    font-size: 14px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .agentic-curriculum {
+    padding: 38px 0 50px;
+  }
+
+  .agentic-curriculum-container {
+    width: 91%;
+  }
+
+  .agentic-curriculum-label {
+    min-height: 35px;
+    padding: 0 11px;
+    margin-bottom: 13px;
+    font-size: 14px;
+  }
+
+  .agentic-curriculum-heading {
+    margin-bottom: 22px;
+    font-size: 29px;
+    line-height: 1.22;
+    letter-spacing: -0.5px;
+  }
+
+  .agentic-curriculum-desktop-break {
+    display: none;
+  }
+
+  .agentic-module-trigger {
+    min-height: 65px;
+    padding: 13px 14px;
+    gap: 10px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .agentic-module-sessions {
+    margin-left: 4px;
+    font-size: 12px;
+  }
+
+  .agentic-module-icon {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    font-size: 23px;
+  }
+
+  .agentic-module-content {
+    margin: 0 14px;
+    padding: 19px 0 22px;
+  }
+
+  .agentic-module-content p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .agentic-module-content li {
+    margin-bottom: 11px;
+    padding-left: 19px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .agentic-module-content li::before {
+    width: 7px;
+    height: 7px;
+  }
+
+  .agentic-curriculum-footer {
+    margin-top: 28px;
+  }
+
+  .agentic-curriculum-download {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    font-size: 14px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .agentic-module,
+  .agentic-module-trigger,
+  .agentic-module-icon,
+  .agentic-module-content-wrapper,
+  .agentic-curriculum-download {
+    transition: none;
+  }
+}

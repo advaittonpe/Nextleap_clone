@@ -1,0 +1,279 @@
+
+/* =========================================
+   WHATSAPP STUDENT REVIEWS SECTION
+========================================= */
+
+.whatsapp-reviews-section {
+  width: 100%;
+  padding: 40px 0 65px;
+  background: #ffffff;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.whatsapp-reviews-container {
+  width: 74%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.whatsapp-reviews-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.whatsapp-reviews-heading h2 {
+  margin: 0;
+  color: #202b3b;
+  font-size: clamp(30px, 2.5vw, 42px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+/* =========================================
+   CAROUSEL WRAPPER
+========================================= */
+
+.whatsapp-reviews-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* =========================================
+   HORIZONTAL SCROLL TRACK
+========================================= */
+
+.whatsapp-reviews-track {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  padding: 4px 2px 15px;
+
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.whatsapp-reviews-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* =========================================
+   REVIEW IMAGE CARDS
+========================================= */
+
+.whatsapp-review-card {
+  position: relative;
+
+  flex: 0 0 234px;
+  width: 234px;
+  height: 500px;
+  min-width: 0;
+
+  overflow: hidden;
+
+  border-radius: 12px;
+  background: #f3f3f3;
+
+  scroll-snap-align: start;
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.055);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.whatsapp-review-card:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 7px 18px rgba(0, 0, 0, 0.09);
+}
+
+.whatsapp-review-card img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* =========================================
+   NAVIGATION ARROWS
+========================================= */
+
+.whatsapp-nav {
+  position: absolute;
+  top: 48%;
+  z-index: 5;
+
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(35, 35, 35, 0.58);
+  color: #ffffff;
+
+  font-size: 31px;
+  font-weight: 400;
+  line-height: 1;
+
+  cursor: pointer;
+  transform: translateY(-50%);
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.whatsapp-nav:hover {
+  background: #202b3b;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.whatsapp-nav-left {
+  left: -20px;
+}
+
+.whatsapp-nav-right {
+  right: -20px;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1500px) {
+  .whatsapp-reviews-container {
+    width: 74%;
+    max-width: 1400px;
+  }
+
+  .whatsapp-review-card {
+    flex-basis: 234px;
+    height: 500px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .whatsapp-reviews-container {
+    width: 88%;
+  }
+
+  .whatsapp-reviews-heading h2 {
+    font-size: 34px;
+  }
+
+  .whatsapp-review-card {
+    flex-basis: 220px;
+    width: 220px;
+    height: 470px;
+  }
+
+  .whatsapp-reviews-track {
+    gap: 18px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .whatsapp-reviews-section {
+    padding: 35px 0 50px;
+  }
+
+  .whatsapp-reviews-container {
+    width: 90%;
+  }
+
+  .whatsapp-reviews-heading {
+    margin-bottom: 25px;
+  }
+
+  .whatsapp-reviews-heading h2 {
+    font-size: 27px;
+    letter-spacing: -0.4px;
+  }
+
+  .whatsapp-reviews-track {
+    gap: 16px;
+    padding-bottom: 12px;
+  }
+
+  .whatsapp-review-card {
+    flex-basis: 220px;
+    width: 220px;
+    height: 440px;
+  }
+
+  .whatsapp-nav {
+    width: 35px;
+    height: 35px;
+    font-size: 27px;
+  }
+
+  .whatsapp-nav-left {
+    left: -12px;
+  }
+
+  .whatsapp-nav-right {
+    right: -12px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .whatsapp-review-card {
+    flex-basis: 195px;
+    width: 195px;
+    height: 420px;
+  }
+
+  .whatsapp-reviews-heading h2 {
+    font-size: 24px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-review-card,
+  .whatsapp-nav {
+    transition: none;
+  }
+
+  .whatsapp-reviews-track {
+    scroll-behavior: auto;
+  }
+}

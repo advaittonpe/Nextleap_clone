@@ -1,0 +1,433 @@
+
+/* =========================================
+   DATA SCIENCE - JOB READY SECTION
+========================================= */
+
+.ds-job-ready {
+  width: 100%;
+  padding: 32px 0 75px;
+  background: #fff;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.ds-job-ready-container {
+  width: calc(100% - 156px);
+  max-width: 1474px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1.12fr 0.98fr;
+  gap: 65px;
+  align-items: start;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.ds-job-ready-left {
+  width: 100%;
+  min-width: 0;
+}
+
+.ds-job-ready-left > h3 {
+  max-width: 720px;
+  margin: 0 0 27px;
+
+  color: #211b29;
+  font-size: 20px;
+  font-weight: 650;
+  line-height: 1.7;
+  letter-spacing: -0.2px;
+}
+
+.ds-job-ready-left > p {
+  max-width: 740px;
+  margin: 0;
+
+  color: #69717d;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* =========================================
+   FEATURES
+========================================= */
+
+.ds-job-ready-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 25px;
+  row-gap: 20px;
+  margin-top: 38px;
+}
+
+.ds-job-ready-feature {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  color: #291b25;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+
+  transition: transform 200ms ease;
+}
+
+.ds-job-ready-feature:hover {
+  transform: translateX(3px);
+}
+
+.ds-feature-icon {
+  flex-shrink: 0;
+  color: #7773f5;
+  font-size: 11px;
+  transform: rotate(-15deg);
+}
+
+/* =========================================
+   DOWNLOAD BUTTON
+========================================= */
+
+.ds-job-ready-button {
+  width: 284px;
+  min-height: 57px;
+  margin-top: 40px;
+  padding: 0 22px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  box-sizing: border-box;
+  border-radius: 9px;
+
+  background: #5799df;
+  color: #fff;
+
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow: 0 4px 12px rgba(87, 153, 223, 0.12);
+
+  transition:
+    background 220ms ease,
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.ds-job-ready-button:hover {
+  background: #4389d1;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(87, 153, 223, 0.23);
+}
+
+/* =========================================
+   RIGHT CONTENT
+========================================= */
+
+.ds-job-ready-right {
+  width: 100%;
+  min-width: 0;
+}
+
+.ds-job-ready-right > h2 {
+  margin: -5px 0 38px;
+
+  color: #291923;
+  font-size: 46px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+}
+
+/* =========================================
+   INFORMATION CARDS
+========================================= */
+
+.ds-job-ready-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.ds-job-ready-card {
+  position: relative;
+  min-width: 0;
+  min-height: 430px;
+  padding: 32px 32px 30px;
+
+  box-sizing: border-box;
+  border-radius: 13px;
+  overflow: hidden;
+
+  transition:
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.ds-job-ready-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(35, 45, 65, 0.08);
+}
+
+/* Card backgrounds */
+
+.ds-card-blue {
+  background: #dceff6;
+}
+
+.ds-card-peach {
+  background: #ffeddc;
+}
+
+/* =========================================
+   DECORATIVE ORBS
+========================================= */
+
+.ds-card-orb {
+  position: relative;
+  width: 62px;
+  height: 62px;
+  margin-bottom: 39px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  overflow: hidden;
+
+  box-shadow:
+    inset -7px -8px 13px rgba(0, 0, 0, 0.18),
+    inset 4px 4px 10px rgba(255, 255, 255, 0.2),
+    0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+.ds-card-orb span {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 50%;
+}
+
+/* Teal orb */
+
+.ds-orb-teal {
+  background: radial-gradient(
+    circle at 35% 28%,
+    #bafaff 0%,
+    #51d5dc 20%,
+    #0c9eaf 47%,
+    #05677d 75%,
+    #03475e 100%
+  );
+}
+
+.ds-orb-teal span {
+  background: repeating-radial-gradient(
+    ellipse at 35% 40%,
+    transparent 0 5px,
+    rgba(255, 255, 255, 0.35) 6px 8px,
+    transparent 9px 12px
+  );
+  transform: rotate(-25deg) scale(1.3);
+}
+
+/* Orange orb */
+
+.ds-orb-orange {
+  background: radial-gradient(
+    circle at 35% 28%,
+    #72e0ff 0%,
+    #087fc1 29%,
+    #073e78 53%,
+    #f17b25 79%,
+    #ffbd58 100%
+  );
+}
+
+.ds-orb-orange span {
+  background: repeating-radial-gradient(
+    ellipse at 40% 35%,
+    transparent 0 5px,
+    rgba(255, 255, 255, 0.34) 6px 8px,
+    transparent 9px 12px
+  );
+  transform: rotate(35deg) scale(1.3);
+}
+
+/* =========================================
+   CARD TEXT
+========================================= */
+
+.ds-job-ready-card h3 {
+  max-width: 250px;
+  margin: 0 0 17px;
+
+  color: #211923;
+  font-size: 25px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.4px;
+}
+
+.ds-job-ready-card p {
+  margin: 0;
+
+  color: #29212a;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ds-job-ready-container {
+    width: calc(100% - 80px);
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .ds-job-ready-right > h2 {
+    font-size: 36px;
+  }
+
+  .ds-job-ready-card {
+    padding: 25px 22px;
+    min-height: 400px;
+  }
+
+  .ds-job-ready-card h3 {
+    font-size: 21px;
+  }
+
+  .ds-job-ready-card p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .ds-job-ready-feature {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .ds-job-ready-container {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .ds-job-ready-left > p {
+    max-width: 100%;
+  }
+
+  .ds-job-ready-right > h2 {
+    font-size: 38px;
+  }
+
+  .ds-job-ready-card {
+    min-height: 350px;
+    padding: 30px;
+  }
+
+  .ds-job-ready-card h3 {
+    font-size: 23px;
+  }
+
+  .ds-job-ready-card p {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .ds-job-ready {
+    padding: 35px 0 45px;
+  }
+
+  .ds-job-ready-container {
+    width: calc(100% - 36px);
+    gap: 42px;
+  }
+
+  .ds-job-ready-left > h3 {
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .ds-job-ready-left > p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .ds-job-ready-features {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 28px;
+  }
+
+  .ds-job-ready-feature {
+    font-size: 15px;
+  }
+
+  .ds-job-ready-button {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .ds-job-ready-right > h2 {
+    margin-bottom: 25px;
+    font-size: 32px;
+  }
+
+  .ds-job-ready-cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ds-job-ready-card {
+    min-height: auto;
+    padding: 28px;
+  }
+
+  .ds-card-orb {
+    margin-bottom: 25px;
+  }
+
+  .ds-job-ready-card h3 {
+    font-size: 23px;
+  }
+
+  .ds-job-ready-card p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-job-ready-card,
+  .ds-job-ready-feature,
+  .ds-job-ready-button {
+    transition: none;
+  }
+}

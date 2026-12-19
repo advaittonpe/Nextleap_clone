@@ -1,0 +1,588 @@
+
+/* =========================================
+   AGENTIC AI - LEARNING EXPERIENCE
+   Premium polished styling
+========================================= */
+
+.agentic-learning {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 90px 0 100px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 92% 85%,
+      rgba(197, 164, 255, 0.19),
+      transparent 34%
+    ),
+    radial-gradient(
+      ellipse at 8% 12%,
+      rgba(113, 178, 245, 0.15),
+      transparent 38%
+    ),
+    linear-gradient(
+      120deg,
+      #f7f9fc 0%,
+      #f3f6fa 55%,
+      #f8f5fc 100%
+    );
+}
+
+/* Subtle background glow */
+
+.agentic-learning::before,
+.agentic-learning::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(70px);
+}
+
+.agentic-learning::before {
+  width: 280px;
+  height: 280px;
+  top: 15%;
+  right: -140px;
+  background: rgba(114, 171, 255, 0.12);
+}
+
+.agentic-learning::after {
+  width: 250px;
+  height: 250px;
+  bottom: -100px;
+  left: 25%;
+  background: rgba(174, 139, 255, 0.1);
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.agentic-learning-container {
+  position: relative;
+  width: calc(100% - 100px);
+  max-width: 1340px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.95fr 2.05fr;
+  gap: 62px;
+  align-items: stretch;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.agentic-learning-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.agentic-learning-intro {
+  max-width: 530px;
+}
+
+.agentic-learning-label {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 10px 16px;
+  border: 1px solid rgba(100, 157, 218, 0.25);
+  border-radius: 7px;
+
+  background: rgba(255, 255, 255, 0.58);
+  color: #5c9cdd;
+
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+
+  box-shadow: 0 3px 12px rgba(55, 100, 150, 0.035);
+}
+
+.agentic-learning-intro h2 {
+  margin: 22px 0 23px;
+
+  color: #29151e;
+  font-size: clamp(34px, 3.1vw, 45px);
+  font-weight: 650;
+  line-height: 1.16;
+  letter-spacing: -1.5px;
+}
+
+.agentic-learning-intro p {
+  max-width: 455px;
+  margin: 0;
+
+  color: #66717f;
+  font-size: 16.5px;
+  font-weight: 400;
+  line-height: 1.85;
+}
+
+/* =========================================
+   WEEKEND STATISTIC
+========================================= */
+
+.agentic-learning-stat {
+  width: 100%;
+  max-width: 390px;
+  margin-top: 75px;
+  padding-top: 20px;
+
+  border-top: 1px solid rgba(103, 159, 211, 0.35);
+}
+
+.agentic-learning-stat-number {
+  display: inline-block;
+
+  background: linear-gradient(
+    135deg,
+    #5a9fe2,
+    #83c4f5
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-size: 100px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -6px;
+}
+
+.agentic-learning-stat h3 {
+  margin: 10px 0 0;
+
+  color: #29151e;
+  font-size: 17px;
+  font-weight: 650;
+  letter-spacing: -0.2px;
+}
+
+/* =========================================
+   FEATURE CARDS
+========================================= */
+
+.agentic-learning-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 23px;
+  align-items: stretch;
+}
+
+.agentic-learning-card {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+
+  height: 455px;
+  min-height: 455px;
+
+  padding: 43px 29px 32px;
+  border-radius: 15px;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  background: rgba(255, 255, 255, 0.96);
+  color: #26151e;
+
+  border: 1px solid rgba(218, 225, 236, 0.8);
+
+  box-shadow:
+    0 5px 18px rgba(38, 54, 78, 0.035),
+    0 18px 40px rgba(38, 54, 78, 0.025);
+
+  transition:
+    background 500ms ease,
+    transform 500ms cubic-bezier(0.2, 0.75, 0.25, 1),
+    box-shadow 500ms ease,
+    border-color 400ms ease;
+}
+
+/* Subtle light reflection */
+
+.agentic-learning-card::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.8),
+    transparent 45%
+  );
+
+  opacity: 0.7;
+  transition: opacity 450ms ease;
+  pointer-events: none;
+}
+
+/* =========================================
+   CARD HOVER
+========================================= */
+
+.agentic-learning-card:hover {
+  background: #303b3c;
+  border-color: rgba(40, 220, 231, 0.2);
+
+  transform: translateY(-9px);
+
+  box-shadow:
+    0 12px 25px rgba(23, 43, 52, 0.12),
+    0 28px 55px rgba(23, 43, 52, 0.16);
+}
+
+.agentic-learning-card:hover::before {
+  opacity: 0;
+}
+
+/* =========================================
+   CARD ICON
+========================================= */
+
+.agentic-learning-icon {
+  position: relative;
+  z-index: 2;
+
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  margin-bottom: 78px;
+
+  color: #8980ed;
+
+  transition:
+    color 400ms ease,
+    transform 450ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.agentic-learning-card:hover .agentic-learning-icon {
+  color: #ffffff;
+  transform: translateY(-4px) scale(1.06);
+}
+
+/* =========================================
+   CARD TEXT
+========================================= */
+
+.agentic-learning-card-content {
+  position: relative;
+  z-index: 2;
+}
+
+.agentic-learning-card h3 {
+  max-width: 250px;
+  margin: 0 0 17px;
+
+  color: #26151e;
+
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.27;
+  letter-spacing: -0.45px;
+
+  transition:
+    color 400ms ease,
+    transform 400ms ease;
+}
+
+.agentic-learning-card p {
+  max-width: 265px;
+  margin: 0;
+
+  color: #69717d;
+
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+
+  transition:
+    color 400ms ease,
+    transform 400ms ease;
+}
+
+.agentic-learning-card:hover h3,
+.agentic-learning-card:hover p {
+  color: #ffffff;
+}
+
+.agentic-learning-card:hover h3 {
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   DECORATIVE ORB
+========================================= */
+
+.agentic-learning-orb {
+  position: absolute;
+  z-index: 1;
+
+  width: 235px;
+  height: 235px;
+  right: -75px;
+  bottom: -90px;
+
+  border-radius: 50%;
+
+  background:
+    repeating-radial-gradient(
+      ellipse at center,
+      transparent 0,
+      transparent 5px,
+      rgba(0, 209, 231, 0.85) 6px,
+      transparent 7px
+    );
+
+  opacity: 0;
+  transform: scale(0.55) rotate(-30deg);
+
+  transition:
+    opacity 550ms ease,
+    transform 750ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  pointer-events: none;
+}
+
+.agentic-learning-orb span {
+  position: absolute;
+  inset: 30px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(91, 29, 220, 0.55),
+      rgba(30, 110, 220, 0.12) 42%,
+      transparent 70%
+    );
+
+  filter: blur(17px);
+}
+
+/* Orb appears only on hovered card */
+
+.agentic-learning-card:hover .agentic-learning-orb {
+  opacity: 0.95;
+  transform: scale(1) rotate(0deg);
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.agentic-learning-card:focus-visible {
+  outline: 3px solid #70b5ef;
+  outline-offset: 5px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1150px) {
+  .agentic-learning-container {
+    width: calc(100% - 70px);
+    grid-template-columns: 0.85fr 1.8fr;
+    gap: 35px;
+  }
+
+  .agentic-learning-cards {
+    gap: 16px;
+  }
+
+  .agentic-learning-card {
+    height: 430px;
+    min-height: 430px;
+    padding: 35px 22px 28px;
+  }
+
+  .agentic-learning-icon {
+    margin-bottom: 65px;
+  }
+
+  .agentic-learning-card h3 {
+    font-size: 19px;
+  }
+
+  .agentic-learning-card p {
+    font-size: 14.5px;
+  }
+
+  .agentic-learning-orb {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+/* =========================================
+   SMALL TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .agentic-learning {
+    padding: 65px 0 75px;
+  }
+
+  .agentic-learning-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .agentic-learning-intro {
+    max-width: 650px;
+  }
+
+  .agentic-learning-stat {
+    margin-top: 40px;
+  }
+
+  .agentic-learning-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .agentic-learning-card {
+    height: 430px;
+    min-height: 430px;
+    padding: 38px 27px 30px;
+  }
+
+  .agentic-learning-icon {
+    margin-bottom: 75px;
+  }
+
+  .agentic-learning-card h3 {
+    font-size: 21px;
+  }
+
+  .agentic-learning-card p {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .agentic-learning {
+    padding: 48px 0 60px;
+  }
+
+  .agentic-learning-container {
+    width: calc(100% - 40px);
+    gap: 35px;
+  }
+
+  .agentic-learning-label {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .agentic-learning-intro h2 {
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -0.7px;
+  }
+
+  .agentic-learning-intro p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .agentic-learning-stat {
+    margin-top: 35px;
+  }
+
+  .agentic-learning-stat-number {
+    font-size: 78px;
+  }
+
+  .agentic-learning-stat h3 {
+    font-size: 16px;
+  }
+
+  .agentic-learning-cards {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .agentic-learning-card {
+    width: 100%;
+    height: 455px;
+    min-height: 455px;
+
+    padding: 55px 34px 35px;
+    border-radius: 14px;
+  }
+
+  .agentic-learning-icon {
+    width: 46px;
+    height: 46px;
+    margin-bottom: 90px;
+  }
+
+  .agentic-learning-card h3 {
+    max-width: 280px;
+    margin-bottom: 17px;
+
+    font-size: 25px;
+    line-height: 1.3;
+  }
+
+  .agentic-learning-card p {
+    max-width: 290px;
+    font-size: 18px;
+    line-height: 1.8;
+  }
+
+  .agentic-learning-orb {
+    width: 205px;
+    height: 205px;
+    right: -65px;
+    bottom: -65px;
+  }
+
+  /* No hover lift on touch devices */
+  .agentic-learning-card:hover {
+    transform: none;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .agentic-learning-card,
+  .agentic-learning-card::before,
+  .agentic-learning-icon,
+  .agentic-learning-card h3,
+  .agentic-learning-card p,
+  .agentic-learning-orb {
+    transition: none !important;
+  }
+
+  .agentic-learning-card:hover {
+    transform: none;
+  }
+}

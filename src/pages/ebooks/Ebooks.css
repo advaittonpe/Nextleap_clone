@@ -1,0 +1,1669 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* ==========================================
+   GLOBAL DESIGN SYSTEM
+========================================== */
+
+.ebooks-page {
+  --ebooks-navy: #14233f;
+  --ebooks-dark: #101d36;
+  --ebooks-blue: #315ee8;
+  --ebooks-purple: #7044e8;
+  --ebooks-text: #202b40;
+  --ebooks-muted: #718096;
+  --ebooks-border: #e6eaf1;
+  --ebooks-light: #f6f8fc;
+
+  color: var(--ebooks-text);
+  font-family: "DM Sans", sans-serif;
+  overflow: hidden;
+  background: #fff;
+}
+
+.ebooks-page *,
+.ebook-modal-overlay * {
+  box-sizing: border-box;
+}
+
+.ebooks-container,
+.ebooks-hero-container {
+  width: min(1280px, calc(100% - 80px));
+  margin: 0 auto;
+}
+
+.ebooks-page a,
+.ebooks-page button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.ebooks-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 0 0 85px;
+
+  background:
+    radial-gradient(
+      ellipse at 85% 30%,
+      rgba(125, 148, 255, 0.17),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 5% 90%,
+      rgba(112, 68, 232, 0.07),
+      transparent 35%
+    ),
+    linear-gradient(120deg, #f8f9ff 0%, #eff3ff 100%);
+}
+
+.ebooks-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 480px;
+  height: 480px;
+  right: -220px;
+  bottom: -260px;
+  border: 1px solid rgba(75, 95, 190, 0.1);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 45px rgba(75, 95, 190, 0.025),
+    0 0 0 90px rgba(75, 95, 190, 0.02);
+}
+
+.ebooks-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 24px 0 42px;
+
+  color: #8290a5;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ebooks-breadcrumb a {
+  color: #65748b;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ebooks-breadcrumb a:hover {
+  color: var(--ebooks-blue);
+}
+
+.ebooks-hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  align-items: center;
+  gap: 55px;
+  min-height: 550px;
+}
+
+.ebooks-eyebrow,
+.ebooks-section-heading > span {
+  display: inline-flex;
+  align-items: center;
+  color: var(--ebooks-blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  text-transform: uppercase;
+}
+
+.ebooks-eyebrow {
+  padding: 10px 15px;
+  border: 1px solid rgba(49, 94, 232, 0.13);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.ebooks-hero-content h1 {
+  margin: 25px 0 22px;
+
+  color: var(--ebooks-navy);
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(49px, 5.2vw, 74px);
+  line-height: 1.06;
+  font-weight: 800;
+  letter-spacing: -4px;
+}
+
+.ebooks-hero-content > p {
+  max-width: 625px;
+  margin: 0;
+
+  color: #6d7b91;
+  font-size: 18px;
+  line-height: 1.85;
+}
+
+.ebooks-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.ebooks-primary-btn,
+.ebooks-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  min-height: 58px;
+  padding: 0 25px;
+  border-radius: 11px;
+
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.ebooks-primary-btn {
+  color: #fff;
+  background: linear-gradient(110deg, #315ee8, #5745e9);
+  box-shadow: 0 10px 25px rgba(49, 94, 232, 0.2);
+}
+
+.ebooks-primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(49, 94, 232, 0.28);
+}
+
+.ebooks-primary-btn span {
+  font-size: 20px;
+  transition: transform 0.2s ease;
+}
+
+.ebooks-primary-btn:hover span {
+  transform: translateX(4px);
+}
+
+.ebooks-secondary-btn {
+  color: var(--ebooks-navy);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #dfe5f0;
+}
+
+.ebooks-secondary-btn:hover {
+  transform: translateY(-3px);
+  border-color: #aebdf1;
+  box-shadow: 0 10px 24px rgba(30, 50, 90, 0.07);
+}
+
+.ebooks-hero-note {
+  margin-top: 23px;
+  color: #8995a8;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ==========================================
+   HERO BOOK GRAPHIC
+========================================== */
+
+.ebooks-hero-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 490px;
+  perspective: 1200px;
+}
+
+.ebooks-hero-art::before {
+  content: "";
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  background: rgba(112, 68, 232, 0.08);
+  filter: blur(5px);
+}
+
+.ebooks-book {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  width: 245px;
+  height: 335px;
+  padding: 27px 23px;
+
+  border-radius: 7px 17px 17px 7px;
+  color: #fff;
+
+  box-shadow: 0 30px 55px rgba(28, 40, 89, 0.23);
+  transition: transform 0.4s ease;
+}
+
+.ebooks-book span {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.ebooks-book strong {
+  font-family: "Manrope", sans-serif;
+  font-size: 29px;
+  line-height: 1.08;
+  font-weight: 800;
+}
+
+.ebooks-book small {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.ebooks-book-back {
+  right: 50px;
+  top: 85px;
+  background: linear-gradient(145deg, #286d9e, #69b9df);
+  transform: rotate(7deg);
+}
+
+.ebooks-book-front {
+  left: 55px;
+  top: 60px;
+  z-index: 2;
+
+  background:
+    radial-gradient(
+      circle at 110% 45%,
+      transparent 0 40%,
+      rgba(255, 255, 255, 0.09) 41% 55%,
+      transparent 56%
+    ),
+    linear-gradient(145deg, #211d5d, #7650df);
+
+  transform: rotate(-6deg);
+}
+
+.ebooks-hero-art:hover .ebooks-book-front {
+  transform: rotate(-3deg) translateY(-5px);
+}
+
+.ebooks-hero-art:hover .ebooks-book-back {
+  transform: rotate(10deg) translateY(5px);
+}
+
+/* ==========================================
+   SECTION HEADINGS
+========================================== */
+
+.ebooks-section-heading {
+  max-width: 790px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.ebooks-section-heading > span {
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.ebooks-section-heading h2 {
+  margin: 13px 0 16px;
+
+  color: #1b2943;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(32px, 3.5vw, 46px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1.8px;
+}
+
+.ebooks-section-heading p {
+  margin: 0;
+  color: var(--ebooks-muted);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   E-BOOK COLLECTION
+========================================== */
+
+.ebooks-collection {
+  padding: 95px 0 100px;
+  background: #fff;
+}
+
+.ebooks-book-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.ebooks-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+
+  padding: 25px 24px 24px;
+
+  border: 1px solid #e7eaf1;
+  border-radius: 18px;
+
+  background: #fff;
+  box-shadow: 0 5px 22px rgba(25, 42, 75, 0.035);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ebooks-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(91, 83, 224, 0.3);
+  box-shadow: 0 20px 42px rgba(25, 42, 75, 0.095);
+}
+
+.ebooks-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-height: 100px;
+}
+
+.ebooks-mini-cover {
+  position: relative;
+  flex: 0 0 72px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  width: 72px;
+  height: 100px;
+  padding: 9px 8px;
+
+  border-radius: 4px 9px 9px 4px;
+  color: #fff;
+
+  box-shadow:
+    3px 7px 13px rgba(18, 30, 60, 0.2),
+    inset 3px 0 rgba(255, 255, 255, 0.13);
+}
+
+.ebooks-mini-cover > span {
+  font-size: 6px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.ebooks-mini-cover strong {
+  display: flex;
+  flex-direction: column;
+  font-family: "Manrope", sans-serif;
+  font-size: 12px;
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.ebooks-mini-cover small {
+  font-size: 6px;
+  font-weight: 600;
+}
+
+.cover-analytics {
+  background: linear-gradient(145deg, #302080, #8061ed);
+}
+
+.cover-cyber {
+  background: linear-gradient(145deg, #07334b, #138da4);
+}
+
+.cover-science {
+  background: linear-gradient(145deg, #171b54, #7861dc);
+}
+
+.cover-ai {
+  background: linear-gradient(145deg, #51216e, #d04ab3);
+}
+
+.ebooks-card-title > span {
+  color: #8995a7;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.ebooks-card-title h3 {
+  margin: 6px 0 0;
+  color: #202b42;
+  font-family: "Manrope", sans-serif;
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 800;
+}
+
+.ebooks-card-description {
+  min-height: 145px;
+  margin: 23px 0 18px;
+
+  color: #6e7c91;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ebooks-card-topics {
+  min-height: 52px;
+  margin: 0;
+
+  color: #75849a;
+  font-size: 12px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+
+.ebooks-card-divider {
+  height: 1px;
+  margin: 16px 0 18px;
+  background: #edf0f5;
+}
+
+.ebooks-card-price-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.ebooks-card-price-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ebooks-card-price-row strong {
+  color: #182944;
+  font-family: "Manrope", sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.ebooks-card-price-row span {
+  color: #929caf;
+  font-size: 11px;
+}
+
+.ebooks-details-link {
+  color: var(--ebooks-blue);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.6;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.ebooks-details-link:hover {
+  color: #6b3ce1;
+}
+
+/* Collection CTA */
+
+.ebooks-card-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  min-height: 52px;
+  margin-top: auto;
+  padding: 10px 16px;
+
+  border: none;
+  border-radius: 11px;
+
+  color: #fff;
+  background: linear-gradient(105deg, #5745e9, #7835e8);
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+
+  box-shadow: 0 7px 17px rgba(102, 62, 225, 0.17);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+
+  cursor: pointer;
+}
+
+.ebooks-card-button:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.06);
+  box-shadow: 0 12px 24px rgba(102, 62, 225, 0.26);
+}
+
+.ebooks-card-button:active {
+  transform: translateY(0);
+}
+
+/* ==========================================
+   BUNDLE BANNER
+========================================== */
+
+.ebooks-bundle {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+
+  margin-top: 65px;
+  padding: 38px 42px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+
+  color: #fff;
+
+  background:
+    radial-gradient(
+      circle at 90% 0%,
+      rgba(103, 77, 224, 0.4),
+      transparent 40%
+    ),
+    linear-gradient(115deg, #142542, #1c2c51);
+
+  box-shadow: 0 18px 40px rgba(20, 37, 66, 0.13);
+}
+
+.ebooks-bundle::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 250px;
+  height: 250px;
+  right: 22%;
+  top: -190px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 50%;
+  box-shadow: 0 0 0 30px rgba(255, 255, 255, 0.025);
+}
+
+.ebooks-bundle-content {
+  max-width: 720px;
+}
+
+.ebooks-bundle h3 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-family: "Manrope", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.ebooks-bundle p {
+  margin: 0;
+  color: #c3cee0;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ebooks-bundle-action {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  white-space: nowrap;
+}
+
+.ebooks-bundle-action strong {
+  color: #fff;
+  font-family: "Manrope", sans-serif;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.ebooks-old-price {
+  color: #aab6c9;
+  font-size: 14px;
+  text-decoration: line-through;
+}
+
+.ebooks-bundle-action a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 52px;
+  padding: 0 22px;
+
+  border-radius: 10px;
+
+  color: #263454;
+  background: #fff;
+
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition: 0.25s ease;
+}
+
+.ebooks-bundle-action a:hover {
+  transform: translateY(-3px);
+  background: #e9efff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ==========================================
+   BENEFITS, LEARNING AND SELECTION
+========================================== */
+
+.ebooks-benefits,
+.ebooks-selection {
+  padding: 95px 0;
+  background: #f7f8fc;
+}
+
+.ebooks-learning {
+  padding: 95px 0;
+  background: #fff;
+}
+
+.ebooks-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.ebooks-info-card {
+  position: relative;
+  min-height: 165px;
+  padding: 30px 27px;
+
+  border: 1px solid #e7eaf1;
+  border-radius: 16px;
+
+  background: #fff;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ebooks-info-card:hover {
+  transform: translateY(-6px);
+  border-color: #d5dcf6;
+  box-shadow: 0 15px 32px rgba(24, 37, 62, 0.065);
+}
+
+.ebooks-info-card h3 {
+  margin: 0 0 13px;
+  color: #1b2b48;
+  font-family: "Manrope", sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.ebooks-info-card p {
+  margin: 0;
+  color: #718096;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   FAQ
+========================================== */
+
+.ebooks-faq {
+  padding: 95px 24px 105px;
+  background: #fff;
+}
+
+.ebooks-faq-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ebooks-faq .ebooks-section-heading {
+  margin-bottom: 45px;
+}
+
+.ebooks-faq-list {
+  width: 100%;
+  border-top: 1px solid #e9edf3;
+}
+
+.ebooks-faq-item {
+  border-bottom: 1px solid #e9edf3;
+}
+
+.ebooks-faq-question {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  width: 100%;
+  min-height: 75px;
+  padding: 19px 5px;
+
+  border: 0;
+  background: transparent;
+
+  color: #1b2b48;
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  text-align: left;
+
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.ebooks-faq-question:hover {
+  color: var(--ebooks-blue);
+}
+
+.ebooks-faq-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+
+  border-radius: 50%;
+  background: #f0f3ff;
+
+  color: var(--ebooks-blue);
+  font-size: 10px;
+
+  transition: transform 0.25s ease;
+}
+
+.ebooks-faq-item.open .ebooks-faq-arrow {
+  transform: rotate(90deg);
+  background: #e8eaff;
+}
+
+.ebooks-faq-answer {
+  padding: 0 20px 25px 44px;
+
+  color: #738198;
+  font-size: 15px;
+  line-height: 1.85;
+
+  animation: ebooks-faq-appear 0.25s ease;
+}
+
+@keyframes ebooks-faq-appear {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   E-BOOK POPUP OVERLAY
+========================================== */
+
+.ebook-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(11, 18, 36, 0.68);
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+
+  animation: ebook-overlay-appear 0.25s ease;
+}
+
+.ebook-modal {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: 43% 57%;
+
+  width: min(970px, 100%);
+  max-height: min(760px, 92vh);
+
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 22px;
+
+  background: #fff;
+  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.28);
+
+  animation: ebook-modal-appear 0.3s ease;
+}
+
+/* ==========================================
+   POPUP CLOSE BUTTON
+========================================== */
+
+.ebook-modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 38px;
+  height: 38px;
+
+  border: 1px solid #edf0f5;
+  border-radius: 50%;
+
+  background: #fff;
+  color: #38445a;
+
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    color 0.2s ease;
+}
+
+.ebook-modal-close:hover {
+  background: #f1efff;
+  color: #7044e8;
+  transform: rotate(90deg);
+}
+
+/* ==========================================
+   POPUP LEFT PANEL
+========================================== */
+
+.ebook-modal-left {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  min-height: 650px;
+  padding: 65px 40px;
+
+  overflow: hidden;
+  color: #fff;
+
+  background:
+    radial-gradient(
+      circle at 15% 15%,
+      rgba(255, 255, 255, 0.19),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at 90% 85%,
+      rgba(255, 255, 255, 0.13),
+      transparent 35%
+    ),
+    linear-gradient(145deg, #6550ed 0%, #6234e5 55%, #7835e9 100%);
+}
+
+.ebook-modal-brand {
+  position: absolute;
+  top: 50%;
+  left: 40px;
+  transform: translateY(-150px);
+
+  display: inline-flex;
+  align-items: center;
+
+  padding: 10px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.17);
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.16);
+
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+}
+
+.ebook-modal-left-content {
+  position: relative;
+  z-index: 2;
+}
+
+.ebook-modal-left-content h2 {
+  max-width: 350px;
+  margin: 0 0 30px;
+
+  color: #fff;
+  font-family: "Manrope", sans-serif;
+  font-size: 37px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
+}
+
+.ebook-modal-left-content ul {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.ebook-modal-left-content li {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  color: rgba(255, 255, 255, 0.96);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.ebook-modal-left-content li span {
+  flex: 0 0 27px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 27px;
+  height: 27px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.17);
+
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* Decorative circles */
+
+.ebook-modal-circle {
+  position: absolute;
+  z-index: 1;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+.ebook-modal-circle-one {
+  width: 220px;
+  height: 220px;
+  left: -125px;
+  bottom: 40px;
+
+  box-shadow:
+    0 0 0 30px rgba(255, 255, 255, 0.035),
+    0 0 0 60px rgba(255, 255, 255, 0.025);
+}
+
+.ebook-modal-circle-two {
+  width: 320px;
+  height: 320px;
+  right: -170px;
+  bottom: -160px;
+
+  box-shadow: 0 0 0 40px rgba(255, 255, 255, 0.035);
+}
+
+/* ==========================================
+   POPUP RIGHT PANEL
+========================================== */
+
+.ebook-modal-right {
+  position: relative;
+
+  padding: 42px 42px 30px;
+  overflow-y: auto;
+
+  background: #fff;
+  scrollbar-width: thin;
+  scrollbar-color: #d9ddef transparent;
+}
+
+.ebook-modal-right h2 {
+  margin: 0 45px 9px 0;
+
+  color: #1a263b;
+  font-family: "Manrope", sans-serif;
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.3;
+}
+
+.ebook-modal-description {
+  margin: 0 0 19px;
+
+  color: #7b8799;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* Selected e-book */
+
+.ebook-modal-selected-book {
+  margin-bottom: 13px;
+  padding: 13px 16px;
+
+  border: 1px solid #e4e8ff;
+  border-radius: 11px;
+
+  background: #f3f5ff;
+  color: #54518e;
+
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ebook-modal-selected-book strong {
+  color: #3e388b;
+  font-weight: 800;
+}
+
+/* Skill kit information */
+
+.ebook-modal-skill-kit {
+  margin-bottom: 21px;
+  padding: 13px 15px;
+
+  border: 1px dashed #d8ddeb;
+  border-radius: 11px;
+
+  background: #fafbfe;
+
+  color: #778297;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.ebook-modal-skill-kit strong {
+  color: #26334b;
+  font-weight: 800;
+}
+
+/* ==========================================
+   POPUP FORM
+========================================== */
+
+.ebook-modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.ebook-modal-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ebook-modal-field label {
+  color: #28354a;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.ebook-modal-field input {
+  display: block;
+  width: 100%;
+  height: 51px;
+  padding: 0 15px;
+
+  border: 1px solid #dfe4ed;
+  border-radius: 10px;
+
+  outline: none;
+
+  background: #fff;
+  color: #202b40;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.ebook-modal-field input::placeholder {
+  color: #a4adbb;
+}
+
+.ebook-modal-field input:hover {
+  border-color: #c2cce0;
+}
+
+.ebook-modal-field input:focus {
+  border-color: #7656e9;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(112, 68, 232, 0.11);
+}
+
+.ebook-modal-error {
+  color: #dc4545;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Submit button */
+
+.ebook-modal-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 53px;
+  margin-top: 2px;
+  padding: 12px 18px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(105deg, #5745e9, #7835e8);
+  color: #fff;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+
+  cursor: pointer;
+
+  box-shadow: 0 8px 18px rgba(102, 62, 225, 0.19);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+.ebook-modal-submit:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.05);
+  box-shadow: 0 12px 24px rgba(102, 62, 225, 0.27);
+}
+
+.ebook-modal-submit:active {
+  transform: translateY(0);
+}
+
+/* Consent */
+
+.ebook-modal-consent {
+  margin: 13px 0 0;
+
+  color: #9aa4b3;
+  font-size: 11px;
+  line-height: 1.65;
+  text-align: center;
+}
+
+/* ==========================================
+   POPUP SUCCESS STATE
+========================================== */
+
+.ebook-modal-success {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 450px;
+  padding: 20px;
+
+  text-align: center;
+}
+
+.ebook-modal-success-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 68px;
+  height: 68px;
+  margin-bottom: 22px;
+
+  border: 1px solid #ccefdc;
+  border-radius: 50%;
+
+  background: #e9f9f0;
+  color: #20a66b;
+
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.ebook-modal-success h2 {
+  margin: 0 0 12px;
+  color: #172033;
+  font-size: 28px;
+}
+
+.ebook-modal-success p {
+  max-width: 340px;
+  color: #788497;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.ebook-modal-success .ebook-modal-submit {
+  margin-top: 20px;
+}
+
+/* ==========================================
+   POPUP ANIMATIONS
+========================================== */
+
+@keyframes ebook-overlay-appear {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ebook-modal-appear {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1100px) {
+  .ebooks-book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ebooks-card-description {
+    min-height: 110px;
+  }
+
+  .ebooks-bundle {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ebooks-hero-grid {
+    gap: 25px;
+  }
+
+  .ebooks-book {
+    width: 205px;
+    height: 290px;
+  }
+
+  .ebook-modal {
+    grid-template-columns: 40% 60%;
+  }
+
+  .ebook-modal-left {
+    padding: 35px 28px;
+  }
+
+  .ebook-modal-brand {
+    left: 28px;
+  }
+
+  .ebook-modal-left-content h2 {
+    font-size: 30px;
+  }
+
+  .ebook-modal-left-content li {
+    font-size: 14px;
+  }
+
+  .ebook-modal-right {
+    padding: 42px 30px 25px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 760px) {
+  .ebooks-container,
+  .ebooks-hero-container {
+    width: min(100% - 36px, 560px);
+  }
+
+  .ebooks-hero {
+    padding-bottom: 45px;
+  }
+
+  .ebooks-breadcrumb {
+    padding: 18px 0 30px;
+  }
+
+  .ebooks-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .ebooks-hero-content h1 {
+    font-size: clamp(42px, 10vw, 58px);
+    letter-spacing: -2px;
+  }
+
+  .ebooks-hero-content > p {
+    font-size: 16px;
+  }
+
+  .ebooks-hero-art {
+    min-height: 350px;
+  }
+
+  .ebooks-book {
+    width: 190px;
+    height: 265px;
+  }
+
+  .ebooks-book-front {
+    left: calc(50% - 165px);
+    top: 45px;
+  }
+
+  .ebooks-book-back {
+    right: calc(50% - 165px);
+    top: 65px;
+  }
+
+  .ebooks-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .ebooks-section-heading h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+  }
+
+  .ebooks-section-heading p {
+    font-size: 15px;
+  }
+
+  .ebooks-collection,
+  .ebooks-benefits,
+  .ebooks-learning,
+  .ebooks-selection {
+    padding: 65px 0;
+  }
+
+  .ebooks-book-grid,
+  .ebooks-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ebooks-card-description,
+  .ebooks-card-topics {
+    min-height: unset;
+  }
+
+  .ebooks-card {
+    padding: 23px;
+  }
+
+  .ebooks-bundle {
+    padding: 27px 22px;
+    margin-top: 35px;
+  }
+
+  .ebooks-bundle h3 {
+    font-size: 22px;
+  }
+
+  .ebooks-bundle p {
+    font-size: 14px;
+  }
+
+  .ebooks-bundle-action {
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+
+  .ebooks-bundle-action a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .ebooks-faq {
+    padding: 65px 20px 75px;
+  }
+
+  .ebooks-faq-question {
+    font-size: 15px;
+  }
+
+  .ebooks-faq-answer {
+    font-size: 14px;
+  }
+
+  /* Popup mobile layout */
+
+  .ebook-modal-overlay {
+    padding: 12px;
+    align-items: center;
+  }
+
+  .ebook-modal {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 460px;
+    max-height: 94vh;
+
+    overflow-y: auto;
+    border-radius: 17px;
+  }
+
+  .ebook-modal-left {
+    min-height: 220px;
+    padding: 27px 24px;
+  }
+
+  .ebook-modal-brand {
+    position: static;
+    transform: none;
+
+    width: fit-content;
+    margin-bottom: 18px;
+  }
+
+  .ebook-modal-left-content h2 {
+    max-width: 280px;
+    margin-bottom: 15px;
+    font-size: 27px;
+  }
+
+  .ebook-modal-left-content ul {
+    gap: 9px;
+  }
+
+  .ebook-modal-left-content li {
+    font-size: 13px;
+  }
+
+  .ebook-modal-left-content li span {
+    width: 22px;
+    height: 22px;
+    flex-basis: 22px;
+    font-size: 12px;
+  }
+
+  .ebook-modal-circle-one {
+    width: 110px;
+    height: 110px;
+    left: auto;
+    right: -35px;
+    bottom: -35px;
+  }
+
+  .ebook-modal-circle-two {
+    display: none;
+  }
+
+  .ebook-modal-right {
+    padding: 30px 23px 24px;
+    overflow: visible;
+  }
+
+  .ebook-modal-right h2 {
+    font-size: 25px;
+  }
+
+  .ebook-modal-description {
+    font-size: 13px;
+  }
+
+  .ebook-modal-field input {
+    height: 49px;
+    font-size: 14px;
+  }
+
+  .ebook-modal-close {
+    top: 12px;
+    right: 12px;
+    width: 34px;
+    height: 34px;
+    font-size: 23px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 420px) {
+  .ebooks-hero-actions {
+    flex-direction: column;
+  }
+
+  .ebooks-primary-btn,
+  .ebooks-secondary-btn {
+    width: 100%;
+  }
+
+  .ebooks-book {
+    width: 165px;
+    height: 235px;
+    padding: 20px 16px;
+  }
+
+  .ebooks-book strong {
+    font-size: 23px;
+  }
+
+  .ebooks-card-heading {
+    gap: 13px;
+  }
+
+  .ebooks-card-title h3 {
+    font-size: 18px;
+  }
+
+  .ebooks-card {
+    padding: 19px;
+  }
+
+  .ebooks-faq {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .ebook-modal-left {
+    min-height: 210px;
+  }
+
+  .ebook-modal-right {
+    padding: 27px 18px 22px;
+  }
+
+  .ebook-modal-left-content h2 {
+    font-size: 24px;
+  }
+
+  .ebook-modal-right h2 {
+    font-size: 23px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.ebooks-page button:focus-visible,
+.ebooks-page a:focus-visible,
+.ebook-modal-overlay button:focus-visible {
+  outline: 3px solid rgba(49, 94, 232, 0.45);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ebooks-page *,
+  .ebook-modal-overlay *,
+  .ebook-modal-overlay {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

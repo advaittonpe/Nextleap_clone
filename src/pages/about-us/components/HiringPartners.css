@@ -1,0 +1,181 @@
+
+/* =========================================
+   ABOUT US - HIRING PARTNERS
+========================================= */
+
+.about-partners {
+  width: 100%;
+  background: #f6f7fc;
+  padding: 65px 0 55px;
+  overflow: hidden;
+}
+
+.about-partners-container {
+  max-width: 1320px;
+  width: calc(100% - 80px);
+  margin: 0 auto;
+}
+
+.about-partners-heading {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.about-partners-heading span {
+  display: block;
+  color: #6667c9;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  margin-bottom: 8px;
+}
+
+.about-partners-heading h2 {
+  color: #17243e;
+  font-size: 32px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.about-partners-heading p {
+  color: #78808d;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Controls */
+
+.about-partners-controls {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.about-partners-controls button {
+  height: 38px;
+  min-width: 38px;
+  padding: 0 13px;
+  border: 1px solid #e1e3eb;
+  border-radius: 30px;
+  background: #fff;
+  color: #18243b;
+  font-size: 22px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.about-partners-controls button:hover {
+  background: #5da4e4;
+  color: #fff;
+}
+
+.about-partners-controls .about-partners-play {
+  min-width: 76px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Carousel */
+
+.about-partners-window {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+.about-partners-window::-webkit-scrollbar {
+  display: none;
+}
+
+.about-partners-track {
+  display: flex;
+  gap: 14px;
+  width: max-content;
+  padding: 2px 0 8px;
+}
+
+/* Company cards */
+
+.about-partner-card {
+  width: 220px;
+  height: 128px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #e4e6ec;
+  border-radius: 14px;
+  box-shadow: 0 5px 12px rgba(20, 35, 60, 0.04);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-partner-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(20, 35, 60, 0.09);
+}
+
+.about-partner-card img {
+  width: 55px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.about-partner-card strong {
+  color: #17243e;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  padding: 0 8px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .about-partners-container {
+    width: calc(100% - 40px);
+  }
+
+  .about-partner-card {
+    width: 190px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-partners {
+    padding: 45px 0;
+  }
+
+  .about-partners-heading h2 {
+    font-size: 26px;
+  }
+
+  .about-partners-heading p {
+    max-width: 330px;
+    margin: auto;
+    line-height: 1.6;
+  }
+
+  .about-partner-card {
+    width: 165px;
+    height: 112px;
+  }
+
+  .about-partner-card img {
+    width: 45px;
+    height: 40px;
+  }
+
+  .about-partner-card strong {
+    font-size: 12px;
+  }
+}

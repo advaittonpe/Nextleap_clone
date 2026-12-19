@@ -1,0 +1,660 @@
+
+/* =========================================
+   DATA SCIENCE - CURRICULUM SECTION
+   Refined styling
+========================================= */
+
+.ds-curriculum-section {
+  width: 100%;
+  padding: 58px 2.2% 80px;
+  box-sizing: border-box;
+  background: #fff;
+  color: #10213f;
+  overflow: visible;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ds-curriculum-heading {
+  max-width: 720px;
+  margin: 0 auto 46px;
+  text-align: center;
+}
+
+.ds-curriculum-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 39px;
+  padding: 0 16px;
+  border: 1px solid #d9e5ef;
+  border-radius: 6px;
+  background: #fbfdff;
+  color: #579bd9;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.35px;
+}
+
+.ds-curriculum-heading h2 {
+  margin: 15px 0 20px;
+  color: #281923;
+  font-size: 42px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1.1px;
+}
+
+.ds-curriculum-heading p {
+  max-width: 690px;
+  margin: 0 auto;
+  color: #687487;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.ds-curriculum-layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 30px;
+  width: 100%;
+  max-width: 1565px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* =========================================
+   LEFT SIDEBAR
+========================================= */
+
+.ds-curriculum-sidebar {
+  position: sticky;
+  top: 100px;
+  align-self: start;
+  width: 100%;
+  max-height: calc(100vh - 125px);
+  padding: 13px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  border: 1px solid #e3eaf0;
+  border-radius: 15px;
+  background: #f5f8fb;
+
+  box-shadow: 0 5px 22px rgba(19, 43, 72, 0.045);
+
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5df transparent;
+}
+
+.ds-curriculum-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* SIDEBAR ITEM */
+
+.ds-curriculum-nav-item {
+  position: relative;
+  width: 100%;
+  min-height: 67px;
+  padding: 9px 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+
+  color: #18243a;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+
+  transition:
+    background 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    transform 220ms ease;
+}
+
+.ds-curriculum-nav-item:hover {
+  background: #fff;
+  border-color: #e8eef5;
+  transform: translateX(2px);
+}
+
+.ds-curriculum-nav-item.active {
+  background: #fff;
+  border-color: #e4ebf3;
+  border-left: 3px solid #287bd0;
+  box-shadow: 0 4px 13px rgba(20, 48, 80, 0.075);
+}
+
+/* SIDEBAR NUMBER */
+
+.ds-curriculum-nav-number {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e3e9ef;
+  border-radius: 50%;
+  background: #fff;
+
+  color: #263b57;
+  font-size: 13px;
+  font-weight: 700;
+
+  transition:
+    background 220ms ease,
+    color 220ms ease,
+    border-color 220ms ease;
+}
+
+.ds-curriculum-nav-item.active .ds-curriculum-nav-number {
+  border-color: #102747;
+  background: #102747;
+  color: #fff;
+}
+
+/* SIDEBAR TEXT */
+
+.ds-curriculum-nav-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 3px;
+}
+
+.ds-curriculum-nav-text strong {
+  color: #1b293e;
+  font-size: 13.5px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.ds-curriculum-nav-text small {
+  color: #7b8796;
+  font-size: 11.5px;
+  font-weight: 500;
+}
+
+/* DOWNLOAD BUTTON */
+
+.ds-curriculum-download {
+  width: 100%;
+  min-height: 48px;
+  margin-top: 13px;
+  padding: 0 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  border: 1px solid #102344;
+  border-radius: 8px;
+  background: #102344;
+
+  color: #fff;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 650;
+
+  cursor: pointer;
+  transition:
+    background 220ms ease,
+    border-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.ds-curriculum-download:hover {
+  border-color: #2465a8;
+  background: #1c477b;
+  box-shadow: 0 5px 13px rgba(16, 35, 68, 0.16);
+}
+
+.ds-curriculum-download span {
+  font-size: 19px;
+  transition: transform 220ms ease;
+}
+
+.ds-curriculum-download:hover span {
+  transform: translateX(3px);
+}
+
+/* =========================================
+   RIGHT CONTENT
+========================================= */
+
+.ds-curriculum-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* MODULE CARD */
+
+.ds-curriculum-module {
+  min-width: 0;
+  padding: 29px 30px;
+  box-sizing: border-box;
+
+  border: 1px solid #e6e9ee;
+  border-radius: 16px;
+  background: #fff;
+
+  box-shadow: 0 4px 18px rgba(17, 37, 65, 0.025);
+
+  scroll-margin-top: 105px;
+  transition:
+    box-shadow 250ms ease,
+    border-color 250ms ease;
+}
+
+.ds-curriculum-module:hover {
+  border-color: #dce5ef;
+  box-shadow: 0 8px 25px rgba(17, 37, 65, 0.055);
+}
+
+/* MODULE HEADER */
+
+.ds-curriculum-module-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+
+  padding-bottom: 19px;
+  border-bottom: 1px solid #e9edf1;
+}
+
+.ds-curriculum-module-meta {
+  display: block;
+  margin-bottom: 7px;
+  color: #2875cb;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.15px;
+}
+
+.ds-curriculum-module-header h3 {
+  margin: 0;
+  color: #10213f;
+  font-size: 24px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.35px;
+}
+
+.ds-curriculum-tool {
+  flex-shrink: 0;
+  padding: 9px 15px;
+  border: 1px solid #172f53;
+  border-radius: 30px;
+  background: #102344;
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+/* =========================================
+   WEEK CONTENT
+========================================= */
+
+.ds-curriculum-weeks {
+  display: flex;
+  flex-direction: column;
+}
+
+.ds-curriculum-week {
+  padding-top: 23px;
+}
+
+.ds-curriculum-week + .ds-curriculum-week {
+  margin-top: 9px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid #edf0f3;
+}
+
+.ds-curriculum-week:last-child {
+  border-bottom: none;
+}
+
+/* WEEK HEADING */
+
+.ds-curriculum-week-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+
+.ds-curriculum-week-label {
+  flex-shrink: 0;
+  padding: 7px 12px;
+  border: 1px solid #e1ebfa;
+  border-radius: 7px;
+  background: #edf4ff;
+  color: #2672c5;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.ds-curriculum-week-heading h4 {
+  margin: 0;
+  color: #17243b;
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+/* =========================================
+   TOPIC CARDS
+========================================= */
+
+.ds-curriculum-topics {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ds-curriculum-topic {
+  min-height: 67px;
+  padding: 12px 15px;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: #f3f7fa;
+
+  transition:
+    background 220ms ease,
+    border-color 220ms ease,
+    transform 220ms ease;
+}
+
+.ds-curriculum-topic:hover {
+  border-color: #e0ebf7;
+  background: #eef5fc;
+  transform: translateY(-1px);
+}
+
+/* BLUE TOPIC CIRCLE */
+
+.ds-curriculum-topic-icon {
+  flex-shrink: 0;
+  width: 13px;
+  height: 13px;
+  margin-top: 5px;
+  border: 2.5px solid #287bd0;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.ds-curriculum-topic h5 {
+  margin: 0 0 3px;
+  color: #17243a;
+  font-size: 14.5px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+
+.ds-curriculum-topic p {
+  margin: 0;
+  color: #697587;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+/* =========================================
+   WEEK OUTCOME
+========================================= */
+
+.ds-curriculum-outcome {
+  min-height: 48px;
+  margin-top: 13px;
+  padding: 9px 15px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  box-sizing: border-box;
+  border: 1px solid #1b365d;
+  border-radius: 9px;
+  background: #102344;
+
+  box-shadow: 0 3px 9px rgba(16, 35, 68, 0.08);
+}
+
+.ds-curriculum-outcome-icon {
+  flex-shrink: 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.ds-curriculum-outcome p {
+  margin: 0;
+  color: #fff;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.ds-curriculum-outcome strong {
+  color: #fff;
+  font-weight: 700;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ds-curriculum-section {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+
+  .ds-curriculum-layout {
+    grid-template-columns: 255px minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .ds-curriculum-module {
+    padding: 25px;
+  }
+
+  .ds-curriculum-module-header h3 {
+    font-size: 22px;
+  }
+
+  .ds-curriculum-nav-item {
+    min-height: 63px;
+    padding: 8px;
+    gap: 9px;
+  }
+
+  .ds-curriculum-nav-text strong {
+    font-size: 12.5px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .ds-curriculum-heading {
+    margin-bottom: 35px;
+  }
+
+  .ds-curriculum-heading h2 {
+    font-size: 34px;
+  }
+
+  .ds-curriculum-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .ds-curriculum-sidebar {
+    position: relative;
+    top: auto;
+    max-height: none;
+  }
+
+  .ds-curriculum-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+  }
+
+  .ds-curriculum-download {
+    max-width: 260px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .ds-curriculum-section {
+    padding: 38px 16px 55px;
+  }
+
+  .ds-curriculum-label {
+    min-height: 34px;
+    padding: 0 11px;
+    font-size: 12px;
+  }
+
+  .ds-curriculum-heading {
+    margin-bottom: 27px;
+  }
+
+  .ds-curriculum-heading h2 {
+    margin: 13px 0 15px;
+    font-size: 29px;
+  }
+
+  .ds-curriculum-heading p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .ds-curriculum-sidebar {
+    padding: 9px;
+    border-radius: 12px;
+  }
+
+  .ds-curriculum-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .ds-curriculum-nav-item {
+    min-height: 56px;
+  }
+
+  .ds-curriculum-module {
+    padding: 18px 15px;
+    border-radius: 12px;
+  }
+
+  .ds-curriculum-module-header {
+    gap: 10px;
+    padding-bottom: 14px;
+  }
+
+  .ds-curriculum-module-header h3 {
+    font-size: 19px;
+  }
+
+  .ds-curriculum-module-meta {
+    font-size: 11px;
+  }
+
+  .ds-curriculum-tool {
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .ds-curriculum-week {
+    padding-top: 18px;
+  }
+
+  .ds-curriculum-week-heading {
+    align-items: flex-start;
+    gap: 9px;
+  }
+
+  .ds-curriculum-week-label {
+    padding: 7px 9px;
+    font-size: 11px;
+  }
+
+  .ds-curriculum-week-heading h4 {
+    padding-top: 4px;
+    font-size: 14px;
+  }
+
+  .ds-curriculum-topic {
+    padding: 11px 10px;
+    gap: 10px;
+  }
+
+  .ds-curriculum-topic h5 {
+    font-size: 13px;
+  }
+
+  .ds-curriculum-topic p {
+    font-size: 12px;
+  }
+
+  .ds-curriculum-outcome {
+    padding: 9px 10px;
+  }
+
+  .ds-curriculum-outcome p {
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-curriculum-nav-item,
+  .ds-curriculum-nav-number,
+  .ds-curriculum-download,
+  .ds-curriculum-download span,
+  .ds-curriculum-module,
+  .ds-curriculum-topic {
+    transition: none;
+  }
+}

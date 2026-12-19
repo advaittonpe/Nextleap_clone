@@ -1,0 +1,358 @@
+
+.success-page {
+  width: 100%;
+  overflow: hidden;
+  color: #202d49;
+  background: #fff;
+}
+
+/* HERO */
+
+.success-hero {
+  min-height: 290px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 24px;
+  text-align: center;
+  background:
+    linear-gradient(115deg, rgba(91, 180, 239, 0.78), rgba(224, 239, 255, 0.88)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=85");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.success-hero::before,
+.success-hero::after {
+  content: "";
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  background: rgba(255, 255, 255, 0.17);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.success-hero::before {
+  left: -180px;
+  bottom: -260px;
+}
+
+.success-hero::after {
+  right: -180px;
+  top: -250px;
+}
+
+.success-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.success-hero h1 {
+  margin: 0 0 22px;
+  color: #172440;
+  font-size: clamp(36px, 4vw, 58px);
+  line-height: 1.15;
+  font-weight: 750;
+  letter-spacing: -1.5px;
+}
+
+.success-breadcrumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  color: #172440;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.success-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.success-breadcrumb a:hover {
+  color: #2164ee;
+}
+
+/* EXISTING COMPONENT SECTIONS */
+
+.success-testimonials,
+.success-whatsapp {
+  width: 100%;
+}
+
+/* COMMON SECTION HEADING */
+
+.success-section-heading {
+  max-width: 1000px;
+  margin: 0 auto 42px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.success-eyebrow {
+  display: inline-block;
+  margin-bottom: 19px;
+  padding: 9px 16px;
+  color: #68a7df;
+  border: 1px solid #d8e4f0;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.success-section-heading h2 {
+  max-width: 950px;
+  margin: 0 auto 25px;
+  color: #28131e;
+  font-size: clamp(30px, 3vw, 46px);
+  line-height: 1.2;
+  font-weight: 650;
+  letter-spacing: -0.8px;
+}
+
+.success-section-heading p {
+  max-width: 1000px;
+  margin: 0 auto;
+  color: #68717e;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* LEARNING JOURNEY */
+
+.success-journey {
+  padding: 75px 5% 85px;
+  background: #f2f4f6;
+}
+
+.success-journey-grid {
+  max-width: 1480px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: center;
+  gap: 25px;
+}
+
+.success-journey-card {
+  min-height: 335px;
+  padding: 35px 20px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  background: #fff;
+  border: 1px solid transparent;
+  border-radius: 22px;
+  box-shadow: 0 8px 30px rgba(25, 45, 75, 0.035);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.success-journey-card:nth-child(even) {
+  transform: translateY(28px);
+}
+
+.success-journey-card:hover {
+  transform: translateY(-8px);
+  border-color: #d5e4ff;
+  box-shadow: 0 18px 38px rgba(35, 92, 190, 0.12);
+}
+
+.success-journey-icon {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 20px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: linear-gradient(135deg, #1760ed, #4388f6);
+  border: 8px solid #edf3ff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #d6e4ff;
+}
+
+.success-step-number {
+  position: absolute;
+  top: -12px;
+  right: -13px;
+  width: 31px;
+  height: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1760ed;
+  background: #fff;
+  border: 2px solid #1760ed;
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.success-journey-card h3 {
+  margin: 0 0 16px;
+  color: #202d49;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.success-journey-card p {
+  margin: 0;
+  color: #737c88;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* LEARNER OUTCOMES */
+
+.success-outcomes {
+  padding: 85px 5% 90px;
+  background: #fff;
+}
+
+.success-outcomes-grid {
+  max-width: 1480px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.success-outcome-card {
+  min-height: 235px;
+  padding: 30px 32px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(120deg, #fff 65%, #f0f4ff);
+  border: 1px solid #e8ebf0;
+  border-radius: 24px;
+  box-shadow: 0 8px 25px rgba(25, 45, 75, 0.035);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.success-outcome-card:hover {
+  transform: translateY(-6px);
+  border-color: #c9dcff;
+  box-shadow: 0 18px 38px rgba(35, 92, 190, 0.1);
+}
+
+.success-outcome-icon {
+  width: 88px;
+  height: 88px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: linear-gradient(135deg, #1760ed, #4388f6);
+  border: 8px solid #edf3ff;
+  border-radius: 22px;
+  box-shadow: 0 0 0 1px #d5e4ff;
+}
+
+.success-outcome-card h3 {
+  margin: 0 0 15px;
+  color: #202d49;
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.success-outcome-card p {
+  margin: 0;
+  color: #737c88;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .success-journey-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .success-journey-card:nth-child(even) {
+    transform: none;
+  }
+
+  .success-outcomes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .success-hero {
+    min-height: 230px;
+    padding: 45px 18px;
+  }
+
+  .success-hero h1 {
+    font-size: 34px;
+    letter-spacing: -0.7px;
+  }
+
+  .success-breadcrumb {
+    font-size: 14px;
+  }
+
+  .success-journey,
+  .success-outcomes {
+    padding: 55px 18px;
+  }
+
+  .success-section-heading {
+    margin-bottom: 32px;
+    padding: 0 5px;
+  }
+
+  .success-eyebrow {
+    font-size: 15px;
+  }
+
+  .success-section-heading h2 {
+    font-size: 29px;
+  }
+
+  .success-section-heading p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .success-journey-grid,
+  .success-outcomes-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .success-journey-card {
+    min-height: auto;
+    padding: 30px 24px;
+  }
+
+  .success-journey-card h3 {
+    font-size: 21px;
+  }
+
+  .success-outcome-card {
+    min-height: auto;
+    padding: 26px;
+  }
+
+  .success-outcome-card h3 {
+    font-size: 21px;
+  }
+}

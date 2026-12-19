@@ -1,0 +1,351 @@
+
+/* =========================================
+   DATA ANALYTICS PAGE
+========================================= */
+
+.data-analytics-page {
+  width: 100%;
+  min-height: 100vh;
+  padding-bottom: 100px;
+  overflow-x: clip;
+  overflow-y: visible;
+  color: #101a36;
+}
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.da-hero {
+  position: relative;
+  width: 100%;
+  padding: 65px 3.8% 0;
+  background:
+    radial-gradient(
+      ellipse at 20% 85%,
+      rgba(109, 221, 211, 0.42),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 85% 75%,
+      rgba(105, 211, 215, 0.38),
+      transparent 45%
+    ),
+    linear-gradient(
+      115deg,
+      #f4fcfa 0%,
+      #e3f8f4 55%,
+      #d8f3f0 100%
+    );
+}
+
+/* =========================================
+   HERO TOP CONTENT
+========================================= */
+
+.da-hero-top {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 6%;
+
+  align-items: start;
+}
+
+.da-hero-top h1 {
+  margin: 0;
+  color: #202b49;
+
+  font-size: clamp(42px, 4vw, 72px);
+  line-height: 1.13;
+  font-weight: 500;
+  letter-spacing: -1.8px;
+
+  text-align: center;
+}
+
+/* DESCRIPTION */
+
+.da-hero-intro {
+  padding-top: 12px;
+}
+
+.da-hero-intro p {
+  margin: 0 0 32px;
+  color: #111;
+
+  font-size: clamp(17px, 1.35vw, 24px);
+  line-height: 1.7;
+}
+
+/* =========================================
+   HERO BUTTONS
+========================================= */
+
+.da-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.da-button {
+  min-height: 65px;
+  padding: 0 32px;
+
+  border-radius: 10px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.da-button:hover {
+  transform: translateY(-2px);
+}
+
+.da-button-light {
+  background: #fff;
+  color: #111;
+}
+
+.da-button-light span {
+  margin-left: 6px;
+  font-size: 23px;
+}
+
+.da-button-blue {
+  background: #5798dc;
+  color: #fff;
+}
+
+/* =========================================
+   HERO VISUALS
+========================================= */
+
+.da-hero-visuals {
+  position: relative;
+
+  width: 100%;
+  max-width: 1750px;
+  min-height: 625px;
+
+  margin: 100px auto 0;
+
+  display: grid;
+  grid-template-columns: 24% 1fr;
+  gap: 10.5%;
+
+  align-items: start;
+}
+
+/* =========================================
+   COURSE HIGHLIGHTS CARD
+========================================= */
+
+.da-highlights {
+  position: relative;
+  z-index: 2;
+
+  min-height: 355px;
+  padding: 72px 38px;
+
+  border-radius: 12px;
+
+  color: white;
+
+  background:
+    repeating-linear-gradient(
+      125deg,
+      transparent 0px,
+      transparent 17px,
+      rgba(255, 255, 255, 0.08) 19px,
+      transparent 22px
+    ),
+    linear-gradient(
+      135deg,
+      #293bba,
+      #0759a9
+    );
+}
+
+.da-highlights h2 {
+  margin: 0 0 28px;
+
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 650;
+}
+
+.da-highlights ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.da-highlights li {
+  margin-bottom: 13px;
+
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+/* =========================================
+   MAIN HERO IMAGE
+========================================= */
+
+.da-hero-image {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  height: 625px;
+
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.da-hero-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+/* =========================================
+   NEXT SECTION WHITE BACKGROUND
+========================================= */
+
+.da-next-section {
+  position: relative;
+  z-index: 1;
+
+  min-height: 350px;
+
+  margin-top: -170px;
+  padding-top: 200px;
+
+  background: #fff;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+  .da-hero {
+    padding: 55px 4% 0;
+  }
+
+  .da-hero-top {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .da-hero-top h1 {
+    text-align: left;
+  }
+
+  .da-hero-visuals {
+    grid-template-columns: 32% 1fr;
+    gap: 4%;
+    margin-top: 60px;
+  }
+
+  .da-highlights {
+    padding: 35px 22px;
+  }
+
+  .da-hero-image {
+    height: 480px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+  .da-hero {
+    padding: 38px 20px 0;
+  }
+
+  .da-hero-top {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .da-hero-top h1 {
+    font-size: 38px;
+    letter-spacing: -1px;
+    text-align: left;
+  }
+
+  .da-hero-intro {
+    padding-top: 0;
+  }
+
+  .da-hero-intro p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .da-hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .da-button {
+    width: 100%;
+    min-height: 54px;
+    font-size: 16px;
+  }
+
+  .da-hero-visuals {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    margin-top: 55px;
+    padding-bottom: 30px;
+
+    min-height: auto;
+  }
+
+  .da-highlights {
+    width: 100%;
+    min-height: auto;
+    padding: 30px;
+  }
+
+  .da-highlights h2 {
+    font-size: 25px;
+  }
+
+  .da-highlights li {
+    font-size: 16px;
+  }
+
+  .da-hero-image {
+    width: 100%;
+    height: 300px;
+  }
+
+  .da-next-section {
+    margin-top: 0;
+    padding-top: 40px;
+  }
+}

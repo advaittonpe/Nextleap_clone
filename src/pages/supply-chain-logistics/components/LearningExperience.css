@@ -1,0 +1,417 @@
+
+/* =========================================
+   LEARNING EXPERIENCE SECTION
+========================================= */
+
+.sc-learning {
+  position: relative;
+  width: 100%;
+  padding: 55px 0 65px;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 95% 100%,
+      rgba(210, 174, 242, 0.28),
+      transparent 34%
+    ),
+    radial-gradient(
+      ellipse at 65% 75%,
+      rgba(174, 215, 245, 0.22),
+      transparent 40%
+    ),
+    #f8f9fb;
+}
+
+.sc-learning-container {
+  width: calc(100% - 156px);
+  max-width: 1474px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.95fr 2.05fr;
+  gap: 62px;
+  align-items: stretch;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.sc-learning-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sc-learning-intro {
+  max-width: 760px;
+}
+
+.sc-learning-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 9px 15px;
+  margin-bottom: 14px;
+
+  border: 1px solid #d3e0ee;
+  border-radius: 5px;
+
+  color: #69a9e2;
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: 0.2px;
+}
+
+.sc-learning-intro h2 {
+  margin: 0 0 20px;
+
+  color: #29121f;
+  font-size: clamp(32px, 3vw, 44px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+.sc-learning-intro p {
+  max-width: 440px;
+  margin: 0;
+
+  color: #68717d;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* =========================================
+   DURATION / 14 WEEKENDS
+========================================= */
+
+.sc-learning-duration {
+  margin-top: 65px;
+}
+
+.sc-learning-divider {
+  width: 100%;
+  height: 1px;
+  margin-bottom: 18px;
+
+  background: #cbddea;
+}
+
+.sc-learning-duration h3 {
+  margin: 0;
+
+  color: #69a9e2;
+  font-size: 96px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -4px;
+}
+
+.sc-learning-duration p {
+  margin: 10px 0 0;
+
+  color: #29121f;
+  font-size: 17px;
+  font-weight: 650;
+}
+
+/* =========================================
+   FEATURE CARDS
+========================================= */
+
+.sc-learning-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+.sc-learning-card {
+  position: relative;
+  isolation: isolate;
+  min-width: 0;
+  min-height: 370px;
+
+  padding: 45px 28px 30px;
+  overflow: hidden;
+  border-radius: 11px;
+
+  background: #ffffff;
+  color: #28121f;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  cursor: pointer;
+  outline: none;
+
+  transition:
+    background 0.55s ease,
+    color 0.55s ease,
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.sc-learning-card:hover,
+.sc-learning-card:focus-visible {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(25, 40, 65, 0.12);
+}
+
+/* Active dark card */
+
+.sc-learning-card-dark {
+  background: #303b3c;
+  color: #ffffff;
+}
+
+/* Animated wave */
+
+.sc-learning-card-dark::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+
+  width: 260px;
+  height: 260px;
+
+  right: -125px;
+  bottom: -75px;
+
+  border-radius: 50%;
+
+  background:
+    repeating-radial-gradient(
+      ellipse at center,
+      transparent 0px,
+      transparent 5px,
+      rgba(29, 180, 230, 0.65) 6px,
+      transparent 7px,
+      transparent 10px
+    );
+
+  transform: rotate(-25deg);
+  pointer-events: none;
+
+  animation: sc-wave-appear 0.7s ease;
+}
+
+@keyframes sc-wave-appear {
+  from {
+    opacity: 0;
+    transform: rotate(-25deg) scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: rotate(-25deg) scale(1);
+  }
+}
+
+/* =========================================
+   CARD ICONS
+========================================= */
+
+.sc-learning-icon {
+  position: relative;
+  z-index: 1;
+
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  color: #8270ef;
+
+  transition: color 0.4s ease;
+}
+
+.sc-learning-card-dark .sc-learning-icon {
+  color: #ffffff;
+}
+
+/* =========================================
+   CARD TEXT
+========================================= */
+
+.sc-learning-card-content {
+  position: relative;
+  z-index: 1;
+}
+
+.sc-learning-card h3 {
+  max-width: 260px;
+  margin: 0 0 15px;
+
+  color: inherit;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.3px;
+
+  transition: color 0.4s ease;
+}
+
+.sc-learning-card p {
+  margin: 0;
+
+  color: #69717b;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+
+  transition: color 0.4s ease;
+}
+
+.sc-learning-card-dark p {
+  color: #ffffff;
+}
+
+/* =========================================
+   RESPONSIVE - LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .sc-learning-container {
+    width: calc(100% - 80px);
+    grid-template-columns: 0.9fr 2.1fr;
+    gap: 35px;
+  }
+
+  .sc-learning-cards {
+    gap: 16px;
+  }
+
+  .sc-learning-card {
+    padding: 35px 22px 25px;
+    min-height: 350px;
+  }
+
+  .sc-learning-card h3 {
+    font-size: 21px;
+  }
+
+  .sc-learning-card p {
+    font-size: 15px;
+  }
+
+  .sc-learning-duration h3 {
+    font-size: 82px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .sc-learning {
+    padding: 55px 0;
+  }
+
+  .sc-learning-container {
+    width: calc(100% - 48px);
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .sc-learning-left {
+    gap: 35px;
+  }
+
+  .sc-learning-intro h2 {
+    max-width: 650px;
+    font-size: 38px;
+  }
+
+  .sc-learning-intro p {
+    max-width: 650px;
+  }
+
+  .sc-learning-duration {
+    margin-top: 0;
+  }
+
+  .sc-learning-duration h3 {
+    font-size: 76px;
+  }
+
+  .sc-learning-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .sc-learning-card {
+    min-height: 330px;
+    padding: 30px 18px 25px;
+  }
+
+  .sc-learning-card h3 {
+    font-size: 19px;
+  }
+
+  .sc-learning-card p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .sc-learning {
+    padding: 40px 0;
+  }
+
+  .sc-learning-container {
+    width: calc(100% - 36px);
+    gap: 30px;
+  }
+
+  .sc-learning-label {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .sc-learning-intro h2 {
+    font-size: 30px;
+    line-height: 1.25;
+  }
+
+  .sc-learning-intro p {
+    font-size: 15px;
+  }
+
+  .sc-learning-duration h3 {
+    font-size: 68px;
+  }
+
+  .sc-learning-duration p {
+    font-size: 15px;
+  }
+
+  .sc-learning-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .sc-learning-card {
+    min-height: 260px;
+    padding: 30px 25px;
+  }
+
+  .sc-learning-card h3 {
+    font-size: 22px;
+  }
+
+  .sc-learning-card p {
+    font-size: 15px;
+  }
+}

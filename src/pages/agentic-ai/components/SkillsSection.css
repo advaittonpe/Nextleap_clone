@@ -1,0 +1,404 @@
+
+/* =========================================
+   NEXTLEAP - AGENTIC AI SKILLS SECTION
+========================================= */
+
+.agentic-skills {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 48px 0 52px;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 5%,
+      rgba(73, 67, 159, 0.38) 0%,
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(64, 29, 132, 0.36) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 55% 50%,
+      rgba(15, 72, 77, 0.22) 0%,
+      transparent 55%
+    ),
+    linear-gradient(
+      112deg,
+      #11172e 0%,
+      #091e29 48%,
+      #11152f 100%
+    );
+}
+
+/* BACKGROUND DECORATION */
+
+.agentic-skills::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 520px;
+  height: 520px;
+  top: -300px;
+  left: 28%;
+  border-radius: 50%;
+  background: rgba(83, 151, 180, 0.08);
+  filter: blur(90px);
+  pointer-events: none;
+}
+
+.agentic-skills::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 420px;
+  height: 420px;
+  right: -180px;
+  bottom: -220px;
+  border-radius: 50%;
+  background: rgba(91, 73, 189, 0.16);
+  filter: blur(75px);
+  pointer-events: none;
+}
+
+/* MAIN CONTAINER */
+
+.agentic-skills-container {
+  width: 82%;
+  max-width: 1340px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.agentic-skills-header {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 80px;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+/* LABEL */
+
+.agentic-skills-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 41px;
+  padding: 0 15px;
+  margin-bottom: 15px;
+
+  border: 1px solid rgba(132, 177, 221, 0.28);
+  border-radius: 5px;
+
+  background: rgba(255, 255, 255, 0.025);
+  color: #80b9ef;
+
+  font-size: 19px;
+  font-weight: 550;
+  letter-spacing: 0.2px;
+}
+
+/* MAIN HEADING */
+
+.agentic-skills-heading h2 {
+  max-width: 760px;
+  margin: 0;
+
+  color: #f7f8fc;
+  font-size: clamp(36px, 3vw, 44px);
+  font-weight: 600;
+  line-height: 1.17;
+  letter-spacing: -1.1px;
+}
+
+/* INTRODUCTION */
+
+.agentic-skills-intro {
+  max-width: 540px;
+  margin: 35px 0 0 auto;
+
+  color: #dce5ed;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.05px;
+}
+
+/* =========================================
+   SKILLS TIMELINE
+========================================= */
+
+.agentic-skills-timeline {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 70px;
+
+  width: 100%;
+}
+
+/* HORIZONTAL CONNECTING LINE */
+
+.agentic-skills-line {
+  position: absolute;
+  top: 24px;
+  left: 0;
+  right: 0;
+
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(183, 199, 222, 0.28),
+    rgba(183, 199, 222, 0.2),
+    rgba(183, 199, 222, 0.28)
+  );
+}
+
+/* INDIVIDUAL COLUMN */
+
+.agentic-skill-column {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+/* NUMBER BOX */
+
+.agentic-skill-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 63px;
+  height: 64px;
+  margin-bottom: 70px;
+
+  box-sizing: border-box;
+  border: 1px solid rgba(160, 185, 214, 0.3);
+  border-radius: 11px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(16, 37, 49, 0.98),
+    rgba(12, 29, 43, 0.98)
+  );
+
+  color: #f5f8fc;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1;
+
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+
+  box-shadow:
+    0 5px 15px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+  transition:
+    border-color 250ms ease,
+    background 250ms ease,
+    box-shadow 250ms ease;
+}
+
+/* SUBTLE NUMBER HOVER */
+
+.agentic-skill-column:hover .agentic-skill-number {
+  border-color: rgba(126, 183, 232, 0.65);
+  box-shadow:
+    0 5px 18px rgba(0, 0, 0, 0.18),
+    0 0 15px rgba(82, 153, 215, 0.1);
+}
+
+/* COLUMN TITLE */
+
+.agentic-skill-column h3 {
+  max-width: 390px;
+  margin: 0 0 16px;
+
+  color: #f6f7fb;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.45px;
+}
+
+/* COLUMN DESCRIPTION */
+
+.agentic-skill-column p {
+  max-width: 420px;
+  margin: 0;
+
+  color: #d3dce5;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+  letter-spacing: 0.05px;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .agentic-skills-container {
+    width: 88%;
+  }
+
+  .agentic-skills-header {
+    gap: 45px;
+  }
+
+  .agentic-skills-timeline {
+    column-gap: 42px;
+  }
+
+  .agentic-skills-heading h2 {
+    font-size: 38px;
+  }
+
+  .agentic-skill-number {
+    margin-bottom: 58px;
+  }
+
+  .agentic-skill-column h3 {
+    font-size: 21px;
+  }
+
+  .agentic-skill-column p {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .agentic-skills {
+    padding: 55px 0 60px;
+  }
+
+  .agentic-skills-header {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-bottom: 42px;
+  }
+
+  .agentic-skills-intro {
+    max-width: 680px;
+    margin: 0;
+  }
+
+  .agentic-skills-timeline {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .agentic-skills-line {
+    display: none;
+  }
+
+  .agentic-skill-column {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr);
+    column-gap: 25px;
+    align-items: start;
+  }
+
+  .agentic-skill-number {
+    grid-row: span 2;
+    margin: 0;
+  }
+
+  .agentic-skill-column h3 {
+    max-width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .agentic-skill-column p {
+    max-width: 100%;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .agentic-skills {
+    padding: 42px 0 48px;
+  }
+
+  .agentic-skills-container {
+    width: 90%;
+  }
+
+  .agentic-skills-label {
+    min-height: 35px;
+    padding: 0 11px;
+    margin-bottom: 13px;
+    font-size: 14px;
+  }
+
+  .agentic-skills-heading h2 {
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -0.6px;
+  }
+
+  .agentic-skills-intro {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .agentic-skills-header {
+    margin-bottom: 32px;
+  }
+
+  .agentic-skills-timeline {
+    gap: 30px;
+  }
+
+  .agentic-skill-column {
+    grid-template-columns: 52px minmax(0, 1fr);
+    column-gap: 16px;
+  }
+
+  .agentic-skill-number {
+    width: 49px;
+    height: 53px;
+    font-size: 20px;
+    border-radius: 8px;
+  }
+
+  .agentic-skill-column h3 {
+    margin-bottom: 9px;
+    font-size: 19px;
+    line-height: 1.35;
+  }
+
+  .agentic-skill-column p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .agentic-skill-number {
+    transition: none;
+  }
+}
