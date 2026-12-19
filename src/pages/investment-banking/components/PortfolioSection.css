@@ -1,0 +1,488 @@
+
+/* =========================================
+   INVESTMENT BANKING - DEAL PORTFOLIO
+   STICKY OVERLAPPING PROJECT SHOWCASE
+========================================= */
+
+.ib-portfolio-section {
+  position: relative;
+  width: 100%;
+  padding: 65px 0 100px;
+  background: #f1f2f4;
+  overflow: clip;
+  box-sizing: border-box;
+}
+
+.ib-portfolio-container {
+  width: 82%;
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   INTRO
+========================================= */
+
+.ib-portfolio-heading {
+  width: 100%;
+  margin: 0 auto 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ib-portfolio-heading h2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  margin: 0;
+  color: #28131f;
+
+  font-size: clamp(64px, 7.3vw, 118px);
+  font-weight: 750;
+  line-height: 0.99;
+  letter-spacing: -4px;
+  text-align: center;
+}
+
+.ib-portfolio-heading h2 span {
+  background: linear-gradient(
+    105deg,
+    #4d96dc 5%,
+    #79b8f1 55%,
+    #a0d0f7 100%
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #69a9e7;
+}
+
+.ib-portfolio-heading p {
+  width: 100%;
+  max-width: 665px;
+  margin: 28px 0 0;
+
+  color: #626b78;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+  text-align: left;
+}
+
+/* =========================================
+   PROJECT STACK
+========================================= */
+
+.ib-portfolio-stack {
+  position: relative;
+  width: 100%;
+  padding-bottom: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  overflow: visible;
+}
+
+/* =========================================
+   PROJECT CARD
+========================================= */
+
+.ib-portfolio-card {
+  position: sticky;
+  top: 190px;
+
+  width: 100%;
+  min-height: 500px;
+
+  display: grid;
+  grid-template-columns: 2fr 0.96fr;
+
+  overflow: hidden;
+  border-radius: 11px;
+
+  background: #101113;
+  box-shadow:
+    0 8px 24px rgba(20, 29, 45, 0.09),
+    0 2px 5px rgba(20, 29, 45, 0.04);
+
+  transform-origin: center top;
+  transition:
+    box-shadow 350ms ease,
+    border-radius 350ms ease;
+}
+
+/* LATER CARDS APPEAR ABOVE EARLIER CARDS */
+
+.ib-portfolio-card:nth-child(1) {
+  z-index: 1;
+}
+
+.ib-portfolio-card:nth-child(2) {
+  z-index: 2;
+}
+
+.ib-portfolio-card:nth-child(3) {
+  z-index: 3;
+}
+
+/* =========================================
+   PROJECT IMAGE
+========================================= */
+
+.ib-portfolio-image {
+  position: relative;
+  min-width: 0;
+  min-height: 500px;
+  overflow: hidden;
+  background: #151a22;
+}
+
+.ib-portfolio-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition:
+    transform 800ms cubic-bezier(0.2, 0.7, 0.2, 1),
+    filter 500ms ease;
+}
+
+.ib-portfolio-card:hover .ib-portfolio-image img {
+  transform: scale(1.035);
+  filter: brightness(1.04);
+}
+
+/* =========================================
+   PROJECT INFORMATION PANEL
+========================================= */
+
+.ib-portfolio-info {
+  position: relative;
+  min-width: 0;
+  min-height: 500px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  padding: 48px 48px 52px;
+  box-sizing: border-box;
+
+  overflow: hidden;
+  border-left: 1px solid rgba(255, 255, 255, 0.35);
+
+  background:
+    linear-gradient(
+      145deg,
+      #171719 0%,
+      #101113 55%,
+      #080b10 100%
+    );
+
+  color: #fff;
+}
+
+/* =========================================
+   DECORATIVE BLUE WAVE
+========================================= */
+
+.ib-portfolio-info::before {
+  content: "";
+  position: absolute;
+  width: 310px;
+  height: 390px;
+
+  right: -130px;
+  bottom: -145px;
+
+  opacity: 0.65;
+  pointer-events: none;
+
+  background:
+    repeating-radial-gradient(
+      ellipse at 50% 50%,
+      transparent 0,
+      transparent 8px,
+      rgba(0, 147, 220, 0.55) 9px,
+      transparent 10px,
+      transparent 13px
+    );
+
+  transform: rotate(-25deg);
+
+  mask-image: linear-gradient(
+    to left,
+    #000 0%,
+    rgba(0, 0, 0, 0.8) 55%,
+    transparent 100%
+  );
+
+  -webkit-mask-image: linear-gradient(
+    to left,
+    #000 0%,
+    rgba(0, 0, 0, 0.8) 55%,
+    transparent 100%
+  );
+}
+
+/* =========================================
+   PROJECT TAGS
+========================================= */
+
+.ib-portfolio-tags {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.ib-portfolio-tags span {
+  min-height: 34px;
+  padding: 0 12px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #70b4eb;
+  border-radius: 8px;
+
+  color: #fff;
+  background: rgba(255, 255, 255, 0.025);
+
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* =========================================
+   PROJECT TITLE
+========================================= */
+
+.ib-portfolio-info h3 {
+  position: relative;
+  z-index: 2;
+
+  max-width: 370px;
+  margin: 0;
+
+  color: #fff;
+  font-size: clamp(23px, 1.8vw, 29px);
+  font-weight: 650;
+  line-height: 1.22;
+  letter-spacing: -0.55px;
+}
+
+/* =========================================
+   PROJECT DESCRIPTION
+========================================= */
+
+.ib-portfolio-info p {
+  position: relative;
+  z-index: 2;
+
+  margin-top: auto;
+  padding-top: 45px;
+
+  color: #f0f0f0;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ib-portfolio-container {
+    width: 88%;
+  }
+
+  .ib-portfolio-card {
+    min-height: 430px;
+    top: 175px;
+    grid-template-columns: 1.7fr 1fr;
+  }
+
+  .ib-portfolio-image,
+  .ib-portfolio-image img,
+  .ib-portfolio-info {
+    min-height: 430px;
+  }
+
+  .ib-portfolio-info {
+    padding: 38px 30px 40px;
+  }
+
+  .ib-portfolio-info h3 {
+    font-size: 24px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .ib-portfolio-section {
+    padding: 50px 0 70px;
+  }
+
+  .ib-portfolio-container {
+    width: 90%;
+  }
+
+  .ib-portfolio-heading h2 {
+    font-size: clamp(54px, 10vw, 78px);
+    letter-spacing: -2.5px;
+  }
+
+  .ib-portfolio-heading p {
+    max-width: 600px;
+    margin-top: 22px;
+    font-size: 15px;
+  }
+
+  .ib-portfolio-stack {
+    gap: 20px;
+  }
+
+  .ib-portfolio-card {
+    top: 155px;
+    grid-template-columns: 1.25fr 1fr;
+    min-height: 360px;
+  }
+
+  .ib-portfolio-image,
+  .ib-portfolio-image img,
+  .ib-portfolio-info {
+    min-height: 360px;
+  }
+
+  .ib-portfolio-info {
+    padding: 30px 23px;
+  }
+
+  .ib-portfolio-tags {
+    gap: 7px;
+    margin-bottom: 22px;
+  }
+
+  .ib-portfolio-tags span {
+    min-height: 30px;
+    padding: 0 9px;
+    font-size: 13px;
+  }
+
+  .ib-portfolio-info h3 {
+    font-size: 20px;
+  }
+
+  .ib-portfolio-info p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .ib-portfolio-section {
+    padding: 40px 0 55px;
+  }
+
+  .ib-portfolio-container {
+    width: 91%;
+  }
+
+  .ib-portfolio-heading h2 {
+    font-size: clamp(43px, 12vw, 61px);
+    letter-spacing: -1.8px;
+  }
+
+  .ib-portfolio-heading p {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .ib-portfolio-stack {
+    gap: 18px;
+  }
+
+  .ib-portfolio-card {
+    position: relative;
+    top: auto;
+
+    display: flex;
+    flex-direction: column;
+
+    min-height: auto;
+    border-radius: 10px;
+  }
+
+  .ib-portfolio-image {
+    width: 100%;
+    height: 245px;
+    min-height: 245px;
+  }
+
+  .ib-portfolio-image img {
+    min-height: 245px;
+  }
+
+  .ib-portfolio-info {
+    width: 100%;
+    min-height: 270px;
+    padding: 27px 24px 30px;
+    border-left: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .ib-portfolio-tags {
+    margin-bottom: 20px;
+  }
+
+  .ib-portfolio-info h3 {
+    max-width: 100%;
+    font-size: 23px;
+  }
+
+  .ib-portfolio-info p {
+    margin-top: 35px;
+    padding-top: 0;
+    font-size: 13px;
+  }
+
+  .ib-portfolio-info::before {
+    width: 220px;
+    height: 270px;
+    right: -100px;
+    bottom: -120px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ib-portfolio-card,
+  .ib-portfolio-image img {
+    transition: none;
+  }
+}

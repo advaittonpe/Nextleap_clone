@@ -1,0 +1,821 @@
+
+/* =========================================
+   LANGUAGE COURSES PAGE
+========================================= */
+
+.language-page {
+  color: #14243d;
+  background: #fff;
+  font-family: inherit;
+}
+
+.language-page * {
+  box-sizing: border-box;
+}
+
+.language-container {
+  width: min(1086px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.language-hero {
+  background: #f3f6ff;
+  background-image: radial-gradient(
+    circle at 80% 10%,
+    rgba(220, 230, 255, 0.55),
+    transparent 38%
+  );
+  padding: 24px 0 65px;
+}
+
+.language-breadcrumb {
+  display: flex;
+  gap: 12px;
+  color: #65738a;
+  font-size: 13px;
+  margin-bottom: 35px;
+}
+
+.language-breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.language-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.language-hero-content {
+  padding: 65px 0;
+}
+
+.language-eyebrow {
+  display: block;
+  color: #315cdb;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.language-hero-content h1 {
+  font-size: clamp(42px, 4.4vw, 62px);
+  line-height: 1.06;
+  letter-spacing: -2px;
+  margin: 18px 0;
+  font-weight: 750;
+}
+
+.language-hero-content > p {
+  color: #69788f;
+  font-size: 19px;
+  line-height: 1.6;
+  margin: 0 0 26px;
+}
+
+.language-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.language-primary-btn,
+.language-secondary-btn {
+  border: 0;
+  border-radius: 9px;
+  padding: 16px 20px;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.language-primary-btn {
+  color: #fff;
+  background: #3159df;
+}
+
+.language-primary-btn:hover {
+  background: #2448c5;
+}
+
+.language-secondary-btn {
+  color: #14243d;
+  background: #fff;
+  border: 1px solid #d4dbe8;
+}
+
+.language-secondary-btn:hover {
+  border-color: #3159df;
+}
+
+.language-hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 25px;
+  color: #53627b;
+  font-size: 14px;
+}
+
+.language-before-card {
+  background: #fff;
+  border: 1px solid #e7eaf0;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 18px 50px rgba(25, 42, 75, 0.1);
+}
+
+.language-before-card h3 {
+  font-size: 22px;
+  margin: 0 0 18px;
+}
+
+.language-before-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.language-before-card li {
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0f5;
+  color: #53627b;
+  font-size: 15px;
+}
+
+.language-before-card li:last-child {
+  border-bottom: 0;
+}
+
+/* =========================================
+   COMMON SECTIONS
+========================================= */
+
+.language-section {
+  padding: 75px 0;
+}
+
+.language-section h2,
+.language-how-section h2 {
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1.16;
+  letter-spacing: -1.2px;
+  margin: 0 0 20px;
+}
+
+.language-section-description {
+  color: #6c7a90;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 720px;
+  margin: 0 0 32px;
+}
+
+/* =========================================
+   LEARNING GOALS
+========================================= */
+
+.language-goals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.language-goal-card {
+  background: #fff;
+  border: 1px solid #e1e5ec;
+  border-radius: 15px;
+  padding: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.language-goal-card:hover,
+.language-course-card:hover,
+.language-batch-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(25, 42, 75, 0.08);
+}
+
+.language-tag {
+  display: inline-flex;
+  background: #eff3ff;
+  color: #315cce;
+  border-radius: 30px;
+  padding: 6px 11px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.language-goal-card h3 {
+  font-size: 19px;
+  line-height: 1.3;
+  margin: 0 0 10px;
+}
+
+.language-goal-card p {
+  color: #6d788b;
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.language-goal-card a,
+.language-course-card > a {
+  display: inline-block;
+  color: #315cce;
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+  margin-top: 18px;
+}
+
+.language-goal-card a:hover,
+.language-course-card > a:hover {
+  color: #6549df;
+}
+
+/* =========================================
+   COURSE CARDS
+========================================= */
+
+.language-course-section {
+  background: #f5f7fc;
+}
+
+.language-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.language-course-card {
+  background: #fff;
+  border: 1px solid #e1e5ec;
+  border-radius: 16px;
+  padding: 26px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.language-course-card .language-eyebrow {
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+
+.language-course-card h3 {
+  font-size: 26px;
+  margin: 0 0 10px;
+}
+
+.language-course-card > p {
+  color: #6d788b;
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0 0 22px;
+}
+
+.language-course-card h4 {
+  color: #17263d;
+  font-size: 12px;
+  letter-spacing: 0.7px;
+  margin: 20px 0 12px;
+}
+
+.language-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.language-pills span {
+  display: inline-flex;
+  background: #eff3ff;
+  color: #315cce;
+  border-radius: 30px;
+  padding: 7px 11px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.language-pills.exam-pills span {
+  background: #f4f5f9;
+  color: #59677e;
+}
+
+/* =========================================
+   HOW IT WORKS
+========================================= */
+
+.language-how-section {
+  background: #101a43;
+  color: #fff;
+  padding: 75px 0;
+}
+
+.language-how-section .language-eyebrow {
+  color: #9fb5ff;
+}
+
+.language-how-section h2 {
+  color: #fff;
+  margin-bottom: 32px;
+}
+
+.language-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.language-step-card {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 15px;
+  padding: 22px;
+  min-height: 190px;
+}
+
+.language-step-number {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  color: #fff;
+  font-weight: 800;
+  border-radius: 10px;
+  background: linear-gradient(120deg, #315cdd, #7650e8);
+  margin-bottom: 15px;
+}
+
+.language-step-card h3 {
+  font-size: 18px;
+  margin: 0 0 8px;
+  color: #fff;
+}
+
+.language-step-card p {
+  color: #d0d8ee;
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* =========================================
+   BATCHES
+========================================= */
+
+.language-batches-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.language-batch-card {
+  background: #fff;
+  border: 1px solid #e1e5ec;
+  border-radius: 15px;
+  padding: 22px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.language-batch-card h3 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+.language-batch-card strong {
+  display: block;
+  color: #315cce;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.language-batch-card p {
+  color: #6d788b;
+  font-size: 14px;
+  line-height: 1.65;
+  margin: 12px 0 0;
+}
+
+/* =========================================
+   FEES
+========================================= */
+
+.language-fees-section {
+  background: #f5f7fc;
+}
+
+.language-fees-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.language-fee-card {
+  background: #fff;
+  border: 1px solid #e1e5ec;
+  border-radius: 15px;
+  padding: 22px;
+}
+
+.language-fee-card h3 {
+  font-size: 22px;
+  margin: 0 0 18px;
+}
+
+.language-fee-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+  color: #53627b;
+}
+
+.language-fee-row strong {
+  color: #17263d;
+}
+
+.language-fee-row button,
+.language-fee-details {
+  border: 0;
+  background: transparent;
+  color: #315cce;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.language-fee-row button:hover,
+.language-fee-details:hover {
+  color: #6549df;
+}
+
+.language-fee-details {
+  margin-top: 18px;
+}
+
+.language-fee-benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.language-fee-benefits span {
+  background: #eff3ff;
+  color: #315cce;
+  border-radius: 30px;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+/* =========================================
+   FAQ
+========================================= */
+
+.language-faq-section {
+  background: #f5f7fc;
+}
+
+.language-faq-container {
+  width: min(830px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.language-faq-container h2 {
+  margin-bottom: 28px;
+}
+
+.language-faq-item {
+  border-bottom: 1px solid #e0e4eb;
+}
+
+.language-faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 20px 0;
+  border: 0;
+  background: transparent;
+  color: #17263d;
+  font: inherit;
+  font-weight: 750;
+  text-align: left;
+  cursor: pointer;
+}
+
+.language-faq-question span:last-child {
+  font-size: 20px;
+  margin-left: 16px;
+}
+
+.language-faq-question:hover {
+  color: #315cce;
+}
+
+.language-faq-answer {
+  color: #65738a;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0 25px 20px 0;
+}
+
+/* =========================================
+   DEMO BOOKING SECTION
+========================================= */
+
+.language-demo-section {
+  background: #101a43;
+  color: #fff;
+  padding: 75px 0;
+}
+
+.language-demo-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.language-demo-content .language-eyebrow {
+  color: #9fb5ff;
+}
+
+.language-demo-content h2 {
+  font-size: clamp(32px, 3vw, 43px);
+  line-height: 1.15;
+  letter-spacing: -1px;
+  margin: 15px 0;
+  color: #fff;
+}
+
+.language-demo-content > p {
+  color: #d0d8ee;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.language-demo-content ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+.language-demo-content li {
+  color: #e0e7fa;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 13px;
+}
+
+.language-demo-form {
+  background: #fff;
+  color: #14243d;
+  border: 1px solid #e7eaf0;
+  border-radius: 16px;
+  padding: 26px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.15);
+}
+
+.language-demo-form h3 {
+  font-size: 22px;
+  margin: 0 0 5px;
+}
+
+.language-demo-form > p {
+  color: #69788f;
+  font-size: 14px;
+  margin: 0 0 20px;
+}
+
+.language-demo-form label {
+  display: block;
+  color: #1b2a40;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 14px 0 7px;
+}
+
+.language-demo-form input,
+.language-demo-form select {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  border: 1px solid #dfe3ea;
+  border-radius: 9px;
+  padding: 0 13px;
+  background: #fff;
+  color: #17263d;
+  font: inherit;
+  outline: none;
+}
+
+.language-demo-form input:focus,
+.language-demo-form select:focus {
+  border-color: #5274e8;
+  box-shadow: 0 0 0 3px rgba(49, 89, 223, 0.1);
+}
+
+.language-phone-input {
+  display: flex;
+  border: 1px solid #dfe3ea;
+  border-radius: 9px;
+  overflow: hidden;
+}
+
+.language-phone-input > span {
+  display: grid;
+  place-items: center;
+  padding: 0 14px;
+  background: #f4f5fa;
+  border-right: 1px solid #e1e4eb;
+  font-size: 14px;
+}
+
+.language-phone-input input {
+  border: 0;
+  border-radius: 0;
+}
+
+.language-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.language-demo-form > button[type="submit"] {
+  width: 100%;
+  margin-top: 18px;
+  border: 0;
+  border-radius: 9px;
+  padding: 16px 20px;
+  color: #fff;
+  background: linear-gradient(100deg, #315cdd, #6549df);
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.language-demo-form > button[type="submit"]:hover {
+  opacity: 0.92;
+}
+
+.language-demo-form > button[type="submit"]:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.language-form-message {
+  font-size: 13px !important;
+  margin: 12px 0 0 !important;
+  line-height: 1.5;
+}
+
+.language-demo-form small {
+  display: block;
+  color: #788398;
+  font-size: 11px;
+  margin-top: 13px;
+  text-align: center;
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .language-hero-grid {
+    gap: 28px;
+  }
+
+  .language-goals-grid,
+  .language-course-grid,
+  .language-fees-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .language-steps-grid,
+  .language-batches-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .language-demo-grid {
+    gap: 30px;
+  }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 640px) {
+  .language-container {
+    width: min(100% - 32px, 520px);
+  }
+
+  .language-hero {
+    padding-top: 18px;
+  }
+
+  .language-breadcrumb {
+    margin-bottom: 18px;
+  }
+
+  .language-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .language-hero-content {
+    padding: 28px 0 8px;
+  }
+
+  .language-hero-content h1 {
+    font-size: 43px;
+    letter-spacing: -1.5px;
+  }
+
+  .language-hero-content > p {
+    font-size: 17px;
+  }
+
+  .language-before-card {
+    padding: 22px;
+  }
+
+  .language-section,
+  .language-how-section,
+  .language-demo-section {
+    padding: 52px 0;
+  }
+
+  .language-section h2,
+  .language-how-section h2 {
+    font-size: 31px;
+  }
+
+  .language-goals-grid,
+  .language-course-grid,
+  .language-steps-grid,
+  .language-batches-grid,
+  .language-fees-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .language-faq-container {
+    width: calc(100% - 32px);
+  }
+
+  .language-demo-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .language-demo-form {
+    padding: 20px;
+  }
+
+  .language-form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .language-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .language-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .language-hero-actions {
+    flex-direction: column;
+  }
+
+  .language-primary-btn,
+  .language-secondary-btn {
+    width: 100%;
+  }
+}

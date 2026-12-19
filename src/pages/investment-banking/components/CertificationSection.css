@@ -1,0 +1,374 @@
+
+/* =========================================
+   INVESTMENT BANKING - CERTIFICATION
+========================================= */
+
+.ib-certification-section {
+  width: 100%;
+  padding: 55px 0 80px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.ib-certification-container {
+  width: 82%;
+  max-width: 1350px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1.3fr 0.85fr;
+  column-gap: 75px;
+  align-items: start;
+}
+
+/* =========================================
+   LEFT COLUMN
+========================================= */
+
+.ib-certification-left {
+  min-width: 0;
+}
+
+.ib-certification-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 41px;
+  padding: 0 15px;
+
+  border: 1px solid #d8e0e8;
+  border-radius: 5px;
+
+  color: #69a9e7;
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.ib-certification-left h2 {
+  margin: 16px 0 25px;
+
+  color: #28131f;
+  font-size: clamp(32px, 2.65vw, 43px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+.ib-certification-description {
+  max-width: 800px;
+  margin: 0 0 48px;
+
+  color: #686a70;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   IMAGE + ACCORDION
+========================================= */
+
+.ib-certification-left-content {
+  display: grid;
+  grid-template-columns: 0.95fr 1fr;
+  gap: 29px;
+  align-items: start;
+}
+
+.ib-certification-ai-image {
+  width: 100%;
+  height: 440px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #080b10;
+}
+
+.ib-certification-ai-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* =========================================
+   ACCORDION
+========================================= */
+
+.ib-certification-accordion {
+  width: 100%;
+  overflow: hidden;
+
+  border: 1px solid #dedede;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.ib-certification-accordion-item {
+  border-bottom: 1px solid #dedede;
+}
+
+.ib-certification-accordion-item:last-child {
+  border-bottom: none;
+}
+
+.ib-certification-accordion-header {
+  width: 100%;
+  min-height: 57px;
+  padding: 14px 19px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  border: none;
+  background: #fff;
+  color: #242424;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 650;
+  text-align: left;
+
+  cursor: pointer;
+  transition: background 250ms ease, color 250ms ease;
+}
+
+.ib-certification-accordion-header:hover {
+  background: #f7faff;
+}
+
+.ib-certification-accordion-item.active
+.ib-certification-accordion-header {
+  color: #fff;
+  background: linear-gradient(105deg, #559bdf, #86c3f5);
+}
+
+.ib-certification-accordion-header svg {
+  flex-shrink: 0;
+  transition: transform 250ms ease;
+}
+
+.ib-certification-accordion-header svg.rotated {
+  transform: rotate(180deg);
+}
+
+.ib-certification-accordion-body {
+  padding: 23px 19px 24px;
+  background: #fff;
+  animation: ib-certification-open 250ms ease;
+}
+
+.ib-certification-accordion-body p {
+  margin: 0;
+
+  color: #686a70;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+@keyframes ib-certification-open {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   RIGHT COLUMN
+========================================= */
+
+.ib-certification-right {
+  min-width: 0;
+  padding-top: 0;
+}
+
+.ib-certification-certificate {
+  width: 100%;
+  aspect-ratio: 1.32 / 1;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.ib-certification-certificate img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ib-certification-right h3 {
+  max-width: 440px;
+  margin: 26px 0 28px;
+
+  color: #28131f;
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.35px;
+}
+
+/* =========================================
+   PLATFORM ICONS
+========================================= */
+
+.ib-certification-platforms {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.ib-certification-platform {
+  width: 111px;
+  height: 111px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+  background: #f0effb;
+}
+
+.ib-certification-platform img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ib-certification-container {
+    width: 88%;
+    column-gap: 45px;
+  }
+
+  .ib-certification-left-content {
+    gap: 18px;
+  }
+
+  .ib-certification-ai-image {
+    height: 390px;
+  }
+
+  .ib-certification-accordion-header {
+    padding: 13px;
+    font-size: 14px;
+  }
+
+  .ib-certification-right h3 {
+    font-size: 21px;
+  }
+
+  .ib-certification-platform {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .ib-certification-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .ib-certification-left-content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ib-certification-ai-image {
+    height: 430px;
+  }
+
+  .ib-certification-right {
+    max-width: 550px;
+  }
+
+  .ib-certification-certificate {
+    aspect-ratio: 1.5 / 1;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .ib-certification-section {
+    padding: 42px 0 55px;
+  }
+
+  .ib-certification-container {
+    width: 91%;
+    gap: 40px;
+  }
+
+  .ib-certification-label {
+    min-height: 36px;
+    font-size: 15px;
+  }
+
+  .ib-certification-left h2 {
+    font-size: 30px;
+    margin: 16px 0 18px;
+  }
+
+  .ib-certification-left h2 br {
+    display: none;
+  }
+
+  .ib-certification-description {
+    margin-bottom: 27px;
+    font-size: 14px;
+  }
+
+  .ib-certification-left-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .ib-certification-ai-image {
+    height: 350px;
+  }
+
+  .ib-certification-accordion-header {
+    min-height: 55px;
+    font-size: 14px;
+  }
+
+  .ib-certification-accordion-body {
+    padding: 18px;
+  }
+
+  .ib-certification-accordion-body p {
+    font-size: 14px;
+  }
+
+  .ib-certification-right h3 {
+    margin: 22px 0;
+    font-size: 21px;
+  }
+
+  .ib-certification-platform {
+    width: 85px;
+    height: 85px;
+  }
+
+  .ib-certification-platform img {
+    width: 45px;
+    height: 45px;
+  }
+}

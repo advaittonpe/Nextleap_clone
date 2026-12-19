@@ -1,0 +1,641 @@
+
+/* =========================================
+   PROGRAMME FEES SECTION
+========================================= */
+
+.ib-fees-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 55px 0 90px;
+  background: #fff;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.ib-fees-container {
+  width: 82%;
+  max-width: 1340px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 75px;
+  align-items: start;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.ib-fees-left {
+  min-width: 0;
+}
+
+.ib-fees-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 14px;
+  margin-bottom: 16px;
+
+  border: 1px solid #dce5ed;
+  border-radius: 5px;
+
+  background: #fff;
+  color: #64a4dc;
+
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.15px;
+}
+
+.ib-fees-left h2 {
+  margin: 0 0 24px;
+
+  color: #28131f;
+  font-size: clamp(34px, 3.1vw, 43px);
+  line-height: 1.17;
+  font-weight: 600;
+  letter-spacing: -1.1px;
+}
+
+.ib-fees-description {
+  max-width: 550px;
+  margin: 0 0 39px;
+
+  color: #626773;
+  font-size: 16px;
+  line-height: 1.8;
+  font-weight: 400;
+}
+
+/* =========================================
+   PAYMENT TIMELINE
+========================================= */
+
+.ib-fees-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 2px;
+}
+
+/* Vertical connecting line */
+
+.ib-fees-timeline::before {
+  content: "";
+  position: absolute;
+
+  left: 24px;
+  top: 25px;
+  bottom: 32px;
+
+  width: 1px;
+
+  background: linear-gradient(
+    to bottom,
+    #a9c9e9,
+    #d3c9ed 65%,
+    #d8d9e9
+  );
+}
+
+.ib-fees-timeline-item {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: 49px 1fr;
+  gap: 23px;
+
+  padding-bottom: 30px;
+}
+
+.ib-fees-timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+/* Timeline icons */
+
+.ib-fees-timeline-icon {
+  width: 49px;
+  height: 49px;
+
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+  border-radius: 50%;
+
+  color: #fff;
+
+  box-shadow: 0 4px 12px rgba(74, 112, 190, 0.12);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ib-fees-timeline-item:hover .ib-fees-timeline-icon {
+  transform: scale(1.08);
+  box-shadow: 0 7px 17px rgba(74, 112, 190, 0.2);
+}
+
+.ib-fees-timeline-icon.blue {
+  background: linear-gradient(145deg, #70b5eb, #4b91d1);
+}
+
+.ib-fees-timeline-icon.purple {
+  background: linear-gradient(145deg, #aaa5f3, #8580dc);
+}
+
+/* Timeline text */
+
+.ib-fees-timeline-content {
+  min-width: 0;
+  padding-top: 1px;
+}
+
+.ib-fees-timeline-content h3 {
+  margin: 0 0 11px;
+
+  color: #28131f;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.35px;
+}
+
+.ib-fees-timeline-content p {
+  max-width: 430px;
+  margin: 0;
+
+  color: #626773;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   RIGHT CONTACT CARD
+========================================= */
+
+.ib-fees-contact-card {
+  width: 100%;
+  min-height: 483px;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      140deg,
+      #17191b 0%,
+      #101113 55%,
+      #090d12 100%
+    );
+
+  color: #fff;
+
+  box-shadow:
+    0 12px 35px rgba(17, 24, 39, 0.07),
+    0 3px 8px rgba(17, 24, 39, 0.04);
+
+  box-sizing: border-box;
+}
+
+/* Decorative blue wave */
+
+.ib-fees-wave {
+  position: absolute;
+  z-index: -1;
+
+  width: 440px;
+  height: 590px;
+
+  right: -150px;
+  top: -65px;
+
+  opacity: 0.65;
+  pointer-events: none;
+
+  background:
+    repeating-radial-gradient(
+      ellipse at 50% 50%,
+      transparent 0,
+      transparent 8px,
+      rgba(0, 147, 220, 0.55) 9px,
+      transparent 10px,
+      transparent 13px
+    );
+
+  transform: rotate(-25deg);
+
+  mask-image: linear-gradient(
+    to left,
+    #000 0%,
+    rgba(0, 0, 0, 0.8) 55%,
+    transparent 100%
+  );
+
+  -webkit-mask-image: linear-gradient(
+    to left,
+    #000 0%,
+    rgba(0, 0, 0, 0.8) 55%,
+    transparent 100%
+  );
+}
+
+/* Card layout */
+
+.ib-fees-contact-content {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+
+  padding: 47px 48px;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   CARD LEFT COLUMN
+========================================= */
+
+.ib-fees-contact-left {
+  min-width: 0;
+}
+
+.ib-fees-course-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ib-fees-course-heading h3 {
+  margin: 0;
+
+  color: #fff;
+  font-size: 28px;
+  font-weight: 650;
+  line-height: 1.16;
+  letter-spacing: -0.45px;
+}
+
+.ib-fees-enrol-tag {
+  flex-shrink: 0;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 5px 9px;
+  border-radius: 5px;
+
+  color: #17151a;
+  background: #fff;
+
+  text-decoration: none;
+  white-space: nowrap;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.ib-fees-enrol-tag:hover {
+  background: #e9f3ff;
+  transform: translateY(-2px);
+}
+
+/* Divider */
+
+.ib-fees-divider {
+  width: 100%;
+  height: 1px;
+  margin: 31px 0 17px;
+
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.38),
+    rgba(255, 255, 255, 0.12)
+  );
+}
+
+/* Contact heading */
+
+.ib-fees-contact-left h2 {
+  margin: 0 0 3px;
+
+  color: #fff;
+  font-size: 45px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+}
+
+.ib-fees-contact-left p {
+  margin: 0;
+
+  color: #d7dce3;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* CTA button */
+
+.ib-fees-button {
+  width: 100%;
+  min-height: 73px;
+
+  margin-top: 30px;
+  padding: 12px 15px;
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+
+  background: linear-gradient(
+    110deg,
+    #559be0,
+    #65a9e9
+  );
+
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+
+  box-shadow: 0 5px 14px rgba(51, 133, 208, 0.18);
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.ib-fees-button:hover {
+  background: linear-gradient(
+    110deg,
+    #438bd3,
+    #559be0
+  );
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 9px 20px rgba(51, 133, 208, 0.28);
+}
+
+/* =========================================
+   CARD RIGHT COLUMN
+========================================= */
+
+.ib-fees-contact-right {
+  min-width: 0;
+  padding-top: 82px;
+}
+
+.ib-fees-contact-right ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.ib-fees-contact-right li {
+  display: grid;
+  grid-template-columns: 14px 1fr;
+  gap: 10px;
+  align-items: start;
+
+  color: #e5e9ef;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.ib-fees-bullet {
+  padding-top: 2px;
+
+  color: #8275f5;
+  font-size: 12px;
+  transition: transform 0.25s ease;
+}
+
+.ib-fees-contact-right li:hover .ib-fees-bullet {
+  transform: translateX(3px);
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ib-fees-container {
+    width: 90%;
+    gap: 40px;
+  }
+
+  .ib-fees-contact-content {
+    gap: 35px;
+    padding: 38px 30px;
+  }
+
+  .ib-fees-course-heading h3 {
+    font-size: 24px;
+  }
+
+  .ib-fees-contact-left h2 {
+    font-size: 38px;
+  }
+
+  .ib-fees-contact-right li {
+    font-size: 14px;
+  }
+
+  .ib-fees-timeline-content h3 {
+    font-size: 21px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .ib-fees-section {
+    padding: 45px 0 70px;
+  }
+
+  .ib-fees-container {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .ib-fees-contact-card {
+    max-width: 700px;
+  }
+
+  .ib-fees-contact-content {
+    gap: 55px;
+    padding: 42px;
+  }
+
+  .ib-fees-left h2 {
+    font-size: 38px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .ib-fees-section {
+    padding: 42px 0 55px;
+  }
+
+  .ib-fees-container {
+    width: 90%;
+    gap: 35px;
+  }
+
+  .ib-fees-label {
+    font-size: 14px;
+  }
+
+  .ib-fees-left h2 {
+    font-size: 34px;
+    letter-spacing: -0.7px;
+  }
+
+  .ib-fees-description {
+    margin-bottom: 32px;
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .ib-fees-timeline-item {
+    grid-template-columns: 45px 1fr;
+    gap: 17px;
+    padding-bottom: 27px;
+  }
+
+  .ib-fees-timeline::before {
+    left: 22px;
+  }
+
+  .ib-fees-timeline-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .ib-fees-timeline-content h3 {
+    font-size: 19px;
+  }
+
+  .ib-fees-timeline-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .ib-fees-contact-card {
+    min-height: auto;
+  }
+
+  .ib-fees-contact-content {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 30px 25px;
+  }
+
+  .ib-fees-course-heading h3 {
+    font-size: 25px;
+  }
+
+  .ib-fees-contact-left h2 {
+    font-size: 40px;
+  }
+
+  .ib-fees-contact-left p {
+    font-size: 15px;
+  }
+
+  .ib-fees-button {
+    max-width: 300px;
+  }
+
+  .ib-fees-contact-right {
+    padding-top: 0;
+  }
+
+  .ib-fees-contact-right ul {
+    gap: 12px;
+  }
+
+  .ib-fees-contact-right li {
+    font-size: 14px;
+  }
+
+  .ib-fees-wave {
+    right: -220px;
+    top: 80px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+  .ib-fees-contact-content {
+    padding: 26px 20px;
+  }
+
+  .ib-fees-course-heading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .ib-fees-course-heading h3 {
+    font-size: 23px;
+  }
+
+  .ib-fees-contact-left h2 {
+    font-size: 36px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ib-fees-timeline-icon,
+  .ib-fees-enrol-tag,
+  .ib-fees-button,
+  .ib-fees-bullet {
+    transition: none;
+  }
+}

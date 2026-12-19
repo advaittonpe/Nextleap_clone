@@ -1,0 +1,410 @@
+
+/* =========================================
+   INVESTMENT BANKING - LEARNING EXPERIENCE
+========================================= */
+
+.ib-learning-section {
+  position: relative;
+  width: 100%;
+  padding: 75px 0 85px;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      ellipse at 100% 85%,
+      rgba(205, 170, 244, 0.24),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 55% 100%,
+      rgba(173, 213, 245, 0.22),
+      transparent 42%
+    ),
+    #f5f6f7;
+}
+
+.ib-learning-container {
+  width: 82%;
+  max-width: 1350px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 2.05fr);
+  gap: 60px;
+  align-items: stretch;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.ib-learning-left {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ib-learning-intro {
+  max-width: 520px;
+}
+
+.ib-learning-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 41px;
+  padding: 0 15px;
+
+  border: 1px solid #d4e0e9;
+  border-radius: 5px;
+
+  color: #68a8e5;
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.ib-learning-intro h2 {
+  margin: 16px 0 23px;
+
+  color: #28131f;
+  font-size: clamp(32px, 2.7vw, 43px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+.ib-learning-intro p {
+  max-width: 440px;
+  margin: 0;
+
+  color: #626b78;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* =========================================
+   WEEKEND STATISTIC
+========================================= */
+
+.ib-learning-stat {
+  margin-top: 55px;
+  padding-top: 25px;
+  border-top: 1px solid #cbd9e6;
+}
+
+.ib-learning-stat-number {
+  margin-bottom: 2px;
+
+  background: linear-gradient(
+    120deg,
+    #4c96dc,
+    #91c8f5
+  );
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-size: 108px;
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: -5px;
+}
+
+.ib-learning-stat h3 {
+  margin: 0;
+
+  color: #28131f;
+  font-size: 17px;
+  font-weight: 650;
+}
+
+/* =========================================
+   LEARNING CARDS
+========================================= */
+
+.ib-learning-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.ib-learning-card {
+  position: relative;
+  min-width: 0;
+  min-height: 390px;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 45px 29px 32px;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  border-radius: 11px;
+  transition:
+    transform 300ms ease,
+    box-shadow 300ms ease;
+}
+
+.ib-learning-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(32, 42, 55, 0.1);
+}
+
+/* DARK CARD */
+
+.ib-learning-card.dark {
+  color: #fff;
+  background: #303a3b;
+}
+
+/* WHITE CARDS */
+
+.ib-learning-card.light {
+  color: #28131f;
+  background: #fff;
+}
+
+/* =========================================
+   CARD ICONS
+========================================= */
+
+.ib-learning-card-icon {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  height: 55px;
+  margin-bottom: 115px;
+}
+
+.ib-learning-card.dark .ib-learning-card-icon {
+  color: #fff;
+}
+
+.ib-learning-card.light .ib-learning-card-icon {
+  color: #7770ee;
+}
+
+/* =========================================
+   CARD TEXT
+========================================= */
+
+.ib-learning-card-content {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+}
+
+.ib-learning-card-content h3 {
+  margin: 0 0 15px;
+
+  color: inherit;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.22;
+  letter-spacing: -0.4px;
+}
+
+.ib-learning-card-content p {
+  margin: 0;
+
+  color: inherit;
+  font-size: 15.5px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+.ib-learning-card.light .ib-learning-card-content p {
+  color: #626b78;
+}
+
+/* =========================================
+   DECORATIVE WAVE ON FIRST CARD
+========================================= */
+
+.ib-learning-card-wave {
+  position: absolute;
+  width: 260px;
+  height: 300px;
+
+  right: -125px;
+  bottom: -115px;
+
+  pointer-events: none;
+  opacity: 0.85;
+
+  background:
+    repeating-radial-gradient(
+      ellipse at 40% 50%,
+      transparent 0,
+      transparent 5px,
+      rgba(0, 201, 220, 0.85) 6px,
+      transparent 7px,
+      transparent 10px
+    );
+
+  border-radius: 50%;
+  transform: rotate(-25deg);
+
+  mask-image: linear-gradient(
+    120deg,
+    transparent 0%,
+    #000 35%,
+    #000 80%,
+    transparent 100%
+  );
+
+  -webkit-mask-image: linear-gradient(
+    120deg,
+    transparent 0%,
+    #000 35%,
+    #000 80%,
+    transparent 100%
+  );
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ib-learning-container {
+    width: 88%;
+    grid-template-columns: 0.9fr 2.1fr;
+    gap: 35px;
+  }
+
+  .ib-learning-cards {
+    gap: 16px;
+  }
+
+  .ib-learning-card {
+    min-height: 360px;
+    padding: 35px 20px 28px;
+  }
+
+  .ib-learning-card-icon {
+    margin-bottom: 95px;
+  }
+
+  .ib-learning-card-content h3 {
+    font-size: 20px;
+  }
+
+  .ib-learning-card-content p {
+    font-size: 14px;
+  }
+
+  .ib-learning-stat-number {
+    font-size: 90px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .ib-learning-section {
+    padding: 55px 0 65px;
+  }
+
+  .ib-learning-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ib-learning-left {
+    gap: 35px;
+  }
+
+  .ib-learning-intro {
+    max-width: 650px;
+  }
+
+  .ib-learning-stat {
+    margin-top: 0;
+  }
+
+  .ib-learning-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .ib-learning-card {
+    min-height: 340px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .ib-learning-section {
+    padding: 42px 0 55px;
+  }
+
+  .ib-learning-container {
+    width: 91%;
+    gap: 35px;
+  }
+
+  .ib-learning-label {
+    min-height: 36px;
+    font-size: 15px;
+  }
+
+  .ib-learning-intro h2 {
+    font-size: 31px;
+  }
+
+  .ib-learning-intro p {
+    font-size: 15px;
+  }
+
+  .ib-learning-stat {
+    padding-top: 18px;
+  }
+
+  .ib-learning-stat-number {
+    font-size: 82px;
+  }
+
+  .ib-learning-cards {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .ib-learning-card {
+    min-height: 300px;
+    padding: 30px 25px;
+  }
+
+  .ib-learning-card-icon {
+    margin-bottom: 75px;
+  }
+
+  .ib-learning-card-content h3 {
+    font-size: 22px;
+  }
+
+  .ib-learning-card-content p {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ib-learning-card {
+    transition: none;
+  }
+}

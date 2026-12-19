@@ -1,7 +1,7 @@
 
 import { useState } from "react";
-import { Plus, Minus, ArrowRight } from "lucide-react";
 import "./FAQSection.css";
+
 
 const faqs = [
   {
@@ -31,21 +31,53 @@ const faqs = [
   },
 ];
 
+
 export default function FAQSection() {
   const [activeIndex, setActiveIndex] = useState<number | null>(0);
 
-  const toggleFAQ = (index: number) => {
-    setActiveIndex((current) => (current === index ? null : index));
-  };
-
   return (
-    <section className="ds-faq-section">
-      <div className="ds-faq-wave" aria-hidden="true" />
+    <section className="da-faq-section" id="faq">
+      {/* Decorative wave */}
+      <svg
+        className="da-faq-wave"
+        viewBox="0 0 420 430"
+        fill="none"
+        aria-hidden="true"
+      >
+        {Array.from({ length: 22 }).map((_, index) => (
+          <path
+            key={index}
+            d={`M -100 ${90 + index * 4} C 10 ${-10 + index * 4}, 100 ${
+              20 + index * 4
+            }, 175 ${95 + index * 4} S 280 ${180 + index * 4}, 220 ${
+              260 + index * 4
+            } S 290 ${360 + index * 2}, 340 ${450 + index * 2}`}
+            stroke="url(#faqWaveGradient)"
+            strokeWidth="1.1"
+            opacity="0.65"
+          />
+        ))}
 
-      <div className="ds-faq-container">
+        <defs>
+          <linearGradient
+            id="faqWaveGradient"
+            x1="0"
+            y1="0"
+            x2="400"
+            y2="400"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#a88af2" />
+            <stop offset="1" stopColor="#f08cb8" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div className="da-faq-container">
         {/* LEFT CONTENT */}
-        <div className="ds-faq-left">
-          <span className="ds-faq-label">
+
+        <div className="da-faq-left">
+          <span className="da-faq-label">
             FREQUENTLY ASKED QUESTIONS
           </span>
 
@@ -54,49 +86,44 @@ export default function FAQSection() {
             <br />
             Know About Our Data
             <br />
-            Science Course
+            Analytics Course
           </h2>
 
-          <a href="#contact" className="ds-faq-advisor-button">
-            Speak to an Advisor <ArrowRight size={17} />
+          <a href="#contact" className="da-faq-advisor-button">
+            Speak to an Advisor <span>→</span>
           </a>
         </div>
 
         {/* RIGHT ACCORDION */}
-        <div className="ds-faq-list">
+
+        <div className="da-faq-list">
           {faqs.map((faq, index) => {
-            const isActive = activeIndex === index;
+            const isOpen = activeIndex === index;
 
             return (
               <article
-                className={`ds-faq-item ${isActive ? "active" : ""}`}
+                className={`da-faq-item ${isOpen ? "active" : ""}`}
                 key={faq.question}
               >
                 <button
-                  className="ds-faq-question"
-                  onClick={() => toggleFAQ(index)}
-                  aria-expanded={isActive}
+                  className="da-faq-question"
+                  onClick={() =>
+                    setActiveIndex(isOpen ? null : index)
+                  }
+                  aria-expanded={isOpen}
                 >
                   <span>{faq.question}</span>
 
-                  <span className="ds-faq-toggle">
-                    {isActive ? (
-                      <Minus size={18} />
-                    ) : (
-                      <Plus size={18} />
-                    )}
+                  <span className="da-faq-icon">
+                    {isOpen ? "−" : "+"}
                   </span>
                 </button>
 
-                <div
-                  className={`ds-faq-answer-wrapper ${
-                    isActive ? "open" : ""
-                  }`}
-                >
-                  <div className="ds-faq-answer">
+                {isOpen && (
+                  <div className="da-faq-answer">
                     <p>{faq.answer}</p>
                   </div>
-                </div>
+                )}
               </article>
             );
           })}

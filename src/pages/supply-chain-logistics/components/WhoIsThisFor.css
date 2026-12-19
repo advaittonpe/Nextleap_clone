@@ -1,0 +1,322 @@
+
+/* =========================================
+   SUPPLY CHAIN - WHO IS THIS FOR
+========================================= */
+
+.scl-audience {
+  width: 100%;
+  padding: 75px 0 85px;
+  background: linear-gradient(
+    115deg,
+    #f1f3f8 0%,
+    #f5f5f8 55%,
+    #eef1f8 100%
+  );
+  box-sizing: border-box;
+}
+
+.scl-audience-container {
+  width: calc(100% - 156px);
+  max-width: 1480px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 90px;
+  align-items: center;
+}
+
+/* =========================================
+   LEFT IMAGE
+========================================= */
+
+.scl-audience-image {
+  width: 100%;
+  height: 535px;
+  overflow: hidden;
+  border-radius: 12px;
+  position: relative;
+}
+
+.scl-audience-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 600ms ease;
+}
+
+.scl-audience-image:hover img {
+  transform: scale(1.035);
+}
+
+/* =========================================
+   RIGHT CONTENT
+========================================= */
+
+.scl-audience-content {
+  width: 100%;
+  min-width: 0;
+}
+
+/* LABEL */
+
+.scl-audience-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 46px;
+  padding: 0 16px;
+  margin-bottom: 15px;
+
+  border: 1px solid #c9dced;
+  border-radius: 6px;
+
+  color: #64a5df;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.1px;
+}
+
+/* HEADING */
+
+.scl-audience-content > h2 {
+  margin: 0 0 28px;
+
+  color: #281923;
+  font-size: clamp(34px, 3vw, 46px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+/* DESCRIPTION */
+
+.scl-audience-description {
+  margin: 0 0 34px;
+
+  color: #68717e;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* =========================================
+   AUDIENCE LIST
+========================================= */
+
+.scl-audience-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.scl-audience-item {
+  position: relative;
+  width: 100%;
+  min-height: 59px;
+  padding: 0 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  box-sizing: border-box;
+  border-bottom: 1px solid #d8dce7;
+  border-radius: 5px;
+
+  color: #292333;
+  cursor: pointer;
+
+  transition:
+    background 350ms ease,
+    color 350ms ease,
+    border-color 350ms ease,
+    padding 350ms ease,
+    transform 350ms ease;
+}
+
+/* NUMBER */
+
+.scl-audience-number {
+  flex-shrink: 0;
+  color: #777889;
+  font-size: 21px;
+  font-weight: 600;
+
+  transition: color 350ms ease;
+}
+
+/* TITLE */
+
+.scl-audience-title {
+  color: inherit;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+
+  transition: color 350ms ease;
+}
+
+/* ACTIVE + HOVER */
+
+.scl-audience-item.active,
+.scl-audience-item:hover {
+  padding-left: 16px;
+  border-bottom-color: transparent;
+
+  color: #fff;
+
+  background: linear-gradient(
+    105deg,
+    #202d50 0%,
+    #315b91 48%,
+    #579fe1 100%
+  );
+
+  box-shadow: 0 5px 14px rgba(35, 65, 110, 0.10);
+}
+
+/* NUMBER ON ACTIVE */
+
+.scl-audience-item.active .scl-audience-number,
+.scl-audience-item:hover .scl-audience-number {
+  color: #fff;
+}
+
+/* TITLE ON ACTIVE */
+
+.scl-audience-item.active .scl-audience-title,
+.scl-audience-item:hover .scl-audience-title {
+  color: #fff;
+}
+
+/* KEYBOARD FOCUS */
+
+.scl-audience-item:focus-visible {
+  outline: 2px solid #579fe1;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .scl-audience-container {
+    width: calc(100% - 80px);
+    gap: 50px;
+  }
+
+  .scl-audience-image {
+    height: 470px;
+  }
+
+  .scl-audience-content > h2 {
+    font-size: 38px;
+  }
+
+  .scl-audience-label {
+    font-size: 17px;
+  }
+
+  .scl-audience-description {
+    font-size: 16px;
+  }
+
+  .scl-audience-title {
+    font-size: 16px;
+  }
+
+  .scl-audience-number {
+    font-size: 18px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .scl-audience {
+    padding: 55px 0 65px;
+  }
+
+  .scl-audience-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .scl-audience-image {
+    height: 420px;
+  }
+
+  .scl-audience-content > h2 {
+    font-size: 38px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .scl-audience {
+    padding: 40px 0 50px;
+  }
+
+  .scl-audience-container {
+    width: calc(100% - 36px);
+    gap: 30px;
+  }
+
+  .scl-audience-image {
+    height: 300px;
+  }
+
+  .scl-audience-label {
+    min-height: 38px;
+    padding: 0 10px;
+    font-size: 13px;
+  }
+
+  .scl-audience-content > h2 {
+    font-size: 31px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+  }
+
+  .scl-audience-description {
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 24px;
+  }
+
+  .scl-audience-item {
+    min-height: 58px;
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  .scl-audience-number {
+    font-size: 16px;
+  }
+
+  .scl-audience-title {
+    font-size: 14px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .scl-audience-item,
+  .scl-audience-number,
+  .scl-audience-title,
+  .scl-audience-image img {
+    transition: none;
+  }
+}

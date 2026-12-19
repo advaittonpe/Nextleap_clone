@@ -4,7 +4,7 @@ import "./FAQSection.css";
 
 const faqs = [
   {
-    question: "Do I need prior experience?",
+    question: "Do I need h prior experience?",
     answer:
       "No. Our Online Data Analytics Course is designed for beginners as well as professionals looking to upskill. You'll start with the fundamentals before progressing to advanced concepts and real-world projects.",
   },
@@ -16,33 +16,66 @@ const faqs = [
   {
     question: "Will I work on real projects?",
     answer:
-      "Yes. You'll work on practical projects inspired by real business challenges, helping you build a professional portfolio and apply your data analytics skills.",
+      "Yes. You'll complete industry-inspired projects, case studies, and an end-to-end capstone project to build a professional portfolio that showcases your practical data analytics skills.",
   },
   {
     question: "Is career support included?",
     answer:
-      "Yes. The programme includes career guidance, CV and LinkedIn support, interview preparation, and guidance from experienced mentors.",
+      "Yes. We provide career coaching, CV reviews, LinkedIn optimisation, mock interviews, portfolio guidance, and employability support to help you prepare confidently for job opportunities.",
   },
   {
     question: "What certificate will I receive?",
     answer:
-      "On successful completion of the programme, you'll receive a recognised Data Analytics programme completion certificate.",
+      "Upon successful completion of the programme, you'll receive a recognised Data Analytics Certification along with a portfolio of practical projects to showcase your skills to employers.",
   },
 ];
 
 export default function FAQSection() {
-  const [activeIndex, setActiveIndex] = useState<number>(0);
-
-  const toggleFAQ = (index: number) => {
-    setActiveIndex((current) => current === index ? -1 : index);
-  };
+  const [activeIndex, setActiveIndex] = useState<number | null>(0);
 
   return (
-    <section className="faq-section" id="faq">
-      <div className="faq-container">
+    <section className="da-faq-section" id="faq">
+      {/* Decorative wave */}
+      <svg
+        className="da-faq-wave"
+        viewBox="0 0 420 430"
+        fill="none"
+        aria-hidden="true"
+      >
+        {Array.from({ length: 22 }).map((_, index) => (
+          <path
+            key={index}
+            d={`M -100 ${90 + index * 4} C 10 ${-10 + index * 4}, 100 ${
+              20 + index * 4
+            }, 175 ${95 + index * 4} S 280 ${180 + index * 4}, 220 ${
+              260 + index * 4
+            } S 290 ${360 + index * 2}, 340 ${450 + index * 2}`}
+            stroke="url(#faqWaveGradient)"
+            strokeWidth="1.1"
+            opacity="0.65"
+          />
+        ))}
 
-        <div className="faq-left">
-          <span className="faq-label">
+        <defs>
+          <linearGradient
+            id="faqWaveGradient"
+            x1="0"
+            y1="0"
+            x2="400"
+            y2="400"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#a88af2" />
+            <stop offset="1" stopColor="#f08cb8" />
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div className="da-faq-container">
+        {/* LEFT CONTENT */}
+
+        <div className="da-faq-left">
+          <span className="da-faq-label">
             FREQUENTLY ASKED QUESTIONS
           </span>
 
@@ -54,50 +87,45 @@ export default function FAQSection() {
             Analytics Course
           </h2>
 
-          <a href="#contact" className="faq-advisor-button">
+          <a href="#contact" className="da-faq-advisor-button">
             Speak to an Advisor <span>→</span>
           </a>
         </div>
 
-        <div className="faq-list">
+        {/* RIGHT ACCORDION */}
+
+        <div className="da-faq-list">
           {faqs.map((faq, index) => {
             const isOpen = activeIndex === index;
 
             return (
               <article
-                className={`faq-item ${isOpen ? "faq-item-open" : ""}`}
+                className={`da-faq-item ${isOpen ? "active" : ""}`}
                 key={faq.question}
               >
                 <button
-                  className="faq-question"
-                  type="button"
-                  onClick={() => toggleFAQ(index)}
+                  className="da-faq-question"
+                  onClick={() =>
+                    setActiveIndex(isOpen ? null : index)
+                  }
                   aria-expanded={isOpen}
-                  aria-controls={`faq-answer-${index}`}
                 >
                   <span>{faq.question}</span>
 
-                  <span className="faq-toggle-icon">
+                  <span className="da-faq-icon">
                     {isOpen ? "−" : "+"}
                   </span>
                 </button>
 
-                {/* Keep the answer mounted for smooth closing */}
-                <div
-                  id={`faq-answer-${index}`}
-                  className="faq-answer-wrapper"
-                  aria-hidden={!isOpen}
-                  inert={!isOpen}
-                >
-                  <div className="faq-answer">
+                {isOpen && (
+                  <div className="da-faq-answer">
                     <p>{faq.answer}</p>
                   </div>
-                </div>
+                )}
               </article>
             );
           })}
         </div>
-
       </div>
     </section>
   );

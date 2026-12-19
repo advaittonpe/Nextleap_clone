@@ -1,74 +1,101 @@
 
+/* =========================================
+   PROGRAMMES SECTION
+========================================= */
+
 .programmes-section {
   width: 100%;
-  padding: 55px 30px 90px;
+  padding: 75px 30px 100px;
   background: #ffffff;
+  overflow: hidden;
 }
 
 .programmes-container {
-  max-width: 1290px;
+  width: 100%;
+  max-width: 1450px;
   margin: 0 auto;
 }
 
-/* SECTION HEADING */
+/* =========================================
+   SECTION HEADING
+========================================= */
 
 .programmes-heading {
+  max-width: 1120px;
+  margin: 0 auto 55px;
   text-align: center;
-  max-width: 1150px;
-  margin: 0 auto 32px;
 }
 
 .programmes-eyebrow {
-  display: inline-block;
-  padding: 10px 18px;
-  border: 1px solid #d8e4f0;
-  border-radius: 5px;
-  color: #65a3dc;
-  font-size: 20px;
-  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 20px;
+  border: 1px solid #dce8f5;
+  border-radius: 6px;
+
+  color: #4d91d9;
+  background: #f8fbff;
+
+  font-size: 13px;
+  font-weight: 750;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
 }
 
 .programmes-heading h2 {
-  margin: 17px 0 5px;
-  color: #281923;
-  font-size: clamp(32px, 3vw, 49px);
-  line-height: 1.18;
-  font-weight: 550;
-  letter-spacing: -1px;
+  margin: 20px 0 12px;
+  color: #251722;
+
+  font-size: clamp(34px, 3.2vw, 48px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
 }
 
 .programmes-heading p {
-  max-width: 1000px;
+  max-width: 950px;
   margin: 0 auto;
-  color: #686b76;
-  font-size: 19px;
-  line-height: 1.65;
+
+  color: #747783;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.7;
 }
 
-/* PROGRAMME LIST */
+/* =========================================
+   PROGRAMME LIST
+========================================= */
 
 .programmes-list {
   display: flex;
   flex-direction: column;
+  width: 100%;
 }
 
-/* EACH ROW */
+/* =========================================
+   PROGRAMME ROW
+========================================= */
 
 .programme-row {
   display: grid;
-  grid-template-columns: 410px minmax(0, 1fr);
-  gap: 55px;
+  grid-template-columns: minmax(300px, 410px) minmax(0, 1fr);
+  gap: 65px;
   align-items: center;
-  padding: 0 0 35px;
-  margin-bottom: 25px;
-  border-bottom: 1px solid #e9ebef;
+
+  width: 100%;
+  padding: 0 0 40px;
+  margin-bottom: 40px;
+
+  border-bottom: 1px solid #e9edf2;
 
   opacity: 0;
-  transform: translateY(35px);
+  transform: translateY(28px);
 
   transition:
     opacity 0.7s ease,
-    transform 0.7s ease;
+    transform 0.7s ease,
+    border-color 0.3s ease;
 }
 
 .programme-row.programme-visible {
@@ -76,135 +103,182 @@
   transform: translateY(0);
 }
 
-/* COURSE IMAGE */
+.programme-row:hover {
+  border-bottom-color: #cbdcf0;
+}
+
+/* =========================================
+   PROGRAMME IMAGE
+========================================= */
 
 .programme-image {
   position: relative;
   width: 100%;
-  height: 257px;
+  height: 265px;
+
   overflow: hidden;
-  border-radius: 10px;
-  display: flex;
-  align-items: flex-start;
-  padding: 22px;
+  border-radius: 12px;
+  padding: 0;
+
+  background: #eef3f8;
+
+  box-shadow: 0 5px 18px rgba(30, 50, 80, 0.06);
+
+  transition:
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
 }
 
-.programme-image::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(
-      circle at 70% 30%,
-      rgba(255,255,255,0.35),
-      transparent 35%
-    ),
-    repeating-linear-gradient(
-      125deg,
-      transparent 0,
-      transparent 13px,
-      rgba(255,255,255,0.08) 14px,
-      transparent 24px
-    );
-  transition: transform 0.5s ease;
+.programme-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: inherit;
+
+  transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.3, 1);
 }
 
-.programme-row:hover .programme-image::before {
-  transform: scale(1.1);
+.programme-row:hover .programme-image {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(30, 60, 100, 0.13);
 }
 
-.programme-image-content {
-  position: relative;
-  z-index: 1;
-  color: rgba(255,255,255,0.9);
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 2px;
+.programme-row:hover .programme-image img {
+  transform: scale(1.06);
 }
 
-/* TEMPORARY IMAGE BACKGROUNDS */
-
-.programme-analytics {
-  background: linear-gradient(135deg, #102c4b, #087da9, #69b5d1);
-}
-
-.programme-datascience {
-  background: linear-gradient(135deg, #13214d, #1769a5, #55b8cf);
-}
-
-.programme-genai {
-  background: linear-gradient(135deg, #27205d, #5367c5, #9a9fe8);
-}
-
-.programme-agentic {
-  background: linear-gradient(135deg, #171c42, #514b99, #9279c8);
-}
-
-.programme-cyber {
-  background: linear-gradient(135deg, #101e37, #12617c, #27a7b4);
-}
-
-.programme-banking {
-  background: linear-gradient(135deg, #152e4d, #39739a, #83abc9);
-}
-
-.programme-supply {
-  background: linear-gradient(135deg, #164352, #338a8d, #85c4ad);
-}
-
-/* PROGRAMME DETAILS */
+/* =========================================
+   PROGRAMME DETAILS
+========================================= */
 
 .programme-details {
   min-width: 0;
+  width: 100%;
 }
 
 .programme-category {
-  color: #777b86;
-  font-size: 18px;
+  margin-bottom: 19px;
+
+  color: #777b85;
+  font-size: 17px;
+  font-weight: 450;
   line-height: 1.5;
-  margin-bottom: 17px;
+  letter-spacing: 0.1px;
 }
 
 .programme-details h3 {
-  max-width: 850px;
+  max-width: 900px;
   margin: 0;
+
   color: #291a25;
-  font-size: clamp(25px, 2.2vw, 38px);
-  line-height: 1.2;
+
+  font-size: clamp(27px, 2.35vw, 38px);
   font-weight: 550;
-  letter-spacing: -0.5px;
+  line-height: 1.22;
+  letter-spacing: -0.7px;
 }
+
+/* =========================================
+   TITLE LINK
+========================================= */
+
+.programme-title-link {
+  position: relative;
+  display: inline-block;
+
+  width: fit-content;
+  max-width: 100%;
+
+  color: #291a25;
+  text-decoration: none;
+}
+
+.programme-title-link h3 {
+  margin: 0;
+  color: inherit;
+
+  transition: color 0.3s ease;
+}
+
+.programme-title-link::after {
+  content: "";
+  position: absolute;
+
+  left: 0;
+  bottom: -7px;
+
+  width: 100%;
+  height: 2px;
+
+  background: #438de5;
+
+  transform: scaleX(0);
+  transform-origin: left;
+
+  transition: transform 0.35s ease;
+}
+
+.programme-title-link:hover {
+  color: #438de5;
+}
+
+.programme-title-link:hover::after {
+  transform: scaleX(1);
+}
+
+.programme-title-link:focus-visible {
+  outline: 2px solid #438de5;
+  outline-offset: 5px;
+}
+
+/* =========================================
+   DIVIDER
+========================================= */
 
 .programme-divider {
   width: 100%;
   height: 1px;
-  margin: 16px 0 13px;
-  background: #eeeeef;
+
+  margin: 20px 0 16px;
+
+  background: #edf0f3;
 }
 
-/* PRICING AND ENROL BUTTON */
+/* =========================================
+   PURCHASE AREA
+========================================= */
 
 .programme-purchase {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
+  gap: 25px;
 }
 
 .programme-pricing {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 1px;
+  gap: 3px;
 }
 
 .programme-discount {
-  padding: 3px 11px;
+  display: inline-flex;
+  align-items: center;
+
+  padding: 5px 12px;
   border-radius: 20px;
-  color: #2869d9;
+
+  color: #2364d9;
   background: #edf4ff;
+
   font-size: 12px;
   font-weight: 750;
+  letter-spacing: 0.3px;
 }
 
 .programme-price-line {
@@ -215,76 +289,147 @@
 }
 
 .programme-original-price {
-  color: #a1a1a8;
+  color: #a0a2a9;
   font-size: 21px;
+  font-weight: 500;
   text-decoration: line-through;
 }
 
 .programme-current-price {
   color: #2866e8;
-  font-size: 38px;
+
+  font-size: clamp(32px, 2.7vw, 40px);
   font-weight: 800;
-  letter-spacing: -1px;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
 }
 
+/* =========================================
+   ENROL BUTTON
+========================================= */
+
 .programme-enrol-button {
-  min-width: 145px;
+  min-width: 155px;
   min-height: 60px;
-  padding: 15px 25px;
-  border-radius: 35px;
+
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(110deg, #2463ed, #4c91f5);
+
+  padding: 15px 28px;
+  border: none;
+  border-radius: 40px;
+
+  background: linear-gradient(110deg, #2463ed, #4d91f5);
   color: #ffffff;
+
   font-size: 16px;
   font-weight: 700;
   text-decoration: none;
-  box-shadow: 0 7px 18px rgba(49, 105, 235, 0.15);
-  transition: all 0.25s ease;
+  white-space: nowrap;
+
+  box-shadow: 0 8px 22px rgba(40, 100, 230, 0.17);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
 }
 
 .programme-enrol-button:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(49, 105, 235, 0.25);
+
+  box-shadow: 0 13px 28px rgba(40, 100, 230, 0.26);
+
+  background: linear-gradient(110deg, #1855dc, #397eea);
 }
 
-/* EXPLORE MORE */
+.programme-enrol-button:focus-visible {
+  outline: 3px solid rgba(40, 100, 230, 0.3);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   EXPLORE MORE LINK
+========================================= */
 
 .programme-explore-link {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  margin-top: 16px;
-  color: #64666c;
+  gap: 7px;
+
+  margin-top: 18px;
+
+  color: #626772;
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 750;
+  letter-spacing: 0.3px;
   text-decoration: none;
-  transition: color 0.2s ease;
+
+  transition:
+    color 0.25s ease,
+    gap 0.25s ease;
+}
+
+.programme-explore-link svg {
+  transition: transform 0.25s ease;
 }
 
 .programme-explore-link:hover {
   color: #2866e8;
+  gap: 10px;
 }
 
-/* TABLET */
+.programme-explore-link:hover svg {
+  transform: translateX(3px);
+}
 
-@media (max-width: 1000px) {
+/* =========================================
+   LARGE SCREENS
+========================================= */
+
+@media (min-width: 1500px) {
+  .programmes-container {
+    max-width: 1500px;
+  }
+
   .programme-row {
-    grid-template-columns: 34% minmax(0, 1fr);
-    gap: 30px;
+    grid-template-columns: 430px minmax(0, 1fr);
+    gap: 70px;
   }
 
   .programme-image {
-    height: 220px;
+    height: 275px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .programmes-section {
+    padding: 60px 25px 75px;
+  }
+
+  .programme-row {
+    grid-template-columns: 35% minmax(0, 1fr);
+    gap: 35px;
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+  }
+
+  .programme-image {
+    height: 225px;
   }
 
   .programme-details h3 {
-    font-size: 27px;
+    font-size: 28px;
   }
 
   .programme-category {
     font-size: 15px;
+    margin-bottom: 13px;
   }
 
   .programme-current-price {
@@ -292,28 +437,81 @@
   }
 
   .programme-enrol-button {
-    min-width: 120px;
-    min-height: 50px;
+    min-width: 125px;
+    min-height: 52px;
+    padding: 12px 20px;
+    font-size: 14px;
   }
 }
 
-/* MOBILE */
+/* =========================================
+   SMALL TABLET
+========================================= */
 
-@media (max-width: 650px) {
+@media (max-width: 768px) {
   .programmes-section {
-    padding: 40px 18px 60px;
+    padding: 50px 22px 65px;
   }
 
-  .programmes-eyebrow {
-    font-size: 14px;
+  .programmes-heading {
+    margin-bottom: 40px;
   }
 
   .programmes-heading h2 {
+    font-size: 34px;
+  }
+
+  .programmes-heading p {
+    font-size: 16px;
+  }
+
+  .programme-row {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .programme-image {
+    height: 280px;
+  }
+
+  .programme-details h3 {
     font-size: 29px;
+  }
+
+  .programme-category {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .programmes-section {
+    padding: 40px 17px 55px;
+  }
+
+  .programmes-heading {
+    margin-bottom: 32px;
+  }
+
+  .programmes-eyebrow {
+    padding: 8px 13px;
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .programmes-heading h2 {
+    margin-top: 16px;
+    font-size: 28px;
+    line-height: 1.25;
+    letter-spacing: -0.7px;
   }
 
   .programmes-heading p {
     font-size: 14px;
+    line-height: 1.6;
   }
 
   .desktop-break {
@@ -323,21 +521,28 @@
   .programme-row {
     grid-template-columns: 1fr;
     gap: 18px;
+
     padding-bottom: 25px;
-    margin-bottom: 22px;
+    margin-bottom: 25px;
   }
 
   .programme-image {
     height: 220px;
+    border-radius: 10px;
   }
 
   .programme-category {
     font-size: 14px;
-    margin-bottom: 10px;
+    margin-bottom: 11px;
   }
 
   .programme-details h3 {
     font-size: 24px;
+    line-height: 1.28;
+  }
+
+  .programme-divider {
+    margin: 15px 0 13px;
   }
 
   .programme-purchase {
@@ -345,59 +550,39 @@
     gap: 10px;
   }
 
+  .programme-price-line {
+    gap: 7px;
+  }
+
   .programme-current-price {
-    font-size: 30px;
+    font-size: 29px;
   }
 
   .programme-original-price {
-    font-size: 16px;
+    font-size: 15px;
+  }
+
+  .programme-discount {
+    padding: 4px 9px;
+    font-size: 10px;
   }
 
   .programme-enrol-button {
-    min-width: 110px;
-    min-height: 46px;
-    padding: 10px 16px;
+    min-width: 105px;
+    min-height: 45px;
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+
+  .programme-explore-link {
+    margin-top: 14px;
     font-size: 13px;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .programme-row {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-}
-
-/* IMAGE HOVER EFFECT */
-
-.programme-image {
-  transition:
-    transform 0.45s ease,
-    box-shadow 0.45s ease;
-}
-
-.programme-image:hover {
-  transform: scale(1.025);
-  box-shadow: 0 15px 30px rgba(30, 60, 100, 0.14);
-}
-
-/* CARD HOVER */
-
-.programme-row:hover {
-  border-bottom-color: #cbdcf5;
-}
-
-.programme-enrol-button {
-  transition: all 0.3s ease;
-}
-
-.programme-enrol-button:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 25px rgba(40, 100, 230, 0.25);
-}
-
-/* ACCESSIBILITY */
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
   .programme-row {
@@ -407,57 +592,11 @@
   }
 
   .programme-image,
-  .programme-enrol-button {
+  .programme-image img,
+  .programme-enrol-button,
+  .programme-title-link,
+  .programme-explore-link,
+  .programme-explore-link svg {
     transition: none;
   }
-}
-
-/* CLICKABLE PROGRAMME TITLE */
-
-.programme-title-link {
-  display: inline-block;
-  position: relative;
-  width: fit-content;
-  max-width: 100%;
-  color: #291a25;
-  text-decoration: none;
-}
-
-.programme-title-link h3 {
-  margin: 0;
-  color: inherit;
-  transition: color 0.3s ease;
-}
-
-/* Animated underline */
-.programme-title-link::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -5px;
-  width: 100%;
-  height: 2px;
-  background: #438de5;
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-/* Hover effect */
-.programme-title-link:hover {
-  color: #438de5;
-}
-
-.programme-title-link:hover::after {
-  transform: scaleX(1);
-}
-
-/* Keyboard accessibility */
-.programme-title-link:focus-visible {
-  outline: 2px solid #438de5;
-  outline-offset: 5px;
-}
-
-.programme-title-link:focus-visible::after {
-  transform: scaleX(1);
 }

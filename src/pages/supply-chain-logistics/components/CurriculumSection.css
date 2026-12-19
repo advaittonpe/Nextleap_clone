@@ -1,0 +1,455 @@
+
+/* =========================================
+   SUPPLY CHAIN - CURRICULUM SECTION
+========================================= */
+
+.scl-curriculum {
+  width: 100%;
+  padding: 38px 0 55px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.scl-curriculum-container {
+  width: calc(100% - 156px);
+  max-width: 1107px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.scl-curriculum-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.scl-curriculum-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 41px;
+  padding: 0 15px;
+  margin-bottom: 13px;
+
+  border: 1px solid #d6e4f0;
+  border-radius: 5px;
+
+  color: #66a9e4;
+  font-size: 19px;
+  font-weight: 650;
+}
+
+.scl-curriculum-heading h2 {
+  margin: 0;
+
+  color: #291923;
+  font-size: 42px;
+  font-weight: 550;
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+/* =========================================
+   MODULE LIST
+========================================= */
+
+.scl-curriculum-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.scl-curriculum-item {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 10px;
+  overflow: hidden;
+
+  background: #fff;
+
+  transition:
+    background 350ms ease,
+    box-shadow 350ms ease;
+}
+
+/* =========================================
+   MODULE HEADER / BUTTON
+========================================= */
+
+.scl-curriculum-trigger {
+  width: 100%;
+  min-height: 85px;
+  padding: 18px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+
+  color: #20252c;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+
+  transition:
+    color 300ms ease,
+    background 350ms ease;
+}
+
+.scl-curriculum-title {
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.scl-curriculum-title > span:first-child {
+  font-weight: 700;
+}
+
+.scl-curriculum-sessions {
+  margin-left: 7px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* PLUS / MINUS ICON */
+
+.scl-curriculum-icon {
+  flex: 0 0 35px;
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #70b5e9;
+  color: #fff;
+
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1;
+
+  transition:
+    background 300ms ease,
+    color 300ms ease,
+    transform 300ms ease;
+}
+
+/* =========================================
+   ACTIVE MODULE
+========================================= */
+
+.scl-curriculum-item.active {
+  background: linear-gradient(
+    105deg,
+    #5b9ddd 0%,
+    #83c5f4 100%
+  );
+
+  box-shadow: 0 3px 12px rgba(76, 148, 211, 0.08);
+}
+
+.scl-curriculum-item.active .scl-curriculum-trigger {
+  min-height: 76px;
+  color: #fff;
+  border-radius: 10px 10px 0 0;
+}
+
+.scl-curriculum-item.active .scl-curriculum-icon {
+  background: #fff;
+  color: #20252c;
+  font-size: 25px;
+}
+
+/* =========================================
+   EXPANDABLE CONTENT
+========================================= */
+
+.scl-curriculum-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+
+  transition:
+    grid-template-rows 400ms ease,
+    opacity 300ms ease;
+}
+
+.scl-curriculum-content.expanded {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.scl-curriculum-content-inner {
+  min-height: 0;
+  overflow: hidden;
+
+  padding: 0 30px;
+  border-top: 1px solid transparent;
+
+  transition:
+    padding 350ms ease,
+    border-color 350ms ease;
+}
+
+.scl-curriculum-content.expanded .scl-curriculum-content-inner {
+  padding: 29px 30px 30px;
+  border-top-color: rgba(255, 255, 255, 0.27);
+}
+
+.scl-curriculum-description {
+  margin: 0 0 14px;
+
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* =========================================
+   TOPIC LIST
+========================================= */
+
+.scl-curriculum-content ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.scl-curriculum-content li {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  color: #20283c;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.55;
+}
+
+.scl-curriculum-content li strong {
+  color: #20283c;
+  font-weight: 750;
+}
+
+.scl-curriculum-bullet {
+  flex-shrink: 0;
+  margin-top: 5px;
+
+  color: #8b70ed;
+  font-size: 10px;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.scl-curriculum-item:not(.active):hover {
+  background: #f7faff;
+}
+
+.scl-curriculum-item:not(.active):hover .scl-curriculum-trigger {
+  color: #438ed1;
+}
+
+.scl-curriculum-item:not(.active):hover .scl-curriculum-icon {
+  background: #579fe0;
+  transform: scale(1.08);
+}
+
+/* =========================================
+   DOWNLOAD BUTTON
+========================================= */
+
+.scl-curriculum-download {
+  display: flex;
+  justify-content: center;
+  margin-top: 34px;
+}
+
+.scl-curriculum-download a {
+  min-width: 285px;
+  min-height: 51px;
+  padding: 0 22px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  box-sizing: border-box;
+  border-radius: 8px;
+
+  background: #5799df;
+  color: #fff;
+
+  font-size: 15px;
+  font-weight: 650;
+  text-decoration: none;
+
+  transition:
+    background 250ms ease,
+    transform 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.scl-curriculum-download a:hover {
+  background: #4389d1;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(87, 153, 223, 0.2);
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .scl-curriculum-container {
+    width: calc(100% - 100px);
+  }
+
+  .scl-curriculum-heading h2 {
+    font-size: 37px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .scl-curriculum-container {
+    width: calc(100% - 60px);
+  }
+
+  .scl-curriculum-heading h2 {
+    font-size: 32px;
+  }
+
+  .scl-curriculum-trigger {
+    padding: 18px 22px;
+  }
+
+  .scl-curriculum-title {
+    font-size: 17px;
+  }
+
+  .scl-curriculum-sessions {
+    font-size: 15px;
+  }
+
+  .scl-curriculum-content.expanded .scl-curriculum-content-inner {
+    padding: 24px 22px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .scl-curriculum {
+    padding: 32px 0 42px;
+  }
+
+  .scl-curriculum-container {
+    width: calc(100% - 32px);
+  }
+
+  .scl-curriculum-label {
+    min-height: 35px;
+    font-size: 14px;
+  }
+
+  .scl-curriculum-heading h2 {
+    font-size: 27px;
+  }
+
+  .scl-curriculum-heading {
+    margin-bottom: 20px;
+  }
+
+  .scl-curriculum-list {
+    gap: 5px;
+  }
+
+  .scl-curriculum-trigger {
+    min-height: 72px;
+    padding: 15px 14px;
+    gap: 10px;
+  }
+
+  .scl-curriculum-item.active .scl-curriculum-trigger {
+    min-height: 68px;
+  }
+
+  .scl-curriculum-title {
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .scl-curriculum-sessions {
+    display: inline;
+    margin-left: 4px;
+    font-size: 13px;
+  }
+
+  .scl-curriculum-icon {
+    flex-basis: 30px;
+    width: 30px;
+    height: 30px;
+    font-size: 23px;
+  }
+
+  .scl-curriculum-content.expanded .scl-curriculum-content-inner {
+    padding: 20px 15px 23px;
+  }
+
+  .scl-curriculum-description {
+    font-size: 14px;
+  }
+
+  .scl-curriculum-content ul {
+    gap: 11px;
+  }
+
+  .scl-curriculum-content li {
+    gap: 9px;
+    font-size: 13px;
+  }
+
+  .scl-curriculum-download a {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .scl-curriculum-item,
+  .scl-curriculum-trigger,
+  .scl-curriculum-icon,
+  .scl-curriculum-content,
+  .scl-curriculum-content-inner,
+  .scl-curriculum-download a {
+    transition: none;
+  }
+}

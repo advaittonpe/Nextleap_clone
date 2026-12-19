@@ -1,0 +1,285 @@
+
+.ib-hero {
+  width: 100%;
+  position: relative;
+  padding-top: 45px;
+  background: #fff;
+  isolation: isolate;
+}
+
+.ib-hero-background {
+  width: 100%;
+  background:
+    radial-gradient(
+      ellipse at 12% 80%,
+      rgba(101, 207, 211, 0.32),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 85% 85%,
+      rgba(174, 239, 228, 0.45),
+      transparent 48%
+    ),
+    linear-gradient(115deg, #f5fcfc 0%, #e8f9f7 55%, #f3fcfa 100%);
+  padding: 65px 0 0;
+  overflow: visible;
+}
+
+.ib-hero-container {
+  width: calc(100% - 80px);
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+.ib-hero-top {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 85px;
+  align-items: start;
+}
+
+.ib-hero-top h1 {
+  margin: 0;
+  color: #202c46;
+  font-size: clamp(42px, 4.2vw, 62px);
+  font-weight: 600;
+  line-height: 1.13;
+  letter-spacing: -1.8px;
+  text-align: right;
+}
+
+.ib-hero-content {
+  padding-top: 12px;
+}
+
+.ib-hero-content p {
+  margin: 0 0 25px;
+  color: #202124;
+  font-size: 18px;
+  line-height: 1.75;
+  font-weight: 400;
+}
+
+.ib-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.ib-btn {
+  min-height: 52px;
+  padding: 0 30px;
+  border-radius: 9px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.ib-btn-light {
+  background: #fff;
+  color: #18233b;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.ib-btn-light:hover {
+  background: #edf6ff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(25, 65, 100, 0.12);
+}
+
+.ib-btn-blue {
+  background: #5b9fe1;
+  color: #fff;
+  border: 1px solid #5b9fe1;
+}
+
+.ib-btn-blue:hover {
+  background: #3988d5;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(55, 130, 205, 0.2);
+}
+
+.ib-hero-bottom {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 105px;
+  align-items: start;
+  margin-top: 75px;
+  position: relative;
+}
+
+.ib-hero-highlights {
+  min-height: 300px;
+  padding: 52px 48px;
+  border-radius: 12px;
+  color: #fff;
+  background:
+    linear-gradient(135deg, rgba(20, 47, 117, 0.25), rgba(0, 21, 75, 0.2)),
+    url("/images/highlights-bg.webp") center / cover,
+    linear-gradient(135deg, #183b91, #0753a8);
+  box-shadow: 0 14px 35px rgba(23, 65, 130, 0.14);
+  position: relative;
+  z-index: 2;
+}
+
+.ib-hero-highlights h2 {
+  margin: 0 0 22px;
+  font-size: 25px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.ib-hero-highlights ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ib-hero-highlights li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.ib-hero-image {
+  width: 100%;
+  height: 430px;
+  margin-bottom: -135px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 18px 45px rgba(30, 70, 100, 0.16);
+}
+
+.ib-hero-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.ib-hero-image:hover img {
+  transform: scale(1.025);
+}
+
+/* Laptop */
+@media (max-width: 1200px) {
+  .ib-hero-top {
+    gap: 45px;
+  }
+
+  .ib-hero-top h1 {
+    font-size: 48px;
+  }
+
+  .ib-hero-bottom {
+    grid-template-columns: 310px 1fr;
+    gap: 55px;
+  }
+
+  .ib-hero-highlights {
+    padding: 40px 32px;
+  }
+
+  .ib-hero-image {
+    height: 380px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .ib-hero-background {
+    padding-top: 45px;
+  }
+
+  .ib-hero-top {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .ib-hero-top h1 {
+    text-align: left;
+    font-size: 46px;
+  }
+
+  .ib-hero-content {
+    padding-top: 0;
+  }
+
+  .ib-hero-bottom {
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+    margin-top: 45px;
+  }
+
+  .ib-hero-highlights {
+    min-height: 270px;
+    padding: 30px 25px;
+  }
+
+  .ib-hero-image {
+    height: 320px;
+    margin-bottom: -70px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .ib-hero {
+    padding-top: 20px;
+  }
+
+  .ib-hero-container {
+    width: calc(100% - 36px);
+  }
+
+  .ib-hero-background {
+    padding-top: 35px;
+  }
+
+  .ib-hero-top h1 {
+    font-size: 36px;
+    letter-spacing: -1px;
+  }
+
+  .ib-hero-content p {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .ib-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ib-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .ib-hero-bottom {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 40px;
+  }
+
+  .ib-hero-highlights {
+    min-height: auto;
+    padding: 30px;
+  }
+
+  .ib-hero-image {
+    height: 260px;
+    margin-bottom: -45px;
+  }
+}

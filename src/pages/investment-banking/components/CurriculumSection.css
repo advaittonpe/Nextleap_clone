@@ -1,0 +1,363 @@
+
+/* =========================================
+   INVESTMENT BANKING - CURRICULUM SECTION
+========================================= */
+
+.ib-curriculum-section {
+  width: 100%;
+  padding: 55px 0 75px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.ib-curriculum-container {
+  width: 68%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+
+.ib-curriculum-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.ib-curriculum-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 16px;
+  border: 1px solid #d8e3ec;
+  border-radius: 5px;
+  color: #70a9dc;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.ib-curriculum-header h2 {
+  margin: 15px 0 0;
+  color: #281923;
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.8px;
+}
+
+/* ACCORDION LIST */
+
+.ib-curriculum-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ib-curriculum-item {
+  width: 100%;
+  border-radius: 11px;
+  background: #fff;
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: background 0.3s ease;
+}
+
+/* ACCORDION BUTTON */
+
+.ib-curriculum-trigger {
+  width: 100%;
+  min-height: 75px;
+  padding: 16px 29px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border: none;
+  background: transparent;
+  color: #24272c;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.ib-curriculum-module-title {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 650;
+}
+
+.ib-curriculum-sessions {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* PLUS / MINUS ICON */
+
+.ib-curriculum-icon {
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #579ce0, #85c9f5);
+  color: #fff;
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 1;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.ib-curriculum-item.active {
+  background: linear-gradient(
+    110deg,
+    #579ce0 0%,
+    #82c5f5 100%
+  );
+}
+
+.ib-curriculum-item.active .ib-curriculum-trigger {
+  color: #fff;
+}
+
+.ib-curriculum-item.active .ib-curriculum-icon {
+  background: #fff;
+  color: #579ce0;
+}
+
+/* EXPANDABLE CONTENT */
+
+.ib-curriculum-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.4s ease;
+}
+
+.ib-curriculum-panel.expanded {
+  grid-template-rows: 1fr;
+}
+
+.ib-curriculum-panel-inner {
+  min-height: 0;
+  overflow: hidden;
+  padding: 0 29px;
+  opacity: 0;
+  transition:
+    opacity 0.3s ease,
+    padding 0.35s ease;
+}
+
+.ib-curriculum-panel.expanded .ib-curriculum-panel-inner {
+  padding: 4px 29px 29px;
+  opacity: 1;
+}
+
+.ib-curriculum-item.active .ib-curriculum-panel-inner {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* DESCRIPTION */
+
+.ib-curriculum-description {
+  margin: 25px 0 14px;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+/* TOPIC LIST */
+
+.ib-curriculum-panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ib-curriculum-panel li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 13px;
+  color: #182d48;
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 450;
+}
+
+.ib-curriculum-panel li:last-child {
+  margin-bottom: 0;
+}
+
+.ib-curriculum-panel li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: #8274ee;
+  transform: rotate(45deg);
+}
+
+/* DOWNLOAD BUTTON */
+
+.ib-curriculum-download {
+  display: flex;
+  justify-content: center;
+  margin-top: 48px;
+}
+
+.ib-curriculum-download a {
+  min-width: 285px;
+  min-height: 52px;
+  padding: 14px 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  background: #579ce0;
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.ib-curriculum-download a:hover {
+  background: #398bd8;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(87, 156, 224, 0.2);
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ib-curriculum-container {
+    width: 78%;
+  }
+
+  .ib-curriculum-header h2 {
+    font-size: 37px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .ib-curriculum-section {
+    padding: 45px 0 60px;
+  }
+
+  .ib-curriculum-container {
+    width: 88%;
+  }
+
+  .ib-curriculum-header h2 {
+    font-size: 33px;
+  }
+
+  .ib-curriculum-module-title {
+    font-size: 17px;
+  }
+
+  .ib-curriculum-sessions {
+    font-size: 15px;
+  }
+
+  .ib-curriculum-trigger {
+    padding: 15px 20px;
+  }
+
+  .ib-curriculum-panel-inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .ib-curriculum-panel.expanded .ib-curriculum-panel-inner {
+    padding: 4px 20px 24px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+  .ib-curriculum-section {
+    padding: 38px 0 50px;
+  }
+
+  .ib-curriculum-container {
+    width: 91%;
+  }
+
+  .ib-curriculum-label {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+
+  .ib-curriculum-header h2 {
+    font-size: 27px;
+  }
+
+  .ib-curriculum-list {
+    gap: 8px;
+  }
+
+  .ib-curriculum-trigger {
+    min-height: 68px;
+    padding: 13px 14px;
+    gap: 10px;
+  }
+
+  .ib-curriculum-module-title {
+    font-size: 15px;
+  }
+
+  .ib-curriculum-sessions {
+    font-size: 13px;
+  }
+
+  .ib-curriculum-icon {
+    width: 30px;
+    height: 30px;
+    font-size: 23px;
+  }
+
+  .ib-curriculum-description {
+    margin-top: 20px;
+    font-size: 14px;
+  }
+
+  .ib-curriculum-panel-inner {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .ib-curriculum-panel.expanded .ib-curriculum-panel-inner {
+    padding: 4px 14px 20px;
+  }
+
+  .ib-curriculum-panel li {
+    font-size: 13px;
+    padding-left: 20px;
+  }
+
+  .ib-curriculum-download {
+    margin-top: 32px;
+  }
+
+  .ib-curriculum-download a {
+    width: 100%;
+    min-width: 0;
+  }
+}

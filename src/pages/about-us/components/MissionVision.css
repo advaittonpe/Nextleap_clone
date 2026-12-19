@@ -1,0 +1,326 @@
+
+/* =========================================
+   MISSION, VISION & PURPOSE
+========================================= */
+
+.about-purpose {
+  position: relative;
+  padding: 75px 40px 90px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 95% 95%,
+      rgba(190, 105, 230, 0.16),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 5% 10%,
+      rgba(105, 177, 235, 0.10),
+      transparent 35%
+    ),
+    #f7f8fc;
+}
+
+.about-purpose-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.95fr 1.9fr;
+  gap: 55px;
+  align-items: stretch;
+}
+
+/* LEFT CONTENT */
+
+.about-purpose-left {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.about-purpose-label {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 8px 13px;
+  border: 1px solid #c9dff2;
+  border-radius: 4px;
+  color: #72aee5;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  margin-bottom: 14px;
+}
+
+.about-purpose-left h2 {
+  color: #28121f;
+  font-size: clamp(30px, 3vw, 40px);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+  margin: 0 0 20px;
+}
+
+.about-purpose-left > p {
+  color: #68717e;
+  font-size: 14.5px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+/* 100% STAT */
+
+.about-purpose-stat {
+  margin-top: auto;
+  padding-top: 28px;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #bcd9f1;
+}
+
+.about-purpose-stat strong {
+  font-size: clamp(65px, 6vw, 88px);
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -3px;
+  background: linear-gradient(100deg, #5598df, #8dc6f4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.about-purpose-stat span {
+  margin-top: 7px;
+  font-size: 14px;
+  color: #28121f;
+  font-weight: 650;
+}
+
+/* CARDS */
+
+.about-purpose-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.about-purpose-card {
+  position: relative;
+  isolation: isolate;
+  min-height: 480px;
+  padding: 42px 26px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+  border-radius: 9px;
+  background: #ffffff;
+  border: 1px solid rgba(220, 225, 232, 0.65);
+  box-shadow: 0 5px 20px rgba(25, 40, 60, 0.025);
+  transition:
+    background 0.45s ease,
+    transform 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+/* ICON */
+
+.about-purpose-icon {
+  position: relative;
+  z-index: 2;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: #8980f4;
+  transition:
+    color 0.4s ease,
+    transform 0.4s ease;
+}
+
+/* CARD TEXT */
+
+.about-purpose-card-content {
+  position: relative;
+  z-index: 2;
+  margin-top: 65px;
+}
+
+.about-purpose-card h3 {
+  color: #24121f;
+  font-size: 21px;
+  line-height: 1.25;
+  font-weight: 650;
+  margin: 0 0 17px;
+  transition: color 0.4s ease;
+}
+
+.about-purpose-card p {
+  color: #69717c;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+  transition: color 0.4s ease;
+}
+
+/* GLOWING ORB */
+
+.about-purpose-orb {
+  position: absolute;
+  z-index: 1;
+  width: 145px;
+  height: 145px;
+  right: -45px;
+  bottom: -35px;
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(0.65);
+  background:
+    repeating-radial-gradient(
+      ellipse at 55% 50%,
+      transparent 0,
+      transparent 4px,
+      rgba(0, 225, 255, 0.85) 5px,
+      transparent 6px,
+      transparent 9px
+    );
+  filter: drop-shadow(0 0 8px rgba(0, 205, 255, 0.45));
+  transition:
+    opacity 0.5s ease,
+    transform 0.6s ease;
+  pointer-events: none;
+}
+
+/* HOVER EFFECT */
+
+.about-purpose-card:hover {
+  background: #303a3a;
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(20, 30, 35, 0.13);
+}
+
+.about-purpose-card:hover .about-purpose-icon {
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.about-purpose-card:hover h3,
+.about-purpose-card:hover p {
+  color: #ffffff;
+}
+
+.about-purpose-card:hover .about-purpose-orb {
+  opacity: 1;
+  transform: scale(1);
+  animation: purposeOrbMove 5s ease-in-out infinite alternate;
+}
+
+@keyframes purposeOrbMove {
+  from {
+    transform: scale(0.95) rotate(-12deg);
+  }
+
+  to {
+    transform: scale(1.15) rotate(15deg);
+  }
+}
+
+/* =========================================
+   ENTRANCE ANIMATION
+========================================= */
+
+@keyframes purposeFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about-purpose-left {
+  animation: purposeFadeUp 0.9s ease both;
+}
+
+.about-purpose-card {
+  animation: purposeFadeUp 0.9s ease both;
+}
+
+.about-purpose-card:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.about-purpose-card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+  .about-purpose-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-purpose-left {
+    max-width: 750px;
+  }
+
+  .about-purpose-stat {
+    margin-top: 35px;
+  }
+
+  .about-purpose-card {
+    min-height: 420px;
+  }
+}
+
+@media (max-width: 700px) {
+  .about-purpose {
+    padding: 55px 22px 65px;
+  }
+
+  .about-purpose-cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .about-purpose-card {
+    min-height: 320px;
+    padding: 30px 25px;
+  }
+
+  .about-purpose-card-content {
+    margin-top: 35px;
+  }
+
+  .about-purpose-left h2 {
+    font-size: 32px;
+  }
+
+  .about-purpose-stat strong {
+    font-size: 68px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-purpose-left,
+  .about-purpose-card {
+    animation: none;
+  }
+
+  .about-purpose-card,
+  .about-purpose-card * {
+    transition: none;
+  }
+
+  .about-purpose-card:hover .about-purpose-orb {
+    animation: none;
+  }
+}

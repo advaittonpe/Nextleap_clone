@@ -1,0 +1,613 @@
+
+/* =========================================
+   CAREER SUCCESS SECTION
+========================================= */
+
+.ib-career-section {
+  width: 100%;
+  padding: 65px 0 75px;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      ellipse at 80% 90%,
+      rgba(190, 219, 255, 0.32),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(231, 190, 239, 0.35),
+      transparent 35%
+    ),
+    #f1f2f4;
+}
+
+.ib-career-container {
+  width: 82%;
+  max-width: 1340px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ib-career-heading {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.ib-career-label {
+  display: inline-block;
+  padding: 8px 13px;
+
+  border: 1px solid #d7e1eb;
+  border-radius: 4px;
+
+  color: #65a5dc;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.ib-career-heading h2 {
+  margin: 0;
+
+  color: #28131f;
+  font-size: clamp(32px, 3vw, 43px);
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+}
+
+/* =========================================
+   CARD GRID
+========================================= */
+
+.ib-career-grid {
+  display: grid;
+  grid-template-columns: 1.48fr 1fr 1fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+/* =========================================
+   LEFT MENTORSHIP CARD
+========================================= */
+
+.ib-career-mentorship-card {
+  min-width: 0;
+  min-height: 500px;
+  padding: 42px 48px 38px;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+  border-radius: 10px;
+
+  background: #05090d;
+  color: #fff;
+
+  box-sizing: border-box;
+}
+
+/* Textured gradient background */
+
+.ib-career-mentorship-background {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 15%,
+      rgba(0, 205, 174, 0.65),
+      transparent 32%
+    ),
+    radial-gradient(
+      ellipse at 90% 100%,
+      rgba(113, 69, 190, 0.65),
+      transparent 38%
+    ),
+    linear-gradient(
+      125deg,
+      transparent 20%,
+      rgba(35, 130, 150, 0.18) 43%,
+      transparent 62%
+    ),
+    #05090d;
+}
+
+.ib-career-mentorship-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background:
+    repeating-radial-gradient(
+      ellipse at 10% 10%,
+      transparent 0,
+      transparent 2px,
+      rgba(90, 225, 211, 0.07) 3px,
+      transparent 4px
+    );
+
+  opacity: 0.65;
+}
+
+.ib-career-mentorship-intro {
+  position: relative;
+  z-index: 1;
+
+  max-width: 360px;
+  margin: 36px 0 20px auto;
+
+  color: #fff;
+  font-size: 25px;
+  font-weight: 650;
+  line-height: 1.32;
+  text-align: right;
+  letter-spacing: -0.4px;
+}
+
+/* Divider */
+
+.ib-career-divider {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  height: 1px;
+  margin: 0 0 32px;
+
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Support items */
+
+.ib-career-support-item {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  grid-template-columns: 62px 1fr;
+  gap: 20px;
+  align-items: start;
+
+  margin-bottom: 27px;
+}
+
+.ib-career-support-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: #f5f6fa;
+  color: #26303a;
+}
+
+.ib-career-support-item h4 {
+  margin: 0 0 11px;
+
+  color: #fff;
+  font-size: 19px;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.ib-career-support-item p {
+  margin: 0;
+
+  color: #f0f0f0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   MIDDLE AND RIGHT CARDS
+========================================= */
+
+.ib-career-info-card {
+  min-width: 0;
+  min-height: 500px;
+  padding: 43px 30px 30px;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.38);
+  color: #25141d;
+
+  box-sizing: border-box;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease;
+}
+
+.ib-career-info-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 12px 30px rgba(31, 42, 65, 0.09);
+}
+
+/* =========================================
+   BLUE PLANET DECORATION
+========================================= */
+
+.ib-career-planet {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 38px;
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ib-career-planet-blue::before {
+  content: "";
+  width: 78px;
+  height: 78px;
+
+  position: absolute;
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle at 35% 25%,
+      #75b6ff,
+      #2469e9 65%,
+      #5d55e9 100%
+    );
+
+  box-shadow:
+    inset -8px -8px 15px rgba(43, 40, 180, 0.2),
+    0 8px 18px rgba(73, 109, 224, 0.12);
+}
+
+.ib-career-planet-ring {
+  width: 104px;
+  height: 29px;
+
+  position: absolute;
+  top: 41px;
+  left: -2px;
+
+  border-radius: 50%;
+  background: linear-gradient(
+    90deg,
+    #a9a0f5,
+    #5a9cf5,
+    #a7a1f6
+  );
+
+  transform: rotate(-14deg);
+  opacity: 0.9;
+}
+
+.ib-career-planet-star {
+  position: absolute;
+  top: 1px;
+  right: -4px;
+
+  color: #7568ed;
+  font-size: 31px;
+}
+
+/* =========================================
+   CARD HEADINGS
+========================================= */
+
+.ib-career-info-card h3 {
+  position: relative;
+  z-index: 1;
+
+  margin: 0 0 22px;
+
+  color: #25141d;
+  font-size: 23px;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.4px;
+}
+
+/* =========================================
+   CAREER ROLE LIST
+========================================= */
+
+.ib-career-role-list,
+.ib-career-salary-list {
+  position: relative;
+  z-index: 1;
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ib-career-role-list li,
+.ib-career-salary-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  margin-bottom: 15px;
+
+  color: #30232d;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ib-career-star {
+  flex-shrink: 0;
+  color: #65a5dc;
+  font-size: 18px;
+  line-height: 1.1;
+}
+
+/* Explore link */
+
+.ib-career-explore-link {
+  position: relative;
+  z-index: 1;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+
+  margin-top: auto;
+  padding-top: 28px;
+
+  color: #626773;
+  text-decoration: none;
+
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: 0.1px;
+
+  transition: color 0.3s ease;
+}
+
+.ib-career-explore-link:hover {
+  color: #559be0;
+}
+
+/* =========================================
+   SALARY SPHERE
+========================================= */
+
+.ib-career-sphere {
+  width: 98px;
+  height: 98px;
+  margin-bottom: 38px;
+
+  position: relative;
+  border-radius: 50%;
+
+  background:
+    repeating-radial-gradient(
+      ellipse at 35% 35%,
+      transparent 0,
+      transparent 4px,
+      rgba(255, 255, 255, 0.2) 5px,
+      transparent 7px
+    ),
+    conic-gradient(
+      from 35deg,
+      #f5a329,
+      #f47b22,
+      #173d87,
+      #087bb9,
+      #0e4e9a,
+      #f5a329
+    );
+
+  box-shadow:
+    inset -9px -8px 16px rgba(0, 0, 0, 0.2),
+    inset 5px 5px 14px rgba(255, 255, 255, 0.25),
+    0 8px 15px rgba(29, 53, 106, 0.12);
+}
+
+.ib-career-salary-list li {
+  margin-bottom: 13px;
+}
+
+.ib-career-salary-note {
+  position: relative;
+  z-index: 1;
+
+  margin: 8px 0 25px;
+
+  color: #626773;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Salary highlight */
+
+.ib-career-salary-highlight {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  margin-top: auto;
+}
+
+.ib-career-salary-highlight strong {
+  color: #77b5ed;
+  font-size: 47px;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+}
+
+.ib-career-salary-highlight span {
+  color: #25141d;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .ib-career-container {
+    width: 90%;
+  }
+
+  .ib-career-grid {
+    grid-template-columns: 1.35fr 1fr 1fr;
+    gap: 18px;
+  }
+
+  .ib-career-mentorship-card {
+    padding: 32px 27px;
+  }
+
+  .ib-career-mentorship-intro {
+    font-size: 22px;
+  }
+
+  .ib-career-info-card {
+    padding: 35px 22px 25px;
+  }
+
+  .ib-career-info-card h3 {
+    font-size: 20px;
+  }
+
+  .ib-career-salary-highlight strong {
+    font-size: 39px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .ib-career-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ib-career-mentorship-card {
+    grid-column: 1 / -1;
+    min-height: 430px;
+  }
+
+  .ib-career-info-card {
+    min-height: 470px;
+  }
+
+  .ib-career-heading h2 {
+    font-size: 34px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .ib-career-section {
+    padding: 45px 0 55px;
+  }
+
+  .ib-career-container {
+    width: 90%;
+  }
+
+  .ib-career-heading {
+    margin-bottom: 28px;
+  }
+
+  .ib-career-heading h2 {
+    font-size: 29px;
+  }
+
+  .ib-career-heading h2 br {
+    display: none;
+  }
+
+  .ib-career-label {
+    font-size: 14px;
+  }
+
+  .ib-career-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .ib-career-mentorship-card {
+    grid-column: auto;
+    min-height: 470px;
+    padding: 30px 25px;
+  }
+
+  .ib-career-mentorship-intro {
+    margin-top: 25px;
+    font-size: 22px;
+  }
+
+  .ib-career-support-item {
+    grid-template-columns: 52px 1fr;
+    gap: 14px;
+  }
+
+  .ib-career-support-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .ib-career-support-item h4 {
+    font-size: 17px;
+  }
+
+  .ib-career-support-item p {
+    font-size: 14px;
+  }
+
+  .ib-career-info-card {
+    min-height: 440px;
+    padding: 30px 25px;
+  }
+
+  .ib-career-info-card h3 {
+    font-size: 22px;
+  }
+
+  .ib-career-salary-highlight strong {
+    font-size: 42px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .ib-career-info-card,
+  .ib-career-explore-link {
+    transition: none;
+  }
+}

@@ -1,0 +1,751 @@
+
+/* =========================================
+   ENROLMENT PAGE
+========================================= */
+
+.enroll-page {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  padding: 45px 35px 65px;
+  background:
+    radial-gradient(
+      circle at 78% 38%,
+      rgba(21, 55, 105, 0.12),
+      transparent 30%
+    ),
+    #061127;
+  color: #e8edf8;
+  font-family: inherit;
+}
+
+/* =========================================
+   BACK TO HOME
+========================================= */
+
+.enroll-back-button {
+  position: absolute;
+  top: 18px;
+  left: 17px;
+  z-index: 5;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 13px 18px;
+  border: 1px solid rgba(82, 157, 255, 0.35);
+  border-radius: 10px;
+
+  background: linear-gradient(110deg, #287dcc, #174a91);
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 650;
+  cursor: pointer;
+
+  box-shadow: 0 0 22px rgba(43, 137, 237, 0.45);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.enroll-back-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 28px rgba(43, 137, 237, 0.6);
+}
+
+/* =========================================
+   MAIN LAYOUT
+========================================= */
+
+.enroll-layout {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 475px 450px;
+  justify-content: space-between;
+  align-items: start;
+  gap: 50px;
+
+  padding-top: 0;
+}
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+.enroll-form-card {
+  width: 100%;
+  padding: 25px 24px 23px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(17, 29, 53, 0.98),
+    rgba(12, 23, 44, 0.98)
+  );
+
+  border: 1px solid rgba(87, 112, 157, 0.17);
+  border-radius: 17px;
+
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.2);
+}
+
+/* =========================================
+   FORM HEADING
+========================================= */
+
+.enroll-form-heading h1 {
+  margin: 0 0 19px;
+
+  color: #eaf0fc;
+  font-size: 22px;
+  font-weight: 750;
+  line-height: 1.35;
+  letter-spacing: -0.5px;
+}
+
+.enroll-form-heading p {
+  margin: 0 0 16px;
+
+  color: #b8c3d6;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* =========================================
+   FORM
+========================================= */
+
+.enroll-form {
+  padding: 25px 24px 23px;
+
+  background: rgba(23, 33, 56, 0.55);
+  border: 1px solid rgba(90, 113, 157, 0.13);
+  border-radius: 15px;
+}
+
+/* =========================================
+   FORM FIELDS
+========================================= */
+
+.enroll-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.enroll-field > label {
+  color: #cbd4e3;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.enroll-field input:not([type="radio"]),
+.enroll-field select {
+  width: 100%;
+  height: 48px;
+
+  padding: 0 14px;
+
+  border: 1px solid #293751;
+  border-radius: 10px;
+
+  outline: none;
+
+  background: rgba(16, 26, 46, 0.9);
+  color: #f0f4fb;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+.enroll-field input::placeholder {
+  color: #788397;
+  opacity: 1;
+}
+
+.enroll-field input:focus,
+.enroll-field select:focus {
+  border-color: #3b91e8;
+  background: #111f39;
+  box-shadow: 0 0 0 3px rgba(59, 145, 232, 0.12);
+}
+
+.enroll-field select {
+  cursor: pointer;
+}
+
+.enroll-field select option {
+  background: #111c32;
+  color: #ffffff;
+}
+
+.enroll-currency-note {
+  color: #8798b2;
+  font-size: 11px;
+}
+
+/* =========================================
+   ADDRESS GRID
+========================================= */
+
+.enroll-address-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 10px;
+}
+
+.enroll-address-grid input {
+  min-width: 0;
+}
+
+/* =========================================
+   COUPON
+========================================= */
+
+.enroll-coupon-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 74px;
+  align-items: center;
+  gap: 10px;
+}
+
+.enroll-apply-button {
+  height: 45px;
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(110deg, #388bd0, #1b4e91);
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    filter 0.2s ease;
+}
+
+.enroll-apply-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.15);
+}
+
+.enroll-coupon-message {
+  margin: 3px 0 0;
+  color: #9fc8fa;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   PAYMENT METHOD
+========================================= */
+
+.enroll-payment-field {
+  margin-top: 32px;
+  margin-bottom: 30px;
+}
+
+.enroll-payment-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  width: fit-content;
+  min-width: 115px;
+  padding: 15px 20px;
+
+  border: 1px solid #34415b;
+  border-radius: 13px;
+
+  background: rgba(12, 24, 43, 0.75);
+  color: #e5ebf5 !important;
+
+  font-size: 15px !important;
+  cursor: pointer;
+}
+
+.enroll-payment-option input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.enroll-radio-indicator {
+  position: relative;
+  width: 14px;
+  height: 14px;
+
+  border: 1px solid #a1b2c9;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.enroll-payment-option input:checked + .enroll-radio-indicator {
+  border-color: #46d99a;
+}
+
+.enroll-payment-option input:checked + .enroll-radio-indicator::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+
+  border-radius: 50%;
+  background: #46d99a;
+}
+
+.enroll-payment-option:has(input:checked) {
+  border-color: #3a8ed4;
+  background: rgba(39, 95, 150, 0.15);
+}
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.enroll-submit-button {
+  width: 100%;
+  min-height: 46px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(105deg, #348bd1, #194b91);
+  color: #07172e;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  box-shadow: 0 6px 20px rgba(26, 104, 190, 0.17);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+.enroll-submit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(26, 104, 190, 0.3);
+  filter: brightness(1.1);
+}
+
+.enroll-submit-button span {
+  font-size: 19px;
+}
+
+/* =========================================
+   FORM MESSAGE
+========================================= */
+
+.enroll-form-message {
+  margin: 0 0 15px;
+  padding: 12px 14px;
+
+  border: 1px solid rgba(70, 150, 220, 0.25);
+  border-radius: 9px;
+
+  background: rgba(36, 100, 160, 0.14);
+  color: #b9d9fb;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   TERMS AND CONDITIONS
+========================================= */
+
+.enroll-terms {
+  margin: 13px 0 0;
+
+  color: #929fb4;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.enroll-terms a {
+  color: #2366ed;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.enroll-terms a:hover {
+  color: #65a9ff;
+}
+
+/* =========================================
+   RIGHT INFORMATION CARD
+========================================= */
+
+.enroll-info-card {
+  width: 100%;
+  min-height: 450px;
+
+  margin-top: 43px;
+  padding: 45px 25px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  background: linear-gradient(
+    145deg,
+    rgba(15, 27, 49, 0.97),
+    rgba(10, 22, 42, 0.97)
+  );
+
+  border: 1px solid rgba(87, 112, 157, 0.16);
+  border-radius: 18px;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.enroll-logo {
+  width: 130px;
+  height: 60px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 18px;
+
+  background: #ffffff;
+  border-radius: 13px;
+}
+
+.enroll-logo-text {
+  color: #101a2a;
+  font-size: 19px;
+  font-weight: 850;
+  letter-spacing: -1px;
+}
+
+.enroll-logo-text span {
+  color: #245eea;
+}
+
+/* =========================================
+   INFORMATION TEXT
+========================================= */
+
+.enroll-info-card h2 {
+  margin: 0 0 10px;
+
+  color: #eaf0fc;
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.enroll-info-description {
+  margin: 0;
+
+  color: #b9c5d7;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* =========================================
+   BLUE INDICATOR
+========================================= */
+
+.enroll-info-indicator {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 47px 0 34px;
+}
+
+.enroll-info-indicator span {
+  width: 13px;
+  height: 13px;
+
+  border-radius: 50%;
+  background: #368fd9;
+
+  box-shadow: 0 0 0 4px rgba(54, 143, 217, 0.12);
+
+  animation: enroll-pulse 2s ease-in-out infinite;
+}
+
+@keyframes enroll-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 4px rgba(54, 143, 217, 0.12);
+  }
+
+  50% {
+    box-shadow: 0 0 0 9px rgba(54, 143, 217, 0.04);
+  }
+}
+
+.enroll-info-footer {
+  width: 100%;
+  margin: 0;
+
+  color: #bac5d6;
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+  .enroll-layout {
+    max-width: 900px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+    gap: 30px;
+  }
+
+  .enroll-info-card {
+    min-height: 400px;
+    padding: 35px 22px;
+  }
+}
+
+/* =========================================
+   MOBILE AND SMALL TABLET
+========================================= */
+
+@media (max-width: 760px) {
+  .enroll-page {
+    padding: 90px 18px 45px;
+  }
+
+  .enroll-back-button {
+    top: 18px;
+    left: 18px;
+  }
+
+  .enroll-layout {
+    max-width: 520px;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .enroll-form-card {
+    padding: 22px 17px;
+  }
+
+  .enroll-form {
+    padding: 20px 15px;
+  }
+
+  .enroll-form-heading h1 {
+    font-size: 21px;
+  }
+
+  .enroll-form-heading p {
+    font-size: 14px;
+  }
+
+  .enroll-info-card {
+    min-height: auto;
+    margin-top: 0;
+    padding: 30px 22px;
+  }
+
+  .enroll-info-indicator {
+    margin: 30px 0 25px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+  .enroll-page {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .enroll-form-card {
+    padding: 19px 12px;
+  }
+
+  .enroll-form {
+    padding: 18px 12px;
+  }
+
+  .enroll-address-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .enroll-info-card h2 {
+    font-size: 22px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .enroll-info-indicator span {
+    animation: none;
+  }
+
+  .enroll-back-button,
+  .enroll-apply-button,
+  .enroll-submit-button,
+  .enroll-field input,
+  .enroll-field select {
+    transition: none;
+  }
+}
+
+/* =========================================
+   FORM VALIDATION ERRORS
+========================================= */
+
+.enroll-error {
+  display: block;
+  margin-top: 2px;
+  color: #ff8585;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.enroll-field input[aria-invalid="true"] {
+  border-color: #ed6868;
+  box-shadow: 0 0 0 2px rgba(237, 104, 104, 0.1);
+}
+
+.enroll-field input[aria-invalid="true"]:focus {
+  border-color: #ff8585;
+  box-shadow: 0 0 0 3px rgba(237, 104, 104, 0.13);
+}
+
+.enroll-form-message[role="alert"] {
+  border-color: rgba(237, 104, 104, 0.3);
+  background: rgba(180, 55, 55, 0.12);
+  color: #ffaaaa;
+}
+
+.enroll-address-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 5px;
+}
+
+
+/* =========================================
+   COUPON STATUS
+========================================= */
+
+.enroll-coupon-message.coupon-success {
+  color: #55d99b;
+}
+
+.enroll-coupon-message.coupon-error {
+  color: #ff8585;
+}
+
+.enroll-coupon-hints {
+  margin-top: 5px;
+  color: #8495ae;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   PRICE SUMMARY
+========================================= */
+
+.enroll-price-summary {
+  margin: 20px 0 25px;
+  padding: 18px 16px;
+
+  border: 1px solid #30415e;
+  border-radius: 12px;
+
+  background: rgba(9, 21, 40, 0.7);
+}
+
+.enroll-price-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+
+  margin-bottom: 13px;
+
+  color: #b8c5d9;
+  font-size: 13px;
+}
+
+.enroll-discount-label {
+  color: #55d99b;
+}
+
+.enroll-discount-value {
+  color: #55d99b;
+}
+
+.enroll-price-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+
+  padding-top: 14px;
+  border-top: 1px solid #34435c;
+
+  color: #f0f5ff;
+  font-size: 15px;
+}
+
+.enroll-price-total strong:last-child {
+  color: #59a9ff;
+  font-size: 19px;
+}
+
+.enroll-remove-coupon {
+  margin-top: 13px;
+  padding: 0;
+  border: none;
+
+  background: transparent;
+  color: #ff9292;
+
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.enroll-remove-coupon:hover {
+  text-decoration: underline;
+}
+
+

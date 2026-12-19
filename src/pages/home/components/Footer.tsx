@@ -1,3 +1,4 @@
+
 import {
   FaLinkedinIn,
   FaInstagram,
@@ -6,6 +7,7 @@ import {
   FaTwitter,
 } from "react-icons/fa";
 
+import { useRegion } from "../../../context/RegionContext";
 import "./Footer.css";
 
 const programs = [
@@ -78,6 +80,7 @@ const socialLinks = [
     url: "https://twitter.com/",
   },
 ];
+
 function FooterLinks({
   title,
   links,
@@ -111,22 +114,19 @@ function FooterLinks({
 }
 
 export default function Footer() {
+  const { config } = useRegion();
+
   return (
     <footer className="site-footer">
-
       <div className="footer-background-glow" />
 
       <div className="footer-content">
-
-        {/* MAIN FOOTER GRID */}
-
         <div className="footer-main-grid">
 
           {/* BRAND AND CONTACT */}
 
           <div className="footer-brand-column">
-
-            <a href="#home" className="footer-logo">
+            <a href={`/${config.code}`} className="footer-logo">
               NEXT<span>LEAP</span>
             </a>
 
@@ -138,65 +138,45 @@ export default function Footer() {
             </p>
 
             <div className="footer-contact-block">
-
               <span>Our Office</span>
 
               <strong>
-                Office 1848
-                <br />
-                92 Castle Street
-                <br />
-                Belfast
-                <br />
-                Northern Ireland
-                <br />
-                BT1 1HE, United Kingdom
+                {config.officeLines.map((line, index) => (
+                  <span key={index}>
+                    {line}
+                    {index !== config.officeLines.length - 1 && <br />}
+                  </span>
+                ))}
               </strong>
-
             </div>
 
             <div className="footer-contact-block">
-
               <span>Email</span>
 
-              <a href="mailto:support@nextleapeducation.com">
-                support@nextleapeducation.com
+              <a href={`mailto:${config.email}`}>
+                {config.email}
               </a>
-
             </div>
 
             <div className="footer-contact-block">
-
               <span>Phone</span>
 
-              <a href="tel:+447441924582">
-                +44 74419 24582
+              <a href={`tel:${config.phone}`}>
+                {config.phoneDisplay}
               </a>
-
             </div>
-
           </div>
 
-          {/* PROGRAMS */}
+          {/* PROGRAMS AND COMPANY */}
 
           <div className="footer-program-column">
-
-            <FooterLinks
-              title="Programs"
-              links={programs}
-            />
-
-            <FooterLinks
-              title="Company"
-              links={company}
-            />
-
+            <FooterLinks title="Programs" links={programs} />
+            <FooterLinks title="Company" links={company} />
           </div>
 
-          {/* CAREER AND POLICIES */}
+          {/* CAREER SERVICES AND POLICIES */}
 
           <div className="footer-career-column">
-
             <FooterLinks
               title="Career Services"
               links={careerServices}
@@ -206,30 +186,21 @@ export default function Footer() {
               title="Support & Policies"
               links={policies}
             />
-
           </div>
 
           {/* RESOURCES */}
 
           <div className="footer-resources-column">
-
-            <FooterLinks
-              title="Resources"
-              links={resources}
-            />
-
+            <FooterLinks title="Resources" links={resources} />
           </div>
-
         </div>
 
         {/* SOCIAL MEDIA */}
 
         <div className="footer-social-row">
-
           <h3>Stay Connected</h3>
 
           <div className="footer-social-icons">
-
             {socialLinks.map(({ name, Icon, url }) => (
               <a
                 key={name}
@@ -238,7 +209,7 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 aria-label={name}
               >
-                <Icon size={20} strokeWidth={2} />
+                <Icon size={20} />
               </a>
             ))}
 
@@ -271,15 +242,12 @@ export default function Footer() {
             >
               G
             </a>
-
           </div>
-
         </div>
 
         {/* COPYRIGHT */}
 
         <div className="footer-bottom">
-
           <p>
             © 2026 NextLeap Educations. All Rights Reserved to
             <strong> NextLeap Recruitment.</strong>
@@ -292,9 +260,7 @@ export default function Footer() {
             <span>|</span>
             <a href="#contact">Contact</a>
           </div>
-
         </div>
-
       </div>
 
       {/* DECORATIVE DIGITAL GLOBE */}
@@ -305,8 +271,6 @@ export default function Footer() {
         <div className="footer-globe-ring ring-two" />
         <div className="footer-globe-ring ring-three" />
       </div>
-
     </footer>
   );
 }
-
