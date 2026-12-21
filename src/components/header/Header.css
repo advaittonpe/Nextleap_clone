@@ -1217,3 +1217,35 @@
     border-bottom: 1px solid #edf0f4;
   }
 }
+
+/* =========================================
+   COUNTRY FLAGS
+========================================= */
+
+.country-flag-image {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  object-fit: cover;
+  border-radius: 50%;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+.country-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.country-dropdown a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.country-dropdown a .country-flag-image {
+  width: 22px;
+  height: 22px;
+}

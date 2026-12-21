@@ -1,4 +1,3 @@
-
 import { Fragment, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 
@@ -36,10 +35,6 @@ interface NavigationMenu {
   }[];
 }
 
-// ==========================================
-// SKILL PROGRAMMES
-// ==========================================
-
 const courses: CourseLink[] = [
   ["Data Analytics", "/data-analytics"],
   ["Data Science", "/data-science"],
@@ -56,23 +51,11 @@ const menus: NavigationMenu[] = [
     type: "skill",
     heading: "COURSE FORMATS",
     items: [
-      {
-        label: "Live Mentor-Led Courses",
-        submenu: courses,
-      },
-      {
-        label: "Recorded Courses",
-        submenu: courses,
-      },
-      {
-        label: "Compare Learning Formats",
-      },
-      {
-        label: "Master's Programmes",
-      },
-      {
-        label: "Corporate Training",
-      },
+      { label: "Live Mentor-Led Courses", submenu: courses },
+      { label: "Recorded Courses", submenu: courses },
+      { label: "Compare Learning Formats" },
+      { label: "Master's Programmes" },
+      { label: "Corporate Training" },
     ],
   },
   {
@@ -108,21 +91,15 @@ const menus: NavigationMenu[] = [
   },
 ];
 
-// ==========================================
 // COUNTRIES
-// ==========================================
-
 const countries: Record<string, { name: string; flag: string }> = {
-  uk: { name: "UK", flag: "🇬🇧" },
-  in: { name: "IND", flag: "🇮🇳" },
-  us: { name: "US", flag: "🇺🇸" },
-  au: { name: "AUS", flag: "🇦🇺" },
+  uk: { name: "UK", flag: "https://flagcdn.com/w40/gb.png" },
+  in: { name: "IND", flag: "https://flagcdn.com/w40/in.png" },
+  us: { name: "US", flag: "https://flagcdn.com/w40/us.png" },
+  au: { name: "AUS", flag: "https://flagcdn.com/w40/au.png" },
 };
 
-// ==========================================
 // INDIA-SPECIFIC NAVIGATION
-// ==========================================
-
 const indiaMenus: NavigationMenu[] = [
   menus[0],
   {
@@ -143,10 +120,6 @@ const indiaMenus: NavigationMenu[] = [
   menus[2],
 ];
 
-// ==========================================
-// HEADER COMPONENT
-// ==========================================
-
 export default function Header() {
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
   const [activeSubmenu, setActiveSubmenu] = useState<string | null>(null);
@@ -158,21 +131,13 @@ export default function Header() {
   const location = useLocation();
   const navigate = useNavigate();
 
-  // Current region
   const pathParts = location.pathname.split("/");
   const region = countries[pathParts[1]] ? pathParts[1] : "uk";
 
   const currentCountry = countries[region];
-
-  // India gets additional language menu
   const regionMenus = region === "in" ? indiaMenus : menus;
 
-  // Add region prefix to navigation links
   const regionPath = (path: string) => `/${region}${path}`;
-
-  // ==========================================
-  // MENU HELPERS
-  // ==========================================
 
   const cancelMenuClose = () => {
     if (menuCloseTimer.current) {
@@ -207,17 +172,10 @@ export default function Header() {
 
   const isDesktop = () => window.innerWidth > 1050;
 
-  // ==========================================
-  // CHANGE REGION
-  // ==========================================
-
   const changeRegion = (newRegion: string) => {
     const currentPath = location.pathname;
-
     const pagePath = currentPath.replace(/^\/(uk|in|us|au)/, "");
 
-    // Language pages are India-specific.
-    // Redirect to the new region homepage when switching away.
     const nextPath =
       newRegion !== "in" &&
       (pagePath.startsWith("/languages") ||
@@ -226,13 +184,8 @@ export default function Header() {
         : `/${newRegion}${pagePath}`;
 
     navigate(`${nextPath}${location.search}${location.hash}`);
-
     closeMenus();
   };
-
-  // ==========================================
-  // TOGGLE MENUS
-  // ==========================================
 
   const toggleMenu = (label: string) => {
     setActiveMenu((current) => {
@@ -251,10 +204,6 @@ export default function Header() {
       current === label ? null : label
     );
   };
-
-  // ==========================================
-  // RENDER
-  // ==========================================
 
   return (
     <header className="site-header">
@@ -339,7 +288,11 @@ export default function Header() {
               }}
               aria-expanded={countryOpen}
             >
-              <span className="uk-flag">{currentCountry.flag}</span>
+              <img
+                className="country-flag-image"
+                src={currentCountry.flag}
+                alt={currentCountry.name}
+              />
               {currentCountry.name}
               <ChevronDown size={13} />
             </button>
@@ -358,7 +311,12 @@ export default function Header() {
                       changeRegion(code);
                     }}
                   >
-                    {country.flag} {country.name}
+                    <img
+                      className="country-flag-image"
+                      src={country.flag}
+                      alt={country.name}
+                    />
+                    <span>{country.name}</span>
                   </a>
                 ))}
               </div>

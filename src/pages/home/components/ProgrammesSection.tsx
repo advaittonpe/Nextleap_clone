@@ -7,9 +7,6 @@ interface Programme {
   id: number;
   title: string;
   category: string;
-  price: string;
-  originalPrice?: string;
-  discount?: string;
   theme: string;
   image: string;
   link: string;
@@ -20,9 +17,6 @@ const programmes: Programme[] = [
     id: 1,
     category: "Live Programme · Project-based learning",
     title: "Data Analytics Programme: Excel, SQL, Power BI and Python",
-    price: "£1,699",
-    originalPrice: "£2,299",
-    discount: "38% OFF",
     theme: "analytics",
     image: "/images/programme-analytics.webp",
     link: "/uk/data-analytics",
@@ -31,7 +25,6 @@ const programmes: Programme[] = [
     id: 2,
     category: "Live Programme · Project-based learning",
     title: "Data Science Programme: Python, Statistics and Machine Learning",
-    price: "£1,799",
     theme: "datascience",
     image: "/images/programme-data-science.webp",
     link: "/uk/data-science",
@@ -40,7 +33,6 @@ const programmes: Programme[] = [
     id: 3,
     category: "Live Programme · Project-based learning",
     title: "Data Analytics with Generative AI Programme",
-    price: "£1,899",
     theme: "genai",
     image: "/images/programme-genai.webp",
     link: "/uk/generative-ai",
@@ -49,7 +41,6 @@ const programmes: Programme[] = [
     id: 4,
     category: "Live Programme · Project-based learning",
     title: "Agentic AI Programme: Build and Deploy AI Agents",
-    price: "£2,499",
     theme: "agentic",
     image: "/images/programme-agentic.webp",
     link: "/uk/agentic-ai",
@@ -58,7 +49,6 @@ const programmes: Programme[] = [
     id: 5,
     category: "Live Programme · Project-based learning",
     title: "Cyber Security Programme",
-    price: "£1,699",
     theme: "cyber",
     image: "/images/programme-cyber.webp",
     link: "/uk/cyber-security",
@@ -67,7 +57,6 @@ const programmes: Programme[] = [
     id: 6,
     category: "Live Programme · Project-based learning",
     title: "Investment Banking Programme",
-    price: "£1,699",
     theme: "banking",
     image: "/images/programme-banking.webp",
     link: "/uk/investment-banking",
@@ -76,14 +65,17 @@ const programmes: Programme[] = [
     id: 7,
     category: "Live Programme · Project-based learning",
     title: "Supply Chain and Logistics Programme",
-    price: "£1,699",
     theme: "supply",
     image: "/images/programme-supply.webp",
     link: "/uk/supply-chain-logistics",
   },
 ];
 
-function ProgrammeRow({ programme }: { programme: Programme }) {
+function ProgrammeRow({
+  programme,
+}: {
+  programme: Programme;
+}) {
   return (
     <article className="programme-row">
       <div className={`programme-image programme-${programme.theme}`}>
@@ -107,37 +99,6 @@ function ProgrammeRow({ programme }: { programme: Programme }) {
         </a>
 
         <div className="programme-divider" />
-
-        <div className="programme-purchase">
-          <div className="programme-pricing">
-            {programme.discount && (
-              <span className="programme-discount">
-                {programme.discount}
-              </span>
-            )}
-
-            <div className="programme-price-line">
-              {programme.originalPrice && (
-                <span className="programme-original-price">
-                  {programme.originalPrice}
-                </span>
-              )}
-
-              <strong className="programme-current-price">
-                {programme.price}
-              </strong>
-            </div>
-          </div>
-
-          <a
-            href={`/uk/enroll?program=${encodeURIComponent(
-              programme.title
-            )}&amount=${encodeURIComponent(programme.price)}`}
-            className="programme-enrol-button"
-          >
-            Enrol Now
-          </a>
-        </div>
 
         <a
           href={programme.link}

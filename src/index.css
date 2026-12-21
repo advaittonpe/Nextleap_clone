@@ -1,14 +1,28 @@
 
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
 
+/* Global typography */
 :root {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Inter", sans-serif;
   color: #171717;
   background: #ffffff;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+
+  --font-primary: "Inter", sans-serif;
+
+  --text-body: 16px;
+  --text-small: 14px;
+
+  --heading-h1: clamp(36px, 4vw, 52px);
+  --heading-h2: clamp(30px, 3vw, 40px);
+  --heading-h3: 24px;
+
+  --line-heading: 1.2;
+  --line-body: 1.7;
 }
 
 * {
@@ -17,23 +31,50 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  font-family: var(--font-primary);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: var(--line-body);
 }
 
-button,
-input,
-textarea,
-select {
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  color: inherit;
+  line-height: var(--line-heading);
+}
+
+h1 {
+  font-size: var(--heading-h1);
+  font-weight: 700;
+}
+
+h2 {
+  font-size: var(--heading-h2);
+  font-weight: 700;
+}
+
+h3 {
+  font-size: var(--heading-h3);
+  font-weight: 600;
+}
+
+p {
+  font-family: var(--font-primary);
+  font-weight: 400;
+}
+
+button, input, textarea, select {
   font: inherit;
 }
 
-button,
-a {
+button, a {
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -46,12 +87,8 @@ img {
   display: block;
   max-width: 100%;
 }
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 90px;
-}
 
-/* Respect users who prefer reduced motion */
+/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
