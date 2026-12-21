@@ -1,12 +1,17 @@
 
+/* =========================================
+   MAIN HERO
+========================================= */
+
 .homepage-hero {
   position: relative;
   width: 100%;
-  min-height: 790px;
+  min-height: 760px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
   align-items: center;
+
   background: linear-gradient(
     180deg,
     #f7fbff 0%,
@@ -16,12 +21,15 @@
   );
 }
 
-/* Background glow */
+/* =========================================
+   BACKGROUND GLOW
+========================================= */
 
 .hero-background-glow {
   position: absolute;
   inset: 0;
   pointer-events: none;
+
   background:
     radial-gradient(
       ellipse at 50% 35%,
@@ -41,7 +49,9 @@
     );
 }
 
-/* Curved glowing arc */
+/* =========================================
+   CURVED LIGHT ARC
+========================================= */
 
 .hero-light-arc {
   position: absolute;
@@ -49,39 +59,55 @@
   height: 520px;
   left: -6%;
   bottom: -285px;
+
   border-radius: 50% 50% 0 0;
   border-top: 4px solid rgba(255, 255, 255, 0.75);
+
   box-shadow:
     0 -8px 25px rgba(255, 255, 255, 0.35),
     0 -20px 65px rgba(255, 255, 255, 0.2);
+
   pointer-events: none;
 }
 
-/* Main content */
+/* =========================================
+   HERO CONTENT
+========================================= */
 
 .hero-content {
-  width: 100%;
-  max-width: 1450px;
-  margin: 0 auto;
-  padding: 45px 35px 0;
   position: relative;
   z-index: 2;
+
+  width: 100%;
+  max-width: 1450px;
+
+  margin: 0 auto;
+  padding: 38px 35px 85px;
+
   display: flex;
   flex-direction: column;
   align-items: center;
+
   text-align: center;
 }
 
-/* Label */
+/* =========================================
+   BRAND LABEL
+========================================= */
 
 .hero-label {
   position: relative;
-  margin-bottom: 22px;
-  padding: 10px 23px;
+
+  margin-bottom: 17px;
+  padding: 8px 21px;
+
   border: 1px solid #8baed1;
+
   color: #5599d8;
   font-size: 24px;
-  font-weight: 650;
+  line-height: 1.35;
+  font-weight: 600;
+
   background: rgba(255, 255, 255, 0.25);
 }
 
@@ -90,7 +116,7 @@
   position: absolute;
   width: 26px;
   height: 1px;
-  left: -17px;
+  left: -14px;
   top: -1px;
   background: #8baed1;
 }
@@ -100,84 +126,106 @@
   position: absolute;
   width: 1px;
   height: 26px;
-  left: -17px;
-  top: -17px;
+  left: -14px;
+  top: -15px;
   background: #8baed1;
 }
 
-/* Main heading */
+/* =========================================
+   MAIN HEADING
+========================================= */
 
 .hero-heading {
-  margin: 0;
   max-width: 1200px;
+  margin: 0;
+
   color: #080808;
-  font-size: clamp(48px, 5.2vw, 88px);
-  font-weight: 650;
-  line-height: 1.17;
+
+  font-size: clamp(48px, 4.8vw, 80px);
+  font-weight: 550;
+
+  line-height: 1.16;
   letter-spacing: -2px;
 }
 
-/* Gradient highlight */
+/* =========================================
+   GRADIENT HIGHLIGHT
+========================================= */
 
 .hero-highlight {
   width: fit-content;
   max-width: 100%;
+
   margin-top: 5px;
-  padding: 0 15px 5px;
+  padding: 0 13px 5px;
+
   border-radius: 9px;
   color: #ffffff;
+
   background:
-    linear-gradient(
-      110deg,
-      rgba(34, 25, 87, 0.88),
-      rgba(24, 100, 172, 0.85),
-      rgba(48, 155, 218, 0.88)
-    ),
     repeating-linear-gradient(
       125deg,
-      #20246f 0px,
-      #20246f 8px,
-      #338bd0 9px,
-      #338bd0 17px
+      rgba(255, 255, 255, 0.05) 0px,
+      rgba(255, 255, 255, 0.05) 5px,
+      transparent 5px,
+      transparent 13px
+    ),
+    linear-gradient(
+      110deg,
+      #29205f,
+      #146eaf,
+      #349bd1
     );
-  font-size: clamp(38px, 5.1vw, 88px);
-  line-height: 1.18;
-  font-weight: 650;
-  letter-spacing: -2px;
+
+  font-size: clamp(42px, 4.7vw, 78px);
+  line-height: 1.2;
+  font-weight: 550;
+  letter-spacing: -1.8px;
 }
 
-/* Description */
+/* =========================================
+   DESCRIPTION
+========================================= */
 
 .hero-description {
-  max-width: 1350px;
-  margin: 35px auto 0;
+  max-width: 1370px;
+  margin: 26px auto 0;
+
   color: #626b7b;
-  font-size: clamp(16px, 1.35vw, 23px);
+  font-size: 20px;
   font-weight: 400;
   line-height: 1.75;
 }
 
-/* Buttons */
+/* =========================================
+   CTA BUTTONS
+========================================= */
 
 .hero-buttons {
   display: flex;
   justify-content: center;
   align-items: center;
+
   gap: 5px;
-  margin-top: 35px;
+  margin-top: 28px;
 }
 
 .hero-button {
-  min-width: 285px;
-  min-height: 59px;
-  padding: 15px 25px;
-  border-radius: 10px;
+  min-width: 250px;
+  min-height: 54px;
+
+  padding: 13px 23px;
+  border-radius: 9px;
+
   display: inline-flex;
   justify-content: center;
   align-items: center;
   gap: 8px;
-  font-size: 17px;
-  font-weight: 650;
+
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
   transition:
     transform 0.25s ease,
     box-shadow 0.25s ease,
@@ -207,182 +255,173 @@
   background: #397fca;
 }
 
-/* Partner logos */
+/* =========================================
+   FIXED PARTNER LOGOS
+   NO SCROLLING / NO ANIMATION
+========================================= */
 
 .hero-partners {
   position: absolute;
   z-index: 3;
+
   bottom: 0;
   left: 0;
+
   width: 100%;
-  min-height: 67px;
-  padding: 5px 14%;
-  background: rgba(255, 255, 255, 0.97);
+  height: 65px;
+
+  overflow: hidden;
+  background: #ffffff;
+
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 50px;
+  justify-content: center;
 }
+
+/* Static track */
+
+.hero-partners-track {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+
+  animation: none !important;
+  transform: none !important;
+  will-change: auto;
+}
+
+/* Logo group */
+
+.hero-partners-group {
+  width: 100%;
+  min-width: 0;
+  height: 65px;
+
+  flex: 1;
+
+  box-sizing: border-box;
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+
+  padding-left: 8%;
+  padding-right: 8%;
+
+  column-gap: 20px;
+}
+
+/* Hide duplicate group */
+
+.hero-partners-group:nth-child(2) {
+  display: none;
+}
+
+/* Individual logo containers */
 
 .hero-partner-logo {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  white-space: nowrap;
-}
-
-.microsoft {
-  color: #777777;
-  font-size: 24px;
-}
-
-.microsoft-grid {
-  width: 34px;
-  height: 34px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3px;
-}
-
-.microsoft-grid i:nth-child(1) {
-  background: #f25022;
-}
-
-.microsoft-grid i:nth-child(2) {
-  background: #7fba00;
-}
-
-.microsoft-grid i:nth-child(3) {
-  background: #00a4ef;
-}
-
-.microsoft-grid i:nth-child(4) {
-  background: #ffb900;
-}
-
-.ukrlp {
-  color: #ffffff;
-  text-shadow: 0 1px 2px #9aa9b8;
-  font-size: 19px;
-}
-
-.partner-flag {
-  font-size: 40px;
-}
-
-.nvidia {
-  color: #080808;
-  font-size: 30px;
-}
-
-.nvidia-mark {
-  display: inline-flex;
-  width: 60px;
-  height: 40px;
-  align-items: center;
-  justify-content: center;
-  background: #76b900;
-  color: white;
-  font-size: 36px;
-}
-
-.ico {
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0;
-  color: #888888;
-}
-
-.ico strong {
-  font-size: 48px;
-  line-height: 1;
-}
-
-.ico small {
-  font-size: 7px;
-}
-
-/* Microsoft floating badge */
-
-.microsoft-partner-badge {
-  position: absolute;
-  left: 13px;
-  bottom: 14px;
-  z-index: 5;
-  width: 100px;
-  height: 119px;
-  padding: 7px 4px;
-  border: 4px solid #60418e;
-  border-radius: 5px 5px 20px 20px;
-  background: white;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: #373737;
-  text-align: center;
-}
-
-.badge-small {
-  font-size: 6px;
-  font-weight: 700;
-}
-
-.microsoft-partner-badge strong {
-  font-size: 11px;
-}
-
-.badge-globe {
-  color: #60418e;
-  font-size: 34px;
-  line-height: 1.2;
-}
-
-.badge-microsoft {
+  height: 50px;
   width: 100%;
-  margin-top: auto;
-  padding: 4px 0;
-  background: #60418e;
-  color: white;
-  font-size: 9px;
+  min-width: 0;
+
   display: flex;
-  justify-content: center;
   align-items: center;
-  gap: 4px;
+  justify-content: center;
 }
 
-.badge-microsoft i {
-  width: 10px;
-  height: 10px;
-  background: linear-gradient(135deg, #f25022 50%, #00a4ef 50%);
+/* Logo images */
+
+.hero-partner-logo img {
+  display: block;
+
+  width: auto;
+  height: auto;
+
+  max-width: 130px;
+  max-height: 40px;
+
+  object-fit: contain;
+  user-select: none;
 }
 
-/* Responsive */
+/* Microsoft */
+
+.hero-partner-logo.microsoft img {
+  max-width: 135px;
+  max-height: 36px;
+}
+
+/* UKRLP */
+
+.hero-partner-logo.ukrlp img {
+  max-width: 120px;
+  max-height: 40px;
+}
+
+/* NVIDIA */
+
+.hero-partner-logo.nvidia img {
+  max-width: 125px;
+  max-height: 40px;
+}
+
+/* ICO */
+
+.hero-partner-logo.ico img {
+  max-width: 125px;
+  max-height: 42px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
 
 @media (max-width: 1000px) {
   .homepage-hero {
-    min-height: 720px;
+    min-height: 740px;
   }
 
   .hero-content {
-    padding-top: 55px;
+    padding: 45px 25px 85px;
   }
 
-  .hero-partners {
-    padding: 5px 9%;
-    gap: 25px;
+  .hero-heading {
+    font-size: clamp(45px, 6vw, 65px);
+  }
+
+  .hero-highlight {
+    font-size: clamp(38px, 5.5vw, 60px);
   }
 
   .hero-description {
     max-width: 850px;
+    font-size: 18px;
   }
 
-  .microsoft-partner-badge {
-    transform: scale(0.8);
-    transform-origin: bottom left;
+  .hero-partners,
+  .hero-partners-group {
+    height: 65px;
+  }
+
+  .hero-partners-group {
+    padding-left: 4%;
+    padding-right: 4%;
+    column-gap: 10px;
+  }
+
+  .hero-partner-logo img {
+    max-width: 105px;
+    max-height: 35px;
   }
 }
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
 
 @media (max-width: 650px) {
   .homepage-hero {
@@ -390,18 +429,19 @@
   }
 
   .hero-content {
-    padding: 45px 18px 120px;
+    padding: 38px 18px 100px;
   }
 
   .hero-label {
     font-size: 16px;
     padding: 8px 15px;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
   }
 
   .hero-heading {
     font-size: clamp(37px, 9vw, 53px);
     letter-spacing: -1.5px;
+    line-height: 1.16;
   }
 
   .hero-highlight {
@@ -411,7 +451,7 @@
   }
 
   .hero-description {
-    margin-top: 25px;
+    margin-top: 23px;
     font-size: 15px;
     line-height: 1.7;
   }
@@ -430,32 +470,24 @@
     font-size: 15px;
   }
 
-  .hero-partners {
-    min-height: 80px;
-    padding: 10px 15px;
-    gap: 30px;
-    justify-content: flex-start;
-    overflow-x: auto;
+  .hero-partners,
+  .hero-partners-group {
+    height: 65px;
+  }
+
+  .hero-partners-group {
+    padding-left: 3%;
+    padding-right: 3%;
+    column-gap: 6px;
   }
 
   .hero-partner-logo {
-    flex-shrink: 0;
+    height: 48px;
   }
 
-  .microsoft {
-    font-size: 19px;
-  }
-
-  .nvidia {
-    font-size: 23px;
-  }
-
-  .ico strong {
-    font-size: 35px;
-  }
-
-  .microsoft-partner-badge {
-    display: none;
+  .hero-partner-logo img {
+    max-width: 75px;
+    max-height: 32px;
   }
 
   .hero-light-arc {
@@ -463,130 +495,16 @@
   }
 }
 
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
 @media (prefers-reduced-motion: reduce) {
+  .hero-partners-track {
+    animation: none !important;
+  }
+
   .hero-button {
     transition: none;
-  }
-}
-
-/* HERO REFINEMENTS */
-
-.homepage-hero {
-  min-height: 830px;
-  background: linear-gradient(
-    180deg,
-    #f8fcff 0%,
-    #edf6ff 32%,
-    #d5eaff 68%,
-    #79b8f5 100%
-  );
-}
-
-.hero-content {
-  padding-top: 40px;
-}
-
-.hero-label {
-  margin-bottom: 20px;
-}
-
-.hero-heading {
-  font-size: clamp(55px, 5.4vw, 90px);
-  line-height: 1.15;
-  letter-spacing: -2.5px;
-}
-
-.hero-highlight {
-  font-size: clamp(48px, 5.2vw, 88px);
-  padding: 0 15px 5px;
-  background:
-    repeating-linear-gradient(
-      125deg,
-      rgba(255,255,255,0.05) 0px,
-      rgba(255,255,255,0.05) 5px,
-      transparent 5px,
-      transparent 13px
-    ),
-    linear-gradient(110deg, #29205f, #146eaf, #349bd1);
-}
-
-.hero-description {
-  max-width: 1370px;
-  margin-top: 28px;
-  font-size: 22px;
-  line-height: 1.8;
-}
-
-.hero-buttons {
-  margin-top: 32px;
-  gap: 5px;
-}
-
-.hero-button {
-  min-width: 285px;
-  min-height: 60px;
-}
-
-/* PARTNER LOGOS */
-
-.hero-partners {
-  min-height: 67px;
-  padding: 5px 0;
-  justify-content: center;
-  gap: clamp(65px, 9vw, 160px);
-}
-
-.hero-partner-logo.ukrlp {
-  color: #ffffff;
-  text-shadow: 0 1px 3px #667b96, 0 0 2px #667b96;
-}
-
-/* MICROSOFT BADGE */
-
-.microsoft-partner-badge {
-  left: 14px;
-  bottom: 14px;
-  width: 90px;
-  height: 115px;
-}
-
-/* TABLET */
-
-@media (max-width: 1000px) {
-  .homepage-hero {
-    min-height: 760px;
-  }
-
-  .hero-description {
-    font-size: 18px;
-  }
-
-  .hero-partners {
-    gap: 35px;
-  }
-}
-
-/* MOBILE */
-
-@media (max-width: 650px) {
-  .homepage-hero {
-    min-height: 700px;
-  }
-
-  .hero-heading {
-    font-size: clamp(37px, 9vw, 53px);
-  }
-
-  .hero-highlight {
-    font-size: clamp(25px, 6.5vw, 39px);
-  }
-
-  .hero-description {
-    font-size: 15px;
-  }
-
-  .hero-partners {
-    justify-content: flex-start;
-    gap: 30px;
   }
 }

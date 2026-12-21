@@ -2,35 +2,35 @@
 import { ArrowRight } from "lucide-react";
 import "./Hero.css";
 
-const partners = [
-  { name: "Microsoft", type: "microsoft" },
-  { name: "UKRLP", type: "ukrlp" },
-  { name: "NVIDIA", type: "nvidia" },
-  { name: "ico.", type: "ico" },
-];
-
 export default function Hero() {
   return (
     <section className="homepage-hero">
+
+      {/* Background effects */}
       <div className="hero-background-glow" />
       <div className="hero-light-arc" />
 
+      {/* Hero content */}
       <div className="hero-content">
 
+        {/* Brand label */}
         <div className="hero-label">
           <span>NextLeap Education</span>
         </div>
 
+        {/* Main heading */}
         <h1 className="hero-heading">
           Build job-ready skills in
           <br />
           technology
         </h1>
 
+        {/* Gradient highlight */}
         <div className="hero-highlight">
           Data, AI &amp; Cyber Security
         </div>
 
+        {/* Description */}
         <p className="hero-description">
           NextLeap Education helps career changers and working professionals
           build job-ready skills in Data Analytics, Data Science, Generative AI
@@ -38,73 +38,62 @@ export default function Hero() {
           and career support. Choose live learning or study at your own pace.
         </p>
 
+        {/* CTA buttons */}
         <div className="hero-buttons">
-          <a href="/uk#programmes" className="hero-button hero-button-light">
+          <a
+            href="/uk#programmes"
+            className="hero-button hero-button-light"
+          >
             Explore Programmes
             <ArrowRight size={19} />
           </a>
 
-          <a href="/uk/contact-us" className="hero-button hero-button-blue">
+          <a
+            href="/uk/contact-us"
+            className="hero-button hero-button-blue"
+          >
             Book a Strategy Call
             <ArrowRight size={19} />
           </a>
         </div>
       </div>
 
-      {/* Microsoft partner badge */}
-      <div className="microsoft-partner-badge">
-        <span className="badge-small">MICROSOFT EDUCATION</span>
-        <strong>Global Training</strong>
-        <strong>Partner</strong>
-        <span className="badge-globe">◎</span>
-        <span className="badge-microsoft">
-          <i />
-          Microsoft
-        </span>
-      </div>
-
-      {/* Partner logos */}
+      {/* Fixed partner logos */}
       <div className="hero-partners">
-        {partners.map((partner) => (
-          <div
-            key={partner.name}
-            className={`hero-partner-logo ${partner.type}`}
-          >
-            {partner.type === "microsoft" && (
-              <>
-                <span className="microsoft-grid">
-                  <i />
-                  <i />
-                  <i />
-                  <i />
-                </span>
-                <strong>Microsoft</strong>
-              </>
-            )}
+        <div className="hero-partners-group">
 
-            {partner.type === "ukrlp" && (
-              <>
-                <strong>UKRLP</strong>
-                <span className="partner-flag">🇬🇧</span>
-              </>
-            )}
-
-            {partner.type === "nvidia" && (
-              <>
-                <span className="nvidia-mark">◉</span>
-                <strong>NVIDIA.</strong>
-              </>
-            )}
-
-            {partner.type === "ico" && (
-              <>
-                <strong>ico.</strong>
-                <small>Information Commissioner's Office</small>
-              </>
-            )}
+          {/* Microsoft */}
+          <div className="india-company microsoft-logo">
+            <span className="microsoft-symbol">
+              <i />
+              <i />
+              <i />
+              <i />
+            </span>
+            <span>Microsoft</span>
           </div>
-        ))}
+
+          {/* UKRLP */}
+          <div className="india-company ukrlp-logo">
+            <span>UKRLP</span>
+            <span className="ukrlp-flag">🇬🇧</span>
+          </div>
+
+          {/* NVIDIA */}
+          <div className="india-company nvidia-logo">
+            <span className="nvidia-symbol">◉</span>
+            <span>NVIDIA.</span>
+          </div>
+
+          {/* ICO */}
+          <div className="india-company ico-logo">
+            <strong>ico.</strong>
+            <small>Information Commissioner's Office</small>
+          </div>
+
+        </div>
       </div>
+
     </section>
   );
 }
