@@ -1,6 +1,7 @@
 
 import { Gem, ShieldCheck, BriefcaseBusiness, Shield, ArrowRight } from "lucide-react";
 import "./ProgrammeFees.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const paymentOptions = [
   {
@@ -32,6 +33,7 @@ const benefits = [
 ];
 
 export default function ProgrammeFees() {
+  const contactPath = getContactPath();
   return (
     <section className="cyber-fees-section">
       <div className="cyber-fees-container">
@@ -83,10 +85,10 @@ export default function ProgrammeFees() {
                 Course
               </h3>
 
-              <span className="cyber-fees-enrol-tag">
+              <a href={contactPath} className="cyber-fees-enrol-tag">
                 <Shield size={13} />
                 Enrol Today
-              </span>
+              </a>
             </div>
 
             <div className="cyber-fees-card-divider" />
@@ -99,7 +101,7 @@ export default function ProgrammeFees() {
               payment options
             </p>
 
-            <a href="#contact" className="cyber-fees-button">
+            <a href={contactPath} className="cyber-fees-button">
               View Fees &amp; Payment
               <br />
               Options <ArrowRight size={17} />

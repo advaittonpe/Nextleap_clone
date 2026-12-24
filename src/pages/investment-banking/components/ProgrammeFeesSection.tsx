@@ -1,6 +1,7 @@
 
 import { Gem, BadgeCheck, Crown, ArrowRight } from "lucide-react";
 import "./ProgrammeFeesSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const paymentOptions = [
   {
@@ -35,6 +36,7 @@ const courseBenefits = [
 ];
 
 export default function ProgrammeFeesSection() {
+  const contactPath = getContactPath();
   return (
     <section className="ib-fees-section">
       <div className="ib-fees-container">
@@ -92,7 +94,7 @@ export default function ProgrammeFeesSection() {
                   Course
                 </h3>
 
-                <a href="#contact" className="ib-fees-enrol-tag">
+                <a href={contactPath} className="ib-fees-enrol-tag">
                   🎓 Enrol Now
                 </a>
               </div>
@@ -103,7 +105,7 @@ export default function ProgrammeFeesSection() {
 
               <p>Request the latest fees &amp; finance options</p>
 
-              <a href="#contact" className="ib-fees-button">
+              <a href={contactPath} className="ib-fees-button">
                 View Fees &amp; Finance
                 <br />
                 Options <ArrowRight size={17} />

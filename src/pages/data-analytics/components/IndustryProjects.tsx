@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import "./IndustryProjects.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const projects = [
   {
@@ -93,7 +94,7 @@ export default function IndustryProjects() {
                   <h3>{project.title}</h3>
 
                   <a
-                    href="#contact"
+                    href={getContactPath()}
                     className="ds-industry-project-link"
                     tabIndex={index === activeIndex ? 0 : -1}
                   >

@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { useRegion } from "../../context/RegionContext";
 import Footer from "../home/components/Footer";
 import "./CareerPaths.css";
+import { getContactPath } from "../../utils/contactPath";
 
 const opportunities = [
   {
@@ -240,7 +241,7 @@ export default function CareerPaths() {
 
             <h2>Explore Your Technology Career with Confidence</h2>
 
-            <a className="career-strategy-button" href="#contact">
+            <a className="career-strategy-button" href={getContactPath()}>
               Book a Strategy Call <span>→</span>
             </a>
           </div>

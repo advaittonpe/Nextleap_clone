@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { Plus, Minus, ArrowRight } from "lucide-react";
 import "./FAQSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const faqs = [
   {
@@ -53,7 +54,7 @@ export default function FAQSection() {
             Everything You Need to Know About Our Agentic AI Course
           </h2>
 
-          <a href="#contact" className="agentic-faq-button">
+          <a href={getContactPath()} className="agentic-faq-button">
             Speak to an Advisor
             <ArrowRight size={18} />
           </a>

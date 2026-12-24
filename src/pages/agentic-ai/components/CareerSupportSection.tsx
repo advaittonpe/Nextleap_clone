@@ -7,6 +7,7 @@ import {
 } from "lucide-react";
 
 import "./CareerSupportSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const careerPaths = [
   "Agentic AI Engineer",
@@ -97,7 +98,7 @@ export default function CareerSupportSection() {
               ))}
             </ul>
 
-            <a href="#contact" className="agentic-career-link">
+            <a href={getContactPath()} className="agentic-career-link">
               EXPLORE CAREER PATHS
               <ArrowUpRight size={17} />
             </a>

@@ -1,6 +1,7 @@
 
 import { Headset, WandSparkles } from "lucide-react";
 import "./CareerSupportSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const careerRoles = [
   "Investment Banking Analyst",
@@ -100,7 +101,7 @@ export default function CareerSupportSection() {
               ))}
             </ul>
 
-            <a href="#contact" className="ib-career-explore-link">
+            <a href={getContactPath()} className="ib-career-explore-link">
               EXPLORE CAREER PATHS <span>ⓘ</span>
             </a>
           </article>

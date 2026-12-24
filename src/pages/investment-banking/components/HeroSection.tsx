@@ -1,7 +1,9 @@
 
 import "./HeroSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 export default function HeroSection() {
+  const contactPath = getContactPath();
   return (
     <section className="ib-hero">
       <div className="ib-hero-background">
@@ -27,7 +29,7 @@ export default function HeroSection() {
               </p>
 
               <div className="ib-hero-buttons">
-                <a href="#contact" className="ib-btn ib-btn-light">
+                <a href={contactPath} className="ib-btn ib-btn-light">
                   Enrol Now <span>→</span>
                 </a>
 
@@ -35,7 +37,7 @@ export default function HeroSection() {
                   Download Curriculum
                 </a>
 
-                <a href="#contact" className="ib-btn ib-btn-light">
+                <a href={contactPath} className="ib-btn ib-btn-light">
                   Book a Strategy Call
                 </a>
               </div>

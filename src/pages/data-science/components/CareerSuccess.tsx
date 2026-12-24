@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 
 import "./CareerSuccess.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const careerPaths = [
   "Data Scientist",
@@ -110,7 +111,7 @@ export default function CareerSuccess() {
               ))}
             </ul>
 
-            <a href="#contact" className="ds-career-explore-link">
+            <a href={getContactPath()} className="ds-career-explore-link">
               EXPLORE CAREER PATHS
               <ArrowUpRight size={15} />
             </a>

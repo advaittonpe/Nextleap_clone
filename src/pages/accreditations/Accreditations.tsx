@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Footer from "../home/components/Footer";
 import "./Accreditations.css";
+import { getContactPath } from "../../utils/contactPath";
 
 const accreditations = [
   {
@@ -262,7 +263,7 @@ export default function Accreditations() {
                 Answers to Your Questions About Our Accreditations &
                 Partnerships
               </h2>
-              <a href="#contact" className="accred-advisor-button">
+              <a href={getContactPath()} className="accred-advisor-button">
                 Speak to an Advisor <span>→</span>
               </a>
             </div>

@@ -1,6 +1,7 @@
 
 import type { CSSProperties } from "react";
 import "./IndustryProjects.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const projects = [
   {
@@ -88,7 +89,7 @@ export default function IndustryProjects() {
                 <h3>{project.title}</h3>
 
                 <a
-                  href="#contact"
+                  href={getContactPath()}
                   className="ds-industry-project-link"
                 >
                   VIEW PROJECT <span>→</span>

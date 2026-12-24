@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { Plus, Minus, ArrowRight } from "lucide-react";
 import "./FAQSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const faqItems = [
   {
@@ -55,7 +56,7 @@ export default function FAQSection() {
             Course
           </h2>
 
-          <a href="#contact" className="ib-faq-advisor-button">
+          <a href={getContactPath()} className="ib-faq-advisor-button">
             Speak to an Advisor <ArrowRight size={17} />
           </a>
         </div>
