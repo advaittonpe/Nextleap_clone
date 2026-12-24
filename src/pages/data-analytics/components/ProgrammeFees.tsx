@@ -1,5 +1,6 @@
 
 import "./ProgrammeFees.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const paymentOptions = [
   {
@@ -88,6 +89,7 @@ function PaymentIcon({ type }: { type: string }) {
 }
 
 export default function ProgrammeFees() {
+  const contactPath = getContactPath();
   return (
     <section className="programme-fees-section">
       <div className="programme-fees-container">
@@ -149,7 +151,7 @@ export default function ProgrammeFees() {
               </h3>
 
               <a
-                href="#contact"
+                href={contactPath}
                 className="programme-mini-enrol"
               >
                 <span>🎓</span> Enrol Now
@@ -166,7 +168,7 @@ export default function ProgrammeFees() {
             </p>
 
             <a
-              href="#contact"
+              href={contactPath}
               className="programme-fees-button"
             >
               View Fees &amp; Finance

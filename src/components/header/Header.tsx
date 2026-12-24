@@ -513,7 +513,7 @@ export default function Header() {
 
             {/* ENROL BUTTON */}
             <a
-              href={regionPath("/enroll")}
+              href={regionPath("/contact-us")}
               className="navigation-enrol-button"
               onClick={closeMenus}
             >

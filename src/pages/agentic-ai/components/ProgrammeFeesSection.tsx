@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 
 import "./ProgrammeFeesSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const paymentOptions = [
   {
@@ -42,6 +43,7 @@ const courseBenefits = [
 ];
 
 export default function ProgrammeFeesSection() {
+  const contactPath = getContactPath();
   return (
     <section className="agentic-fees" id="programme-fees">
       <div className="agentic-fees-container">
@@ -89,10 +91,10 @@ export default function ProgrammeFeesSection() {
           <div className="agentic-fees-contact-content">
             <div className="agentic-fees-course-heading">
               <h3>Online Agentic AI Course</h3>
-              <span>
+              <a href={contactPath} className="agentic-fees-enrol-tag">
                 <GraduationCap size={14} />
                 Enrol Now
-              </span>
+              </a>
             </div>
 
             <div className="agentic-fees-contact-divider" />
@@ -103,7 +105,7 @@ export default function ProgrammeFeesSection() {
               Request the latest fees &amp; finance options
             </p>
 
-            <a href="#contact" className="agentic-fees-button">
+            <a href={contactPath} className="agentic-fees-button">
               View Fees &amp; Finance
               <br />
               Options <ArrowRight size={17} />

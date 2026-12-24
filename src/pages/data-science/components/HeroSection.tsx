@@ -1,7 +1,9 @@
 
 import "./HeroSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 export default function HeroSection() {
+  const contactPath = getContactPath();
   return (
     <section className="ds-hero">
       <div className="ds-hero-top">
@@ -23,7 +25,7 @@ export default function HeroSection() {
           </p>
 
           <div className="ds-hero-buttons">
-            <a href="#enrol" className="ds-button ds-button-light">
+            <a href={contactPath} className="ds-button ds-button-light">
               Enrol Now <span>→</span>
             </a>
 
@@ -31,7 +33,7 @@ export default function HeroSection() {
               Download Curriculum
             </a>
 
-            <a href="#strategy-call" className="ds-button ds-button-light">
+            <a href={contactPath} className="ds-button ds-button-light">
               Book a Strategy Call
             </a>
           </div>

@@ -1,8 +1,10 @@
 
 import { ArrowRight } from "lucide-react";
 import "./Hero.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 export default function Hero() {
+  const contactPath = getContactPath();
   return (
     <section className="homepage-hero">
 
@@ -49,7 +51,7 @@ export default function Hero() {
           </a>
 
           <a
-            href="/uk/contact-us"
+            href={contactPath}
             className="hero-button hero-button-blue"
           >
             Book a Strategy Call

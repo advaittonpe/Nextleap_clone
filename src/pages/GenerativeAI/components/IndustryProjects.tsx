@@ -1,5 +1,6 @@
 
 import "./IndustryProjects.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const projects = [
   {
@@ -59,7 +60,7 @@ export default function IndustryProjects() {
 
                 <h3>{project.title}</h3>
 
-                <a href="#contact" className="ga-project-link">
+                <a href={getContactPath()} className="ga-project-link">
                   {project.linkText}
                   <span>→</span>
                 </a>

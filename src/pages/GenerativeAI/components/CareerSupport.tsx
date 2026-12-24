@@ -6,6 +6,7 @@ import {
   Pencil,
 } from "lucide-react";
 import "./CareerSupport.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const careerPaths = [
   "Generative AI Specialist",
@@ -146,7 +147,7 @@ export default function CareerSupport() {
               ))}
             </ul>
 
-            <a href="#contact" className="ga-career-link">
+            <a href={getContactPath()} className="ga-career-link">
               EXPLORE CAREER PATHS <span>ⓘ</span>
             </a>
           </article>

@@ -1,5 +1,6 @@
 
 import "./CareerSupport.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const careers = [
   "Data Analyst",
@@ -109,7 +110,7 @@ export default function CareerSupport() {
               ))}
             </ul>
 
-            <a href="#contact" className="career-explore-link">
+            <a href={getContactPath()} className="career-explore-link">
               EXPLORE CAREER PATHS <span>ⓘ</span>
             </a>
           </article>

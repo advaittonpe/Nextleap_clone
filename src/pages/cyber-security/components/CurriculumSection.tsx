@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from "react";
 import "./CurriculumSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const modules = [
   {
@@ -281,7 +282,7 @@ export default function CurriculumSection() {
             </nav>
 
             <a
-              href="#contact"
+              href={getContactPath()}
               className="cyber-curriculum-download"
             >
               Download Full Curriculum <span>→</span>

@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 
 import "./ProgrammeFees.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const paymentOptions = [
   {
@@ -39,6 +40,7 @@ const benefits = [
 ];
 
 export default function ProgrammeFees() {
+  const contactPath = getContactPath();
   return (
     <section className="ds-fees-section">
       <div className="ds-fees-container">
@@ -99,10 +101,10 @@ export default function ProgrammeFees() {
                 Course
               </h3>
 
-              <span className="ds-fees-enrol-tag">
+              <a href={contactPath} className="ds-fees-enrol-tag">
                 <GraduationCap size={13} />
                 Enrol Today
-              </span>
+              </a>
             </div>
 
             <div className="ds-fees-divider" />
@@ -115,7 +117,7 @@ export default function ProgrammeFees() {
               fees & payment options
             </p>
 
-            <a href="#contact" className="ds-fees-button">
+            <a href={contactPath} className="ds-fees-button">
               View Fees & Payment
               <br />
               Options <ArrowRight size={17} />

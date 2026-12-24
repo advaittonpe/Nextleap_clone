@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { Plus, Minus, ArrowRight } from "lucide-react";
 import "./FAQSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const faqs = [
   {
@@ -56,7 +57,7 @@ export default function FAQSection() {
             Generative AI Course
           </h2>
 
-          <a href="#contact" className="ga-faq-advisor-button">
+          <a href={getContactPath()} className="ga-faq-advisor-button">
             Speak to an Advisor <ArrowRight size={17} />
           </a>
         </div>

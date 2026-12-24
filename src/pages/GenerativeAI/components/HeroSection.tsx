@@ -1,5 +1,6 @@
 
 import "./HeroSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const highlights = [
   "Hands-On AI Projects",
@@ -9,6 +10,7 @@ const highlights = [
 ];
 
 export default function HeroSection() {
+  const contactPath = getContactPath();
   return (
     <section className="genai-hero">
       <div className="genai-hero-background" />
@@ -34,7 +36,7 @@ export default function HeroSection() {
             </p>
 
             <div className="genai-hero-buttons">
-              <a href="#contact" className="genai-hero-button">
+              <a href={contactPath} className="genai-hero-button">
                 Enrol Now <span>→</span>
               </a>
 
@@ -42,7 +44,7 @@ export default function HeroSection() {
                 Download Curriculum
               </a>
 
-              <a href="#contact" className="genai-hero-button">
+              <a href={contactPath} className="genai-hero-button">
                 Book a Strategy Call
               </a>
             </div>

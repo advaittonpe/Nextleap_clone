@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import "./CurriculumSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 type Module = {
   title: string;
@@ -352,7 +353,7 @@ export default function CurriculumSection() {
         </div>
 
         <div className="scl-curriculum-download">
-          <a href="#contact">
+          <a href={getContactPath()}>
             Download Full Curriculum <span>→</span>
           </a>
         </div>

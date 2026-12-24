@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 
 import "./CareerSuccess.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const careerRoles = [
   "SOC Analyst",
@@ -118,7 +119,7 @@ export default function CareerSuccess() {
               ))}
             </ul>
 
-            <a href="#contact" className="cyber-career-explore">
+            <a href={getContactPath()} className="cyber-career-explore">
               EXPLORE CAREER PATHS
               <ArrowUpRight size={17} />
               <Info size={15} />

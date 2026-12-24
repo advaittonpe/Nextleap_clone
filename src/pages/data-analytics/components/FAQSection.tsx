@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import "./FAQSection.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 const faqs = [
   {
@@ -87,7 +88,7 @@ export default function FAQSection() {
             Analytics Course
           </h2>
 
-          <a href="#contact" className="da-faq-advisor-button">
+          <a href={getContactPath()} className="da-faq-advisor-button">
             Speak to an Advisor <span>→</span>
           </a>
         </div>

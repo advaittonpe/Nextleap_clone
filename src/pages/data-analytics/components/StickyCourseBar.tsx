@@ -1,8 +1,10 @@
 
 import { ArrowRight } from "lucide-react";
 import "./StickyCourseBar.css";
+import { getContactPath } from "../../../utils/contactPath";
 
 export default function StickyCourseBar() {
+  const contactPath = getContactPath();
   return (
     <div className="sticky-course-bar">
       {/* Microsoft Partner Badge */}
@@ -45,7 +47,7 @@ export default function StickyCourseBar() {
         <span className="sticky-old-price">£2,299</span>
 
         <a
-          href="/uk/contact-us"
+          href={contactPath}
           className="sticky-enrol-button"
         >
           Enrol – from £1,699
@@ -53,7 +55,7 @@ export default function StickyCourseBar() {
         </a>
 
         <a
-          href="/uk/contact-us"
+          href={contactPath}
           className="sticky-call-button"
         >
           Book Free Call
